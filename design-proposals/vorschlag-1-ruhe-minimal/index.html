@@ -6,7 +6,7 @@
   <title>Vorschlag 1: Sanfte Ruhe &amp; Editorial-Klarheit – Naturheilpraxis Marion Lindenmayer</title>
   <link rel="icon" type="image/png" href="../../site/favicon.png" />
   <link rel="stylesheet" href="../../site/assets/css/fonts.css" />
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=2" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
@@ -19,7 +19,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html">
-        <img class="logo-img" src="../../site/assets/img/Variante_4_BalkenFlieder_NameRot_UntertitelFlieder-1.png" alt="Marion Lindenmayer Heilpraktikerin – Naturheilpraxis Weißenburg" width="224" height="54" />
+        <img class="logo-img" src="../../site/assets/img/logo-marion-lindenmayer-ohne-balken.png" alt="Marion Lindenmayer Heilpraktikerin – Naturheilpraxis Weißenburg" width="216" height="54" />
       </a>
       <nav class="nav-desktop" aria-label="Hauptnavigation">
         <ul>
@@ -32,33 +32,29 @@
           <li><a class="nav-cta" href="../../site/fragebogen/">Fragebögen</a></li>
         </ul>
       </nav>
-      <button type="button" id="drawer-open" class="menu-btn" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-drawer">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <button type="button" id="menu-toggle" class="menu-btn" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
         <span>Menü</span>
       </button>
     </div>
-  </header>
-
-  <dialog class="drawer" id="mobile-drawer" aria-label="Mobile Navigation">
-    <div class="drawer-scroller">
-      <nav class="drawer-sheet" aria-label="Mobile Navigation">
-        <div class="drawer-head">
-          <strong>Praxis Lindenmayer</strong>
-          <button type="button" id="drawer-close" class="drawer-close" aria-label="Menü schließen" autofocus>✕</button>
+    <nav id="mobile-menu" class="mobile-menu-panel" aria-label="Mobile Navigation" hidden>
+      <div class="mobile-menu-inner">
+        <div class="mobile-menu-clip">
+          <ul class="drawer-list container">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="../../site/kraftschmiede/">Kraftschmiede</a></li>
+            <li><a href="../../site/neurodivergenz/">Neurodivergenz</a></li>
+            <li><a href="../../site/naturheilpraxis/">Naturheilpraxis</a></li>
+            <li><a href="../../site/diagnostik/">Diagnostik</a></li>
+            <li><a href="../../site/fragebogen/">Fragebögen</a></li>
+            <li><a href="../../site/ueber-mich/">Über mich</a></li>
+            <li><a href="../index.html">← Entwurfs-Übersicht</a></li>
+          </ul>
         </div>
-        <ul class="drawer-list">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="../../site/kraftschmiede/">Kraftschmiede</a></li>
-          <li><a href="../../site/neurodivergenz/">Neurodivergenz</a></li>
-          <li><a href="../../site/naturheilpraxis/">Naturheilpraxis</a></li>
-          <li><a href="../../site/diagnostik/">Diagnostik</a></li>
-          <li><a href="../../site/fragebogen/">Fragebögen</a></li>
-          <li><a href="../../site/ueber-mich/">Über mich</a></li>
-          <li><a href="../index.html">← Entwurfs-Übersicht</a></li>
-        </ul>
-      </nav>
-    </div>
-  </dialog>
+      </div>
+    </nav>
+  </header>
 
   <main id="main-content">
     <section class="hero-editorial">

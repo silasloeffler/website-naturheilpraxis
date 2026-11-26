@@ -54,72 +54,37 @@
     }
   });
 
-  // Mobile navigation drawer (<dialog> + scroll-snap swipe + IntersectionObserver)
+  // Mobile top-dropdown sheet (<dialog> opens downward below header)
   const drawer = document.getElementById("mobile-drawer");
   const openBtn = document.getElementById("drawer-open");
   if (!drawer || !openBtn) return;
 
-  const scroller = drawer.querySelector(".drawer-scroller");
   const sheet = drawer.querySelector(".drawer-sheet");
   const closeBtn = document.getElementById("drawer-close");
-  if (!scroller || !sheet || !closeBtn) return;
+  if (!sheet || !closeBtn) return;
 
-  async function openDrawer() {
-    drawer.showModal();
-    if (!CSS.supports("scroll-initial-target", "nearest")) {
-      scroller.scrollTo({ left: scroller.offsetWidth, behavior: "instant" });
-      await new Promise((r) =>
-        requestAnimationFrame(() => requestAnimationFrame(r))
-      );
-    }
-    scroller.scrollTo({ left: 0, behavior: "auto" });
-  }
-
-  function closeDrawer() {
-    scroller.scrollTo({ left: scroller.offsetWidth, behavior: "auto" });
-  }
-
-  function onDrawerOpened() {
+  function openDrawer() {
+    if (!drawer.open) drawer.showModal();
     openBtn.setAttribute("aria-expanded", "true");
   }
 
-  function onDrawerClosed() {
+  function closeDrawer() {
     if (drawer.open) drawer.close();
     openBtn.setAttribute("aria-expanded", "false");
   }
 
-  if (!CSS.supports("animation-timeline: scroll()")) {
-    scroller.addEventListener("scroll", () => {
-      const w = sheet.offsetWidth || 1;
-      const ratio = Math.max(0, Math.min(1, 1 - scroller.scrollLeft / w));
-      drawer.style.setProperty("--drawer-backdrop", String(ratio));
-    });
-  }
-
-  const visibleThreshold = 1 / Math.max(window.innerWidth, 320);
-  const observer = new IntersectionObserver(
-    (entries) => {
-      const entry = entries[entries.length - 1];
-      if (!entry) return;
-      if (entry.intersectionRatio < visibleThreshold) onDrawerClosed();
-      if (entry.intersectionRatio >= 0.99) onDrawerOpened();
-    },
-    { root: drawer, threshold: [visibleThreshold, 1] }
-  );
-  observer.observe(sheet);
-
-  openBtn.addEventListener("click", openDrawer);
+  openBtn.addEventListener("click", () => {
+    if (drawer.open) closeDrawer();
+    else openDrawer();
+  });
   closeBtn.addEventListener("click", closeDrawer);
+
+  drawer.addEventListener("close", () => {
+    openBtn.setAttribute("aria-expanded", "false");
+  });
 
   drawer.addEventListener("click", (event) => {
     if (!sheet.contains(event.target)) {
-      closeDrawer();
-    }
-  });
-
-  drawer.addEventListener("cancel", (event) => {
-    if (event.cancelable) {
-      event.preventDefault();
       closeDrawer();
     }
   });

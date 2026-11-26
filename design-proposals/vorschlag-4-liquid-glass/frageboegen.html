@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fragebögen – Vorschlag 4 – Naturheilpraxis Marion Lindenmayer</title>
+  <link rel="icon" type="image/png" href="../../site/favicon.png" />
+  <link rel="stylesheet" href="../../site/assets/css/fonts.css" />
+  <link rel="stylesheet" href="style.css?v=2" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
+
+  <div class="preview-bar">
+    <span><strong>Design-Vorschlag 4:</strong> Unterseite Fragebögen im selben Seitenrahmen</span>
+    <a href="index.html">← Zur Startseite (Vorschlag 4)</a>
+  </div>
+
+  <div class="glass-header-wrap">
+    <div class="container">
+      <header class="glass-bar">
+        <a class="glass-logo-link" href="index.html">
+          <img class="glass-logo-img" src="../../site/assets/img/logo-marion-lindenmayer-ohne-balken.png" alt="Marion Lindenmayer Heilpraktikerin – Naturheilpraxis Weißenburg" width="206" height="51" />
+        </a>
+        <nav class="nav-desktop" aria-label="Hauptnavigation">
+          <ul>
+            <li><a class="nav-pill" href="index.html">Home</a></li>
+            <li><a class="nav-pill" href="../../site/kraftschmiede/">Kraftschmiede</a></li>
+            <li><a class="nav-pill" href="../../site/neurodivergenz/">Neurodivergenz</a></li>
+            <li><a class="nav-pill" href="../../site/naturheilpraxis/">Naturheilpraxis</a></li>
+            <li><a class="nav-pill" href="../../site/diagnostik/">Diagnostik</a></li>
+            <li><a class="nav-pill" href="../../site/ueber-mich/">Über mich</a></li>
+            <li><a class="nav-pill nav-pill-cta" href="frageboegen.html" aria-current="page">Fragebögen</a></li>
+          </ul>
+        </nav>
+        <button type="button" id="menu-toggle" class="menu-btn" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-menu">
+          <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+          <span>Menü</span>
+        </button>
+      </header>
+
+      <nav id="mobile-menu" class="mobile-menu-panel" aria-label="Mobile Navigation" hidden>
+        <div class="mobile-menu-inner">
+          <div class="mobile-menu-clip">
+            <ul class="mobile-menu-list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="frageboegen.html" aria-current="page">Fragebögen</a></li>
+              <li><a href="../../site/kraftschmiede/">Kraftschmiede</a></li>
+              <li><a href="../../site/neurodivergenz/">Neurodivergenz</a></li>
+              <li><a href="../../site/naturheilpraxis/">Naturheilpraxis</a></li>
+              <li><a href="../../site/diagnostik/">Diagnostik</a></li>
+              <li><a href="../../site/ueber-mich/">Über mich</a></li>
+              <li><a href="../index.html">← Entwurfs-Übersicht</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <section class="qb-page-head">
+      <div class="container">
+        <div class="eyebrow">100 % DSGVO-sicher · direkt in der Praxis-Navigation</div>
+        <h1>Anamnese- &amp; Fragebögen</h1>
+        <p>Wählen Sie den passenden Bogen. Sie können ihn direkt hier im Browser ausfüllen (keine Server-Speicherung) oder vorab als Blanko-PDF laden – über die Leiste oben wechseln Sie jederzeit zurück zu allen Praxisseiten.</p>
+      </div>
+    </section>
+
+    <section class="qb-section" aria-label="Interaktive Fragebögen">
+      <div class="container">
+        <div id="qb-tablist" class="qb-tablist" role="tablist" aria-label="Fragebogen auswählen">
+          <button type="button" role="tab" id="qbt-anamnese" data-form="anamnese" aria-selected="true" class="qb-tab">Anamnesebogen</button>
+          <button type="button" role="tab" id="qbt-eltern" data-form="eltern" aria-selected="false" tabindex="-1" class="qb-tab">Eltern (Kind)</button>
+          <button type="button" role="tab" id="qbt-jugendliche" data-form="jugendliche" aria-selected="false" tabindex="-1" class="qb-tab">Jugendliche</button>
+          <button type="button" role="tab" id="qbt-sehtraining" data-form="sehtraining" aria-selected="false" tabindex="-1" class="qb-tab">Augenfunktion</button>
+          <button type="button" role="tab" id="qbt-paedaudiologie" data-form="paedaudiologie" aria-selected="false" tabindex="-1" class="qb-tab">Hörwahrnehmung</button>
+        </div>
+
+        <div class="qb-meta-bar">
+          <span id="qb-desc">Allgemeiner Gesundheitsfragebogen für Kinder &amp; Erwachsene – läuft lokal im Browser ohne Server-Speicherung.</span>
+          <a id="qb-pdf-link" class="btn btn-quiet" href="../../site/fragebogen/pdf/Anamnesebogen.pdf" download>Blanko-PDF laden</a>
+        </div>
+
+        <div class="qb-frame-wrap">
+          <iframe
+            id="fragebogen-frame"
+            class="qb-frame"
+            title="Interaktiver Online-Fragebogen"
+            src="../../site/fragebogen/anamnese.html?embed=1"
+            scrolling="no">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Naturheilpraxis Marion Lindenmayer · Design-Vorschlag 4</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Zur Startseite</a></li>
+        <li><a href="../../site/impressum/">Impressum</a></li>
+        <li><a href="../../site/datenschutzerklaerung/">Datenschutzerklärung</a></li>
+        <li><a href="../index.html">Alle Design-Vorschläge</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="app.js?v=2" defer></script>
+</body>
+</html>

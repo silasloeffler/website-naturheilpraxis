@@ -37,7 +37,7 @@ Static, zero-dependency **HTML5 / CSS3 / Vanilla JavaScript** migration and mode
 │   ├── vorschlag-1-ruhe-minimal/       # Editorial minimalism & calm whitespace
 │   ├── vorschlag-2-praxis-wegweiser/   # Interactive topic guide & low-cognitive-load UX
 │   ├── vorschlag-3-moderne-harmonie/   # Card-based Bento design matching fragebogen/
-│   └── vorschlag-4-liquid-glass/       # Combined concept: liquid-glass bar, progressive disclosure & embedded questionnaires
+│   └── vorschlag-4-liquid-glass/       # Flat minimalism (V1) + floating Gaussian-blur header & seamless frageboegen.html subpage
 ├── scripts/
 │   └── pdf-erzeugen.mjs      # Regenerates blank printable PDFs in site/fragebogen/pdf/
 └── _private/                 # Gitignored local backups, raw exports & helper scripts

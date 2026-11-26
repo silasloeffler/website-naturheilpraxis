@@ -341,12 +341,10 @@ ol {
   }
 }
 
-/* Mobile Navigation Drawer (modern-web-guidance scroll-snap <dialog>) */
+/* Mobile Top-Dropdown Sheet (opens cleanly downward from header) */
 .drawer {
-  --drawer-width: min(21rem, 84dvw, 100dvw - 24px);
-  --drawer-backdrop: 0;
   inset: 0;
-  width: auto;
+  width: 100%;
   height: auto;
   max-width: none;
   max-height: none;
@@ -358,65 +356,46 @@ ol {
 }
 
 .drawer::backdrop {
-  background: #231f29;
-  opacity: calc(var(--drawer-backdrop) * 0.45);
+  background: rgba(35, 31, 41, 0.32);
+  backdrop-filter: blur(3px);
 }
 
 .drawer-scroller {
-  position: relative;
-  display: grid;
-  grid-template-columns: var(--drawer-width) 100%;
-  overflow-x: scroll;
-  overscroll-behavior: none;
-  scrollbar-width: none;
-  scroll-snap-type: x mandatory;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .drawer-scroller {
-    scroll-behavior: smooth;
-  }
-}
-
-.drawer-scroller::after {
-  content: "";
-  scroll-snap-align: end;
-  scroll-initial-target: nearest;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: calc(var(--header-height) + 8px) 12px 20px;
 }
 
 .drawer-sheet {
-  display: grid;
-  grid-template-rows: auto 1fr;
-  height: 100svh;
-  background: var(--paper);
-  color: var(--ink);
+  width: min(540px, 100%);
+  max-height: calc(100dvh - var(--header-height) - 24px);
   overflow-y: auto;
-  scroll-snap-align: start;
-  scrollbar-width: none;
-  padding: 18px 20px 32px;
-  box-shadow: 6px 0 32px rgba(74, 68, 80, 0.18);
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(18px);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 16px 18px 22px;
+  box-shadow: 0 18px 42px rgba(74, 68, 80, 0.14);
 }
 
-@supports (animation-timeline: scroll()) {
+@media (prefers-reduced-motion: no-preference) {
   .drawer {
-    timeline-scope: --drawer-fade;
-    animation: fade-drawer-backdrop linear both;
-    animation-timeline: --drawer-fade;
+    opacity: 0;
+    translate: 0 -12px;
+    transition: opacity 0.2s ease-out, translate 0.2s ease-out, display 0.2s ease-out, overlay 0.2s ease-out;
+    transition-behavior: allow-discrete;
   }
-
-  .drawer-scroller {
-    scroll-timeline: --drawer-fade x;
+  .drawer[open] {
+    opacity: 1;
+    translate: 0 0;
   }
-
-  @property --drawer-backdrop {
-    syntax: "<number>";
-    inherits: true;
-    initial-value: 0;
-  }
-
-  @keyframes fade-drawer-backdrop {
-    0% { --drawer-backdrop: 1; }
-    100% { --drawer-backdrop: 0; }
+  @starting-style {
+    .drawer[open] {
+      opacity: 0;
+      translate: 0 -12px;
+    }
   }
 }
 

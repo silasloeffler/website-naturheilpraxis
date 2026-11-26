@@ -31,7 +31,7 @@ body {
   font-weight: 500;
 }
 
-.page { width: min(820px, calc(100% - 28px)); margin: 36px auto 72px; }
+.page { width: min(820px, calc(100% - 28px)); margin: 28px auto 56px; }
 .card {
   background: var(--paper);
   border-radius: 28px;
@@ -52,12 +52,12 @@ header.hero {
   font-weight: 700;
   margin-bottom: 12px;
 }
-h1, h2 {
+.page h1, .page h2 {
   font-family: "Montserrat Alternates", Quicksand, sans-serif;
   font-weight: 700;
   letter-spacing: -0.02em;
 }
-h1 {
+.page h1 {
   font-size: clamp(1.38rem, 4.4vw, 2.3rem);
   line-height: 1.2;
   margin: 0 0 12px;
@@ -68,6 +68,12 @@ h1 {
 
 html.is-embed body {
   background: transparent;
+}
+html.is-embed .site-header,
+html.is-embed .site-footer,
+html.is-embed .skip-link,
+html.is-embed #mobile-drawer {
+  display: none !important;
 }
 html.is-embed .page {
   width: 100%;
@@ -238,15 +244,15 @@ input:focus, textarea:focus { border-color: var(--lilac); box-shadow: 0 0 0 4px 
 
 .aktionen { display: flex; justify-content: space-between; gap: 12px; margin-top: 28px; flex-wrap: wrap; }
 .thanks .aktionen { justify-content: center; gap: 14px; }
-button, .btn {
+.page button, .page .btn {
   font: inherit; border: 0; cursor: pointer; border-radius: 999px;
   padding: 12px 24px; font-weight: 700; text-decoration: none; display: inline-block; text-align: center;
 }
 .btn-primaer { background: var(--lilac); color: #fff; }
-.btn-primaer:hover { background: var(--lilac-deep); }
+.btn-primaer:hover { background: var(--lilac-deep); color: #fff; }
 .btn-sekundaer { background: transparent; color: var(--lilac-deep); border: 1.5px solid var(--lilac-soft); }
-.btn-sekundaer:hover { background: var(--lilac-mist); border-color: var(--lilac-deep); }
-button:disabled { opacity: 0.35; cursor: default; }
+.btn-sekundaer:hover { background: var(--lilac-mist); border-color: var(--lilac-deep); color: var(--ink); }
+.page button:disabled { opacity: 0.35; cursor: default; }
 
 .merkmale {
   display: flex;
@@ -387,16 +393,17 @@ footer.note a:hover { background: var(--lilac-mist); }
 }
 
 @media (max-width: 640px) {
-  .page { margin: 14px auto 40px; width: min(820px, calc(100% - 14px)); }
+  .page { margin: 14px auto 36px; width: min(820px, calc(100% - 14px)); }
   header.hero, form, .thanks, .wahl, .progress-wrap, footer.note { padding-left: 18px; padding-right: 18px; }
   .jn { grid-template-columns: 1fr; }
   .aktionen { flex-direction: column-reverse; }
   .thanks .aktionen { flex-direction: column; gap: 10px; }
-  button, .btn { width: 100%; }
+  .page button, .page .btn { width: 100%; }
 }
 
 @media print {
   body { background: #fff; }
+  .site-header, .site-footer, .skip-link, #mobile-drawer { display: none !important; }
   .page { margin: 0; width: 100% !important; max-width: 100% !important; }
   .card { box-shadow: none; border: none; padding: 0; }
   .progress-wrap, .aktionen, footer.note, header.hero, .hinweis-box, .thanks h2, .thanks p, .btn-reihe, .nav-links { display: none !important; }
