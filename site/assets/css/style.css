@@ -287,8 +287,8 @@ ol {
   z-index: 80;
 }
 
-.nav-item.has-children:hover > .sub-menu,
-.nav-item.has-children:focus-within > .sub-menu,
+.nav-item.has-children:not(.is-dismissed):hover > .sub-menu,
+.nav-item.has-children:not(.is-dismissed):focus-within > .sub-menu,
 .nav-item.is-open > .sub-menu {
   display: block;
 }

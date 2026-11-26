@@ -1,10 +1,13 @@
 (() => {
   // Desktop submenu toggle buttons (keyboard & click support alongside hover/focus-within)
   const navItems = document.querySelectorAll(".nav-item.has-children");
-  const closeAllMenus = (except = null) => {
+  const closeAllMenus = (except = null, dismissFocused = false) => {
     for (const item of navItems) {
       if (item === except) continue;
       item.classList.remove("is-open");
+      if (dismissFocused) {
+        item.classList.add("is-dismissed");
+      }
       const btn = item.querySelector(".submenu-toggle");
       if (btn) btn.setAttribute("aria-expanded", "false");
     }
@@ -16,22 +19,38 @@
     btn.addEventListener("click", (event) => {
       event.preventDefault();
       event.stopPropagation();
+      item.classList.remove("is-dismissed");
       const willOpen = !item.classList.contains("is-open");
       closeAllMenus(item);
       item.classList.toggle("is-open", willOpen);
       btn.setAttribute("aria-expanded", String(willOpen));
     });
+    item.addEventListener("mouseleave", () => {
+      item.classList.remove("is-dismissed");
+    });
+    item.addEventListener("focusout", (event) => {
+      if (!item.contains(event.relatedTarget)) {
+        item.classList.remove("is-dismissed");
+      }
+    });
   }
 
   document.addEventListener("click", (event) => {
     if (!event.target.closest(".nav-item.has-children")) {
-      closeAllMenus();
+      closeAllMenus(null, true);
     }
   });
 
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape") {
-      closeAllMenus();
+      const focusedParent = document.activeElement?.closest?.(".nav-item.has-children");
+      closeAllMenus(null, true);
+      if (focusedParent) {
+        const btn = focusedParent.querySelector(".submenu-toggle");
+        if (btn && !btn.contains(document.activeElement)) {
+          btn.focus();
+        }
+      }
     }
   });
 
