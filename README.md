@@ -32,11 +32,12 @@ Static, zero-dependency **HTML5 / CSS3 / Vanilla JavaScript** migration and mode
 │   ├── assets/               # Shared CSS, JS, local WOFF2 fonts & optimized images
 │   ├── impressum/, datenschutzerklaerung/, cookie-richtlinie-eu/
 │   ├── .htaccess, robots.txt, sitemap.xml
-├── design-proposals/         # Phase 2: 3 interactive redesign concepts for review
+├── design-proposals/         # Phase 2: 4 interactive redesign concepts for review
 │   ├── index.html            # Side-by-side comparison overview
 │   ├── vorschlag-1-ruhe-minimal/       # Editorial minimalism & calm whitespace
 │   ├── vorschlag-2-praxis-wegweiser/   # Interactive topic guide & low-cognitive-load UX
-│   └── vorschlag-3-moderne-harmonie/   # Card-based Bento design matching fragebogen/
+│   ├── vorschlag-3-moderne-harmonie/   # Card-based Bento design matching fragebogen/
+│   └── vorschlag-4-liquid-glass/       # Combined concept: liquid-glass bar, progressive disclosure & embedded questionnaires
 ├── scripts/
 │   └── pdf-erzeugen.mjs      # Regenerates blank printable PDFs in site/fragebogen/pdf/
 └── _private/                 # Gitignored local backups, raw exports & helper scripts
@@ -76,8 +77,9 @@ node scripts/pdf-erzeugen.mjs
 
 ## Note Before Publishing to GitHub
 
-If your global Git config uses a private or university email address, set your preferred public/noreply email locally for this repository before committing or pushing:
+1. Keep the repository **private** on GitHub while legal/content reviews are still in progress, and verify that `_private/` remains untracked before publishing.
+2. Git author metadata for this repository is configured to `silasloeffler <silas-loeffler@web.de>`. You can switch to your GitHub noreply address anytime via:
 
 ```bash
-git config user.email "your-github-id+username@users.noreply.github.com"
+git config user.email "your-github-id+silasloeffler@users.noreply.github.com"
 ```

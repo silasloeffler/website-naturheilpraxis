@@ -93,6 +93,15 @@
       .grid {
         grid-template-columns: repeat(2, 1fr);
       }
+
+      .card-wide {
+        grid-column: 1 / -1;
+      }
+    }
+
+    .card-featured {
+      background: linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(240, 240, 250, 0.72) 55%, rgba(250, 241, 245, 0.72));
+      border-color: var(--lilac-soft);
     }
 
     .card {
@@ -200,8 +209,8 @@
     <header class="hero">
       <img class="hero-logo" src="../site/assets/img/Variante_4_BalkenFlieder_NameRot_UntertitelFlieder-1.png" alt="Marion Lindenmayer Heilpraktikerin" width="220" height="53" />
       <div class="eyebrow">Umbau WordPress → Statisches HTML</div>
-      <h1>Übersicht: Aktuelle Kopie &amp; 3 Design-Vorschläge</h1>
-      <p class="lead">Hier können Sie die technische 1:1-Kopie der bisherigen Website direkt mit drei neuen, modernen Startseiten-Entwürfen vergleichen. Alle Entwürfe nutzen bereits echte Texte, echte Praxisfotos und binden den Fragebogen-Bereich direkt ein.</p>
+      <h1>Übersicht: Aktuelle Kopie &amp; 4 Design-Vorschläge</h1>
+      <p class="lead">Hier können Sie die technische 1:1-Kopie der bisherigen Website direkt mit vier neuen, modernen Startseiten-Entwürfen vergleichen. Alle Entwürfe nutzen echte Texte und Praxisfotos – Vorschlag 4 bindet zusätzlich den interaktiven Fragebogen direkt auf der Seite ein.</p>
     </header>
 
     <main class="grid">
@@ -227,7 +236,7 @@
           <span class="badge badge-rose">Vorschlag 1 · Minimalismus</span>
         </div>
         <h2>Sanfte Ruhe &amp; Editorial-Klarheit</h2>
-        <p>Großzügiger Weißraum, feine Trennlinien, ruhige Typografie und dezent gerahmte Fotos – ideal für einen besonders aufgeräumten, seriösen Gesamteindruck.</p>
+        <p>Großzügiger Weißraum, feine Trennlinien, ruhige Typografie und direkt abgerundete Fotos mit sanftem Glow – ideal für einen besonders aufgeräumten, seriösen Gesamteindruck.</p>
         <ul class="highlights">
           <li>Sanfte Scroll-Einblendungen (respektiert „Bewegung reduzieren“)</li>
           <li>Aufklappbare Infobereiche („Wie läuft ein Ersttermin ab?“)</li>
@@ -269,10 +278,26 @@
           <a class="btn" href="vorschlag-3-moderne-harmonie/index.html">Vorschlag 3 ansehen</a>
         </div>
       </article>
+
+      <article class="card card-wide card-featured">
+        <div class="card-top">
+          <span class="badge badge-rose">Vorschlag 4 · Empfehlung · Kombination V1 + V3</span>
+        </div>
+        <h2>Liquid Glass &amp; Eingebetteter Fragebogen</h2>
+        <p>Verbindet die ruhige Klarheit von Vorschlag 1 mit den weichen Pastell-Karten aus Vorschlag 3: eine moderne schwebende „Liquid Glass“-Kopfleiste mit runden Pill-Buttons, direkt eingebundene Live-Fragebögen statt separater Unterseite sowie aufklappbare Detailtexte gegen endloses Scrollen.</p>
+        <ul class="highlights">
+          <li>Schwebende abgerundete Liquid-Glass-Navigationsleiste mit sanftem Schimmer (<code>backdrop-filter</code>)</li>
+          <li>Alle 5 interaktiven Online-Fragebögen direkt auf der Startseite umschalt- und ausfüllbar + PDF-Leiste</li>
+          <li>„Auf einen Blick + Details aufklappen“ zeigt schon heute, wie lange Unterseiten kompakt und suchbar bleiben</li>
+        </ul>
+        <div class="actions">
+          <a class="btn" href="vorschlag-4-liquid-glass/index.html">Vorschlag 4 ansehen</a>
+        </div>
+      </article>
     </main>
 
     <aside class="note-bar">
-      <div><strong>Tipp für das gemeinsame Anschauen:</strong> Prüfen Sie alle drei Entwürfe einmal am Laptop und einmal im schmalen Browser-Fenster (Handy-Ansicht).</div>
+      <div><strong>Tipp für das gemeinsame Anschauen:</strong> Prüfen Sie alle vier Entwürfe einmal am Laptop und einmal im schmalen Browser-Fenster (Handy-Ansicht).</div>
       <a class="btn btn-outline" href="../site/index.html">Zur Startseite (Phase 1)</a>
     </aside>
   </div>

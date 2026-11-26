@@ -1,5 +1,9 @@
 (function () {
   const MAIL = "info@praxis-lindenmayer.de";
+  const IS_EMBED = new URLSearchParams(window.location.search).get("embed") === "1";
+  if (IS_EMBED) {
+    document.documentElement.classList.add("is-embed");
+  }
 
   function el(html) {
     const t = document.createElement("template");
