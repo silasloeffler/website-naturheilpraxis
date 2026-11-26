@@ -153,6 +153,7 @@ h3 { font-size: 1.18rem; color: var(--ink); }
   max-height: 300px;
   object-fit: cover;
   object-position: top center;
+  filter: brightness(1.04) contrast(0.92) saturate(0.88);
 }
 .portrait-caption {
   margin-top: 10px;
@@ -341,7 +342,7 @@ h3 { font-size: 1.18rem; color: var(--ink); }
 .praxis-trio {
   display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
 }
-.praxis-trio img { width: 100%; height: 170px; object-fit: cover; border-radius: 14px; }
+.praxis-trio img { width: 100%; height: 170px; object-fit: cover; border-radius: 14px; filter: brightness(1.10) contrast(0.87) saturate(0.84); opacity: 0.92; }
 .praxis-trio img:first-child { grid-column: 1 / -1; height: 210px; }
 
 .site-footer {

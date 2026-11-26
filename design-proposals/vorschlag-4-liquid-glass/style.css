@@ -144,13 +144,8 @@ a:hover { color: var(--ink); }
   color: var(--lilac-deep);
 }
 
-/* WCAG 1.4.1 non-color active indicator */
-.nav-pill[aria-current="page"]::after {
-  content: "";
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: currentColor;
+.nav-pill[aria-current="page"] {
+  font-weight: 700;
 }
 
 .nav-pill-cta {
@@ -246,13 +241,6 @@ a:hover { color: var(--ink); }
 .mobile-menu-list a[aria-current="page"] {
   background: rgba(147, 139, 194, 0.14);
   color: var(--lilac-deep);
-}
-.mobile-menu-list a[aria-current="page"]::after {
-  content: "";
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: currentColor;
 }
 
 /* Editorial Hero (Vorschlag 1 minimalism & clarity) */
@@ -376,11 +364,12 @@ h3 { font-size: 1.24rem; }
   color: var(--muted);
 }
 
-/* Frameless rounded portrait with soft ambient glow */
+/* Frameless rounded portrait with soft ambient glow & gentle matte tone */
 .hero-frame {
   position: relative;
   border-radius: 22px;
   overflow: hidden;
+  background: var(--bg);
   box-shadow:
     0 24px 60px rgba(147, 139, 194, 0.24),
     0 8px 24px rgba(206, 156, 181, 0.16);
@@ -392,6 +381,8 @@ h3 { font-size: 1.24rem; }
   aspect-ratio: 4 / 5;
   object-fit: cover;
   object-position: top center;
+  filter: brightness(1.04) contrast(0.92) saturate(0.88);
+  opacity: 0.96;
 }
 
 /* Sections */
@@ -440,6 +431,8 @@ h3 { font-size: 1.24rem; }
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+  filter: brightness(1.10) contrast(0.87) saturate(0.84);
+  opacity: 0.92;
 }
 
 .ed-card-body {
@@ -487,6 +480,8 @@ h3 { font-size: 1.24rem; }
 .about-sticky img {
   border-radius: 20px;
   width: 100%;
+  filter: brightness(1.10) contrast(0.87) saturate(0.84);
+  opacity: 0.92;
 }
 
 .prose-col { max-width: 64ch; }
@@ -535,6 +530,8 @@ h3 { font-size: 1.24rem; }
   height: 200px;
   object-fit: cover;
   border-radius: 16px;
+  filter: brightness(1.10) contrast(0.87) saturate(0.84);
+  opacity: 0.92;
 }
 
 .gallery-2x2 img:first-child {
@@ -627,6 +624,8 @@ h3 { font-size: 1.24rem; }
   max-height: 360px;
   width: 100%;
   object-fit: cover;
+  filter: brightness(1.04) contrast(0.92) saturate(0.88);
+  opacity: 0.95;
 }
 
 /* Flat Questionnaires Subpage (frageboegen.html) */
@@ -672,17 +671,6 @@ h3 { font-size: 1.24rem; }
 .qb-tab[aria-selected="true"] {
   background: var(--lilac-deep);
   color: #fff;
-}
-
-.qb-tab[aria-selected="true"]::after {
-  content: "";
-  display: inline-block;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: #fff;
-  margin-left: 8px;
-  vertical-align: middle;
 }
 
 .qb-meta-bar {
