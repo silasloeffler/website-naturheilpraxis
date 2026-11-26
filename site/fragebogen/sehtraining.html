@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fragebogen Visualtraining</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+<link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="bogen.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="card">
+      <header class="hero">
+        <div class="eyebrow" id="praxis-name"></div>
+        <h1 id="titel"></h1>
+        <p class="lead" id="untertitel"></p>
+        <div class="hinweis-box">
+          Nichts wird auf der Website gespeichert – die Angaben bleiben in diesem
+          Browser, bis Sie selbst die E-Mail senden. Fragen, die nicht zutreffen,
+          einfach frei lassen.
+        </div>
+      </header>
+      <div class="progress-wrap" id="fortschritt-box">
+        <div class="progress-meta"><span id="schritt-label"></span><span id="schritt-zahl"></span></div>
+        <div class="bar"><span id="balken"></span></div>
+      </div>
+      <form id="formular" novalidate></form>
+      <section class="thanks" id="danke">
+        <div class="eyebrow">Vielen Dank</div>
+        <h2>Ihr Bogen ist fertig.</h2>
+        <p class="lead">Am sichersten: PDF herunterladen und in Ihrem eigenen Mailprogramm an info@praxis-lindenmayer.de senden. Die Website speichert nichts.</p>
+        <pre class="zusammenfassung" id="zusammenfassung"></pre>
+                <div class="aktionen">
+          <button type="button" class="btn-primaer" id="pdf">PDF herunterladen</button>
+          <button type="button" class="btn-sekundaer" id="teilen">Teilen</button>
+          <button type="button" class="btn-sekundaer" id="drucken">Drucken</button>
+        </div>
+      </section>
+            <footer class="note">
+        <p style="margin: 0 0 14px;"><a href="index.html">Zurück zur Übersicht</a></p>
+        <p class="legal-links">
+          <a href="../impressum/">Impressum</a> · 
+          <a href="../datenschutzerklaerung/">Datenschutz</a> · 
+          <a href="../cookie-richtlinie-eu/">Cookie-Richtlinie</a>
+        </p>
+        <p style="margin: 4px 0 0; font-size: 0.8rem;">Ihre Angaben bleiben geschützt in Ihrem Browser. Diese Website speichert keine Daten und setzt keine Cookies.</p>
+      </footer>
+    </div>
+  </div>
+  <script src="bogen.js"></script>
+  <script>
+    /* HIER BEARBEITEN — nur diesen Block an ChatGPT / Gemini geben */
+    const EINSTELLUNGEN = {
+      praxisName: "Naturheilpraxis Marion Lindenmayer",
+      titel: "Fragebogen zur Augenfunktion (Visualtraining)",
+      untertitel: "Für Audio- & Visualtraining zur Augenfunktion. Die Angaben helfen, das Sehen ganzheitlich einzuschätzen.",
+      dateiname: "Visualtraining-Fragebogen-Lindenmayer"
+    };
+
+    const HAEUFIGKEIT = ["nie", "selten", "gelegentlich", "häufig", "immer"];
+
+    const ABSCHNITTE = [
+      {
+        titel: "Persönliche Angaben",
+        text: "Damit ich den Bogen zuordnen und Sie erreichen kann.",
+        felder: [
+          { id: "wer", art: "auswahl", frage: "Für wen wird der Bogen ausgefüllt?", optionen: ["Für mich selbst", "Für mein Kind"], pflicht: true },
+          { id: "name", art: "text", frage: "Vor- und Nachname", pflicht: true },
+          { id: "geburt", art: "datum", frage: "Geburtsdatum", pflicht: true },
+          { id: "schule", art: "text", frage: "Kindergarten / Schule / Klasse (bei Kindern)", pflicht: false },
+          { id: "email", art: "email", frage: "E-Mail (freiwillig)", pflicht: false },
+          { id: "telefon", art: "telefon", frage: "Telefon", pflicht: false },
+          { id: "datum", art: "datum", frage: "Datum heute", heute: true, pflicht: false }
+        ]
+      },
+      {
+        titel: "Anliegen",
+        text: "Es muss noch nicht fertig formuliert sein.",
+        felder: [
+          { id: "anliegen", art: "langtext", frage: "In welcher Hinsicht macht sich das Sehproblem bemerkbar?", hinweis: "Schreiben Sie so, wie es sich zeigt.", pflicht: true },
+          { id: "seitwann", art: "text", frage: "Seit wann besteht das?", pflicht: false }
+        ]
+      },
+      {
+        titel: "Augengesundheit",
+        text: "Rund um Brille, Augenarzt und die Augen selbst.",
+        felder: [
+          { id: "brille", art: "jaNein", frage: "Wird eine Brille getragen?", pflicht: false },
+          { id: "brille_wofuer", art: "mehrfach", frage: "Falls ja: wofür?", optionen: ["Ferne", "Nähe", "Gleitsicht", "Bildschirm"], pflicht: false },
+          { id: "kontaktlinsen", art: "jaNein", frage: "Werden Kontaktlinsen getragen?", pflicht: false },
+          { id: "augenarzt", art: "jaNein", frage: "Bereits augenärztlich untersucht?", pflicht: false },
+          { id: "augenarzt_ergebnis", art: "langtext", frage: "Falls ja: wann, bei wem, mit welchem Ergebnis?", pflicht: false },
+          { id: "augen_op", art: "jaNein", frage: "An den Augen operiert oder gelasert?", pflicht: false },
+          { id: "augen_op_text", art: "text", frage: "Falls ja: was und wann?", pflicht: false },
+          { id: "augen_erkrankungen", art: "langtext", frage: "Bekannte Augenbesonderheiten (z. B. Schielen, Schwachsichtigkeit/Amblyopie)?", pflicht: false }
+        ]
+      },
+      {
+        titel: "Gesundheitliche Aspekte",
+        text: "Allgemeine Themen, die mit dem Sehen zusammenhängen können.",
+        felder: [
+          { id: "allgemein", art: "langtext", frage: "Wichtige Erkrankungen oder gesundheitliche Themen?", pflicht: false },
+          { id: "medikamente", art: "langtext", frage: "Aktuelle Medikamente oder Präparate?", pflicht: false },
+          { id: "kopfschmerzen", art: "jaNein", frage: "Treten häufig Kopfschmerzen auf?", pflicht: false },
+          { id: "haltung", art: "jaNein", frage: "Fällt eine schiefe Kopf- oder Körperhaltung auf?", pflicht: false },
+          { id: "konzentration", art: "jaNein", frage: "Lässt die Konzentration schnell nach?", pflicht: false },
+          { id: "bildschirmzeit", art: "text", frage: "Durchschnittliche Bildschirmzeit pro Tag?", pflicht: false }
+        ]
+      },
+      {
+        titel: "Entwicklungsgeschichte",
+        text: "Damit ich den Werdegang besser verstehe.",
+        felder: [
+          { id: "geburtsart", art: "auswahl", frage: "Wie verlief die Geburt?", optionen: ["spontane Geburt", "per Kaiserschnitt", "weiß ich nicht"], pflicht: false },
+          { id: "fruehgeburt", art: "jaNein", frage: "Frühgeburt?", pflicht: false },
+          { id: "meilensteine", art: "langtext", frage: "Besonderheiten bei Krabbeln, Laufen oder Sprechen?", pflicht: false },
+          { id: "lesenlernen", art: "jaNein", frage: "Gab/gibt es Schwierigkeiten beim Lesen- oder Schreibenlernen?", pflicht: false },
+          { id: "therapien", art: "langtext", frage: "Bisherige Förderung oder Therapien (Ergo, Logopädie, LRS-Förderung, Reflexintegration …)?", pflicht: false }
+        ]
+      },
+      {
+        titel: "Sehen & Lesen – Beschwerden",
+        text: "Wie oft treten folgende Beschwerden auf? Nicht Zutreffendes leer lassen.",
+        felder: [
+          {
+            id: "symptome",
+            art: "matrix",
+            frage: "Bitte Häufigkeit wählen",
+            spalten: HAEUFIGKEIT,
+            zeilen: [
+              "Unscharfes Sehen in der Leseentfernung (Nähe)",
+              "Doppeltsehen (ein Gegenstand wird zweifach gesehen)",
+              "Kopfschmerzen (Stirn/Schläfe) beim oder nach Lesen",
+              "Ineinanderlaufen von Wörtern oder Buchstaben",
+              "Brennende, tränende oder schmerzende Augen beim Lesen",
+              "Überlesen oder Auslassen von Zeilen",
+              "Auslassen kleiner Wörter beim Lesen",
+              "Übermäßige Kopfbewegungen beim Lesen",
+              "Schwindel oder Übelkeit bei Naharbeit",
+              "Leseverständnis lässt beim Lesen nach",
+              "Aufmerksamkeit bei Naharbeit schwer zu halten",
+              "Schulaufgaben brauchen ungewöhnlich lange",
+              "Zahlenspalten erscheinen versetzt",
+              "Sehr kurzer Abstand zum Heft oder Text",
+              "Schlechtere Fernsicht gegen Ende des Tages",
+              "Schräges Schreiben (auf- oder abwärts)",
+              "Müdigkeit beim oder nach Lesen",
+              "Vermeidung von Lesen oder Naharbeit",
+              "Zuhalten oder Verdecken eines Auges",
+              "Schlechte Sicht an Tafel, Whiteboard oder Beamer",
+              "Häufiges Blinzeln oder Augenreiben",
+              "Lichtempfindlichkeit",
+              "Übelkeit beim Autofahren",
+              "Schwierigkeiten, Entfernungen einzuschätzen"
+            ]
+          }
+        ]
+      },
+      {
+        titel: "Beobachtungen beim Lesen & Schreiben",
+        text: "Bitte jeweils Ja oder Nein wählen.",
+        felder: [
+          {
+            id: "beobachtungen",
+            art: "jaNeinGruppe",
+            frage: "",
+            zeilen: [
+              "Verrutscht beim Lesen in der Zeile oder lässt Zeilen aus",
+              "Benutzt beim Lesen Finger oder Lineal",
+              "Verwechselt ähnliche Buchstaben (b/d, p/q)",
+              "Ratelesen (Wortanfang richtig, Rest falsch)",
+              "Kann sich schlecht merken, was gelesen wurde",
+              "Dreht Kopf oder Blatt schräg beim Schreiben",
+              "Schreibt über oder unter der Linie",
+              "Unruhiges, unregelmäßiges Schriftbild",
+              "Verwechselt häufig rechts und links",
+              "Kneift die Augen zusammen, um besser zu sehen",
+              "Wirkt beim Lesen angestrengt",
+              "Vermeidet Nahtätigkeiten wie Malen oder Basteln"
+            ]
+          }
+        ]
+      },
+      {
+        titel: "Schule & Lernen",
+        text: "Rückmeldungen aus dem Schulalltag (bei Kindern und Jugendlichen).",
+        felder: [
+          {
+            id: "schule_beob",
+            art: "jaNeinGruppe",
+            frage: "",
+            zeilen: [
+              "Abschreiben von der Tafel fällt schwer",
+              "Verliert beim Abschreiben die Stelle",
+              "Braucht für Hausaufgaben ungewöhnlich lange",
+              "Vermeidet Lesen in der Schule oder meldet sich ungern zum Vorlesen",
+              "Schrift wird zum Zeilenende schlechter oder unruhiger",
+              "Rechenaufgaben in Spalten verrutschen",
+              "Lässt in der Konzentration im Unterricht schnell nach",
+              "Klagt nach der Schule über Kopfschmerzen oder müde Augen",
+              "Sitzt weit vorne, um die Tafel zu sehen",
+              "Lehrkräfte haben Auffälligkeiten beim Sehen oder Lesen zurückgemeldet"
+            ]
+          },
+          { id: "schule_faecher", art: "text", frage: "Fächer mit Schwierigkeiten (z. B. Lesen, Schreiben, Rechnen)?", pflicht: false },
+          { id: "schule_rueckmeldung", art: "langtext", frage: "Rückmeldungen der Schule oder Lehrkräfte?", pflicht: false }
+        ]
+      },
+      {
+        titel: "Sonstiges",
+        felder: [
+          { id: "sonstiges", art: "langtext", frage: "Gibt es noch etwas, das ich wissen sollte?", pflicht: false }
+        ]
+      }
+    ];
+
+    Bogen.starten(EINSTELLUNGEN, ABSCHNITTE);
+  </script>
+</body>
+</html>

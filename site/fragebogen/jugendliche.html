@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Erhebungsbogen für Jugendliche</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+<link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="bogen.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="card">
+      <header class="hero">
+        <div class="eyebrow" id="praxis-name"></div>
+        <h1 id="titel"></h1>
+        <p class="lead" id="untertitel"></p>
+        <div class="hinweis-box">
+          Nichts wird auf der Website gespeichert. Deine Angaben bleiben in diesem Browser
+          und gehen erst an die Praxis, wenn du selbst die E-Mail sendest.
+          Alle Fragen aus dem Papierbogen sind enthalten — immer nur ein Thema auf einmal.
+        </div>
+      </header>
+      <div class="progress-wrap" id="fortschritt-box">
+        <div class="progress-meta"><span id="schritt-label"></span><span id="schritt-zahl"></span></div>
+        <div class="bar"><span id="balken"></span></div>
+      </div>
+      <form id="formular" novalidate></form>
+      <section class="thanks" id="danke">
+        <div class="eyebrow">Danke</div>
+        <h2>Der Bogen ist fertig.</h2>
+        <p class="lead">PDF laden und in deinem Mailprogramm an info@praxis-lindenmayer.de senden. Die Website speichert nichts.</p>
+        <pre class="zusammenfassung" id="zusammenfassung"></pre>
+                <div class="aktionen">
+          <button type="button" class="btn-primaer" id="pdf">PDF herunterladen</button>
+          <button type="button" class="btn-sekundaer" id="teilen">Teilen</button>
+          <button type="button" class="btn-sekundaer" id="drucken">Drucken</button>
+        </div>
+      </section>
+            <footer class="note">
+        <p style="margin: 0 0 14px;"><a href="index.html">Zurück zur Übersicht</a></p>
+        <p class="legal-links">
+          <a href="../impressum/">Impressum</a> · 
+          <a href="../datenschutzerklaerung/">Datenschutz</a> · 
+          <a href="../cookie-richtlinie-eu/">Cookie-Richtlinie</a>
+        </p>
+        <p style="margin: 4px 0 0; font-size: 0.8rem;">Ihre Angaben bleiben geschützt in Ihrem Browser. Diese Website speichert keine Daten und setzt keine Cookies.</p>
+      </footer>
+    </div>
+  </div>
+  <script src="bogen.js"></script>
+  <script>
+    /* HIER BEARBEITEN — nur diesen Block an ChatGPT / Gemini geben */
+    const EINSTELLUNGEN = {
+      praxisName: "Marion Lindenmayer · Heilpraktikerin & Kinesiologin",
+      titel: "Erhebungsbogen für Jugendliche / junge Erwachsene",
+      untertitel: "Frühkindliche Reflexe",
+      dateiname: "Erhebungsbogen-Jugendliche-Lindenmayer"
+    };
+
+    function gruppe(titel, text, zeilen, id) {
+      return {
+        titel, text,
+        felder: [{ id, art: "jaNeinGruppe", frage: "Bitte jeweils Ja oder Nein tippen.", zeilen }]
+      };
+    }
+
+    const ABSCHNITTE = [
+      {
+        titel: "Zu dir",
+        felder: [
+          { id: "name", art: "text", frage: "Name", pflicht: true },
+          { id: "geburt", art: "datum", frage: "Geburtsdatum", pflicht: true },
+          { id: "datum", art: "datum", frage: "Datum heute", heute: true, pflicht: false }
+        ]
+      },
+      gruppe("Geburt", "Fragen 1–4", [
+        "Wurdest du per Kaiserschnitt geboren?",
+        "Wurdest du zu früh geboren?",
+        "Gab es bei deiner Geburt Schwierigkeiten (Nabelschnur, Zange, Saugglocke, Beckenendlage)?",
+        "Bist du ein Zehen oder Fersengänger?"
+      ], "j_geburt"),
+      gruppe("Sinne und Haltung", "Fragen 5–14", [
+        "Reagierst du sehr empfindlich auf Geräusche?",
+        "Reagierst du sehr empfindlich auf Licht / Helligkeit?",
+        "Reagierst du sehr empfindlich auf Berührung?",
+        "Bist du überdurchschnittlich ängstlich?",
+        "Stresst dich direkter Augenkontakt?",
+        "Hältst du deinen Stift fest oder verkrampft?",
+        "Hast du eine schlechte Körper- / Sitzhaltung?",
+        "Leidest du an Reiseübelkeit, Höhenangst oder Schwindel?",
+        "Legst du beim Schreiben das Blatt im 90°-Winkel vor dich?",
+        "Hast du Schwierigkeiten in Rechtschreibung, Grammatik oder Rechnen?"
+      ], "j_sinne"),
+      gruppe("Alltag und Lernen", "Fragen 16–26", [
+        "Bist du leicht reizbar, schnell wütend?",
+        "Bist du oft unorganisiert oder vergisst etwas?",
+        "Hast du Schwierigkeiten, über längere Zeit still zu sitzen?",
+        "Liebst du Routine?",
+        "Leidest du unter Asthma, Allergien oder hast du ein schwaches Immunsystem?",
+        "Hast du eine schlechte Balance / Koordination?",
+        "Hast du Sehschwierigkeiten?",
+        "Kannst du Gefühle schlecht ausdrücken?",
+        "Hast du regelmäßig Kopfschmerzen?",
+        "Hast du oft Heißhunger auf etwas Süßes?",
+        "Bist du oft müde?"
+      ], "j_alltag"),
+      gruppe("Sicherheit und Körper", "Fragen 27–38", [
+        "Hast du ein geringes Selbstvertrauen / Selbstwertgefühl?",
+        "Hast du oft Gleichgewichtsprobleme?",
+        "Hast du ein eingeschränktes peripheres Sichtfeld (hauptsächlich Wahrnehmung um dich herum)?",
+        "Bist du oft kurzatmig?",
+        "Hast du oft das Gefühl von Schutzlosigkeit, Unsicherheit oder Unausgeglichenheit?",
+        "Hast du eine schlechte räumliche Orientierung?",
+        "Leidest du unter Trennungsangst?",
+        "Hast du ein eingeschränktes Denkvermögen und Handlungsschwierigkeiten?",
+        "Leidest du an Kurzsichtigkeit oder Leseschwäche?",
+        "Hast du das Gefühl von mangelnder Sicherheit oder Probleme, klare Entscheidungen zu treffen?",
+        "Dir fehlt es oft an Leichtigkeit, Lockerheit und Freude?",
+        "Fehlt es dir an Aufmerksamkeit und Konzentration? Bist du leicht ablenkbar?"
+      ], "j_sicherheit"),
+      gruppe("Schmerzen und Anspannung", "Fragen 39–45", [
+        "Hast du öfter / dauerhaft Knieschmerzen oder -probleme?",
+        "Hast du öfter / dauerhaft Hüftprobleme?",
+        "Leidest du häufiger unter Schulter- und Nackenverspannungen?",
+        "Hast du öfter / dauerhaft Rücken- und/oder Beckenschmerzen?",
+        "Hast du eine schlechte Ausdauer, Dinge durchzuziehen?",
+        "Hast du Magen-Darm-Probleme / Darmträgheit?",
+        "Sind deine Hände und Arme stark angespannt?"
+      ], "j_schmerz"),
+      gruppe("Bewegung und Unruhe", "Fragen 46–57", [
+        "Bist du ein schüchterner Mensch?",
+        "Bist du motorisch unruhig oder hast das Gefühl, sehr aktiv zu sein?",
+        "Hast du das Gefühl, die Beine unter dem Tisch ausstrecken zu müssen, wenn du sitzt?",
+        "Redest du übergebührlich viel und schnell?",
+        "Hast du Probleme beim Schwimmen (v. a. Brustschwimmen) oder beim Schwimmenlernen?",
+        "Leidest du an Schlafstörungen und innerer Unruhe?",
+        "Hast du O- oder X-Beine?",
+        "Hattest du einen Bandscheibenvorfall?",
+        "Knirschst du mit den Zähnen oder/und trägst du eine Aufbissschiene?",
+        "Bewegst du beim Schreiben deine Zunge oder beißt du die Zähne zusammen?",
+        "Kaust du an deinen Nägeln oder gerne auch an einem Bleistift?",
+        "Drückst du beim Schreiben den Stift eher zu fest auf?"
+      ], "j_unruhe"),
+      gruppe("Alltag und Abgrenzung", "Fragen 58–71", [
+        "Hast du eine Links-Rechts-Schwäche?",
+        "Bist du schwerfällig beim Gehen?",
+        "Fehlt es dir an Gelassenheit und Ausgeglichenheit?",
+        "Bist du ungeduldig?",
+        "Fühlst du dich oft antriebslos?",
+        "Bist du vermehrt stressanfällig?",
+        "Hast du Süchte (Alkohol, Shoppen, Rauchen, Süßes)?",
+        "Hast du Abgrenzungsprobleme?",
+        "Würdest du sagen, du hast tendenziell eher einseitige Körperprobleme?",
+        "Hattest du einen Hörsturz oder häufiger Ohrenentzündungen?",
+        "Vermeidest du enge Kleidung, engen Hosenbund, Gürtel?",
+        "Hast du schwache Knöchel und neigst leicht zum Umknicken?",
+        "Hast du einen Platt-, Senk- oder Spreizfuß?",
+        "Sind deine Socken am großen Zeh durchgewetzt oder wölben sich die Schuhe am großen Zeh?"
+      ], "j_abschluss"),
+      {
+        titel: "Bemerkungen",
+        felder: [
+          { id: "bemerkungen", art: "langtext", frage: "Bemerkungen", pflicht: false }
+        ]
+      }
+    ];
+
+    Bogen.starten(EINSTELLUNGEN, ABSCHNITTE);
+  </script>
+</body>
+</html>

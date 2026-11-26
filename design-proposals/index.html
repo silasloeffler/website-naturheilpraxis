@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Design-Vorschläge – Naturheilpraxis Marion Lindenmayer</title>
+  <link rel="icon" type="image/png" href="../site/favicon.png" />
+  <link rel="stylesheet" href="../site/assets/css/fonts.css" />
+  <style>
+    :root {
+      --lilac: #938bc2;
+      --lilac-deep: #7d7db8;
+      --lilac-soft: #cfcfe6;
+      --lilac-mist: #f0f0fa;
+      --rose: #ce9cb5;
+      --rose-text: #b87c97;
+      --rose-mist: #faf1f5;
+      --ink: #4a4450;
+      --muted: #7a7380;
+      --line: #e4e0ee;
+      --paper: #ffffff;
+      --page: #f6f5fb;
+      --shadow: 0 16px 44px rgba(147, 139, 194, 0.14);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: "Quicksand", "Segoe UI", sans-serif;
+      color: var(--ink);
+      line-height: 1.6;
+      background:
+        radial-gradient(900px 500px at 8% -6%, #ececf8, transparent 58%),
+        radial-gradient(820px 460px at 104% 6%, var(--rose-mist), transparent 48%),
+        var(--page);
+      min-height: 100vh;
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 32px));
+      margin: 36px auto 64px;
+    }
+
+    .hero {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+      padding: clamp(28px, 4vw, 44px);
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .hero-logo {
+      width: 220px;
+      margin: 0 auto 16px;
+      display: block;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--lilac-deep);
+      margin-bottom: 8px;
+    }
+
+    h1, h2 {
+      font-family: "Montserrat Alternates", "Quicksand", sans-serif;
+      color: var(--lilac-deep);
+      margin: 0 0 12px;
+      line-height: 1.25;
+    }
+
+    h1 { font-size: clamp(1.7rem, 3.6vw, 2.4rem); }
+    h2 { font-size: 1.25rem; }
+
+    .lead {
+      max-width: 62ch;
+      margin: 0 auto;
+      color: var(--muted);
+      font-size: 1.03rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+
+    @media (min-width: 820px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 26px;
+      box-shadow: 0 10px 28px rgba(74, 68, 80, 0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: var(--lilac-mist);
+      color: var(--lilac-deep);
+    }
+
+    .badge-rose {
+      background: var(--rose-mist);
+      color: var(--rose-text);
+    }
+
+    .card p { margin: 0; }
+
+    .highlights {
+      margin: 0;
+      padding-left: 1.2em;
+      color: var(--muted);
+      font-size: 0.94rem;
+      flex: 1 1 auto;
+    }
+
+    .highlights li + li { margin-top: 6px; }
+
+    .actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-top: 6px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 22px;
+      border-radius: 999px;
+      font-weight: 700;
+      text-decoration: none;
+      font-size: 0.94rem;
+      background: var(--lilac);
+      color: #fff;
+      transition: background-color 0.18s ease;
+    }
+
+    .btn:hover { background: var(--lilac-deep); }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--lilac-deep);
+      border: 1.5px solid var(--lilac-soft);
+    }
+
+    .btn-outline:hover {
+      background: var(--lilac-mist);
+      border-color: var(--lilac-deep);
+    }
+
+    .note-bar {
+      margin-top: 28px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 18px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .note-bar strong { color: var(--ink); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <img class="hero-logo" src="../site/assets/img/Variante_4_BalkenFlieder_NameRot_UntertitelFlieder-1.png" alt="Marion Lindenmayer Heilpraktikerin" width="220" height="53" />
+      <div class="eyebrow">Umbau WordPress → Statisches HTML</div>
+      <h1>Übersicht: Aktuelle Kopie &amp; 3 Design-Vorschläge</h1>
+      <p class="lead">Hier können Sie die technische 1:1-Kopie der bisherigen Website direkt mit drei neuen, modernen Startseiten-Entwürfen vergleichen. Alle Entwürfe nutzen bereits echte Texte, echte Praxisfotos und binden den Fragebogen-Bereich direkt ein.</p>
+    </header>
+
+    <main class="grid">
+      <article class="card">
+        <div class="card-top">
+          <span class="badge">Phase 1 · Ist-Stand</span>
+        </div>
+        <h2>Aktuelle Website (1:1 HTML-Kopie)</h2>
+        <p>Die bisherige WordPress-Website vollständig in schnelles, wartungsfreies HTML/CSS/JS übertragen – inklusive aller Unterseiten und der fertigen Online-Fragebögen.</p>
+        <ul class="highlights">
+          <li>100 % identische Struktur &amp; Inhalte aller 12 öffentlichen Seiten</li>
+          <li>Lokal gehostete Schriften, keine Plugin-Updates, kein Cookie-Ballast</li>
+          <li>Direkte Referenz zum Vergleichen mit den Entwürfen rechts</li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn-outline" href="../site/index.html">1:1-Kopie öffnen</a>
+          <a class="btn btn-outline" href="../site/fragebogen/index.html">Fragebögen ansehen</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="badge badge-rose">Vorschlag 1 · Minimalismus</span>
+        </div>
+        <h2>Sanfte Ruhe &amp; Editorial-Klarheit</h2>
+        <p>Großzügiger Weißraum, feine Trennlinien, ruhige Typografie und dezent gerahmte Fotos – ideal für einen besonders aufgeräumten, seriösen Gesamteindruck.</p>
+        <ul class="highlights">
+          <li>Sanfte Scroll-Einblendungen (respektiert „Bewegung reduzieren“)</li>
+          <li>Aufklappbare Infobereiche („Wie läuft ein Ersttermin ab?“)</li>
+          <li>Ruhiger, gut lesbarer Lese-Rhythmus ohne visuelle Überladung</li>
+        </ul>
+        <div class="actions">
+          <a class="btn" href="vorschlag-1-ruhe-minimal/index.html">Vorschlag 1 ansehen</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="badge">Vorschlag 2 · Nutzerführung</span>
+        </div>
+        <h2>Geführter Praxis-Wegweiser</h2>
+        <p>Speziell für Eltern und neurodivergente Besucher gestaltet: wenig kognitive Last, klare Orientierung vom ersten Blick an und direkte Hilfe bei der Auswahl.</p>
+        <ul class="highlights">
+          <li>Interaktiver Themen-Wegweiser („Was führt Sie heute zu mir?“)</li>
+          <li>Empfiehlt passend zum Anliegen direkt den richtigen Fragebogen</li>
+          <li>Übersichtlicher 3-Schritte-Weg bis zum ersten Praxistermin</li>
+        </ul>
+        <div class="actions">
+          <a class="btn" href="vorschlag-2-praxis-wegweiser/index.html">Vorschlag 2 ansehen</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <span class="badge badge-rose">Vorschlag 3 · Aus einem Guss</span>
+        </div>
+        <h2>Moderne Harmonie (wie die Fragebögen)</h2>
+        <p>Überträgt den modernen, weichen Karten-Stil der neuen Online-Fragebögen auf die gesamte Website – weiche Pastellverläufe, runde Karten und klare Aktions-Buttons.</p>
+        <ul class="highlights">
+          <li>Einheitliches Design zwischen Startseite und Fragebogen-Portal</li>
+          <li>Asymmetrische Schwerpunkt-Karten mit kompakten Detail-Aufklappern</li>
+          <li>Interaktive Tabs für „Marion Lindenmayer / Praxis / Ersttermin“</li>
+        </ul>
+        <div class="actions">
+          <a class="btn" href="vorschlag-3-moderne-harmonie/index.html">Vorschlag 3 ansehen</a>
+        </div>
+      </article>
+    </main>
+
+    <aside class="note-bar">
+      <div><strong>Tipp für das gemeinsame Anschauen:</strong> Prüfen Sie alle drei Entwürfe einmal am Laptop und einmal im schmalen Browser-Fenster (Handy-Ansicht).</div>
+      <a class="btn btn-outline" href="../site/index.html">Zur Startseite (Phase 1)</a>
+    </aside>
+  </div>
+</body>
+</html>

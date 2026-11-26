@@ -1,0 +1,29 @@
+# IONOS Apache configuration for static Naturheilpraxis site
+RewriteEngine On
+
+# Force HTTPS and www
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} !^www\.praxis-lindenmayer\.de$ [NC]
+RewriteRule ^(.*)$ https://www.praxis-lindenmayer.de/$1 [R=301,L]
+
+# Legacy questionnaire pages -> client-side DSGVO questionnaires
+Redirect 301 /fragebogen-fuer-eltern/ https://www.praxis-lindenmayer.de/fragebogen/eltern.html
+Redirect 301 /fragebogen-fuer-eltern2/ https://www.praxis-lindenmayer.de/fragebogen/eltern.html
+
+# Security headers
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
+
+# Browser caching for static assets
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 6 months"
+  ExpiresByType image/png "access plus 6 months"
+  ExpiresByType image/webp "access plus 6 months"
+</IfModule>

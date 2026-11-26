@@ -1,0 +1,15 @@
+# Private working files, WordPress exports, local archives & personal notes
+_private/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archives, logs, backups, env files & dependencies
+*.zip
+*.log
+*.bak
+.env
+.env.*
+node_modules/

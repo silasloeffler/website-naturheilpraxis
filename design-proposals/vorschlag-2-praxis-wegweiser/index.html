@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vorschlag 2: Geführter Praxis-Wegweiser – Naturheilpraxis Marion Lindenmayer</title>
+  <link rel="icon" type="image/png" href="../../site/favicon.png" />
+  <link rel="stylesheet" href="../../site/assets/css/fonts.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
+
+  <div class="preview-bar">
+    <span><strong>Design-Vorschlag 2:</strong> Geführter Praxis-Wegweiser (ruhige Orientierung)</span>
+    <a href="../index.html">← Zurück zur Entwurfs-Übersicht</a>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html">
+        <img class="logo-img" src="../../site/assets/img/Variante_4_BalkenFlieder_NameRot_UntertitelFlieder-1.png" alt="Marion Lindenmayer Heilpraktikerin – Naturheilpraxis Weißenburg" width="220" height="53" />
+      </a>
+      <nav class="nav-desktop" aria-label="Hauptnavigation">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="../../site/kraftschmiede/">Kraftschmiede</a></li>
+          <li><a href="../../site/neurodivergenz/">Neurodivergenz</a></li>
+          <li><a href="../../site/naturheilpraxis/">Naturheilpraxis</a></li>
+          <li><a href="../../site/diagnostik/">Diagnostik</a></li>
+          <li><a href="../../site/fragebogen/">Fragebögen</a></li>
+          <li><a href="../../site/ueber-mich/">Über mich</a></li>
+        </ul>
+      </nav>
+      <button type="button" id="drawer-open" class="menu-btn" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span>Menü</span>
+      </button>
+    </div>
+  </header>
+
+  <dialog class="drawer" id="mobile-drawer" aria-label="Mobile Navigation">
+    <div class="drawer-scroller">
+      <nav class="drawer-sheet" aria-label="Mobile Navigation">
+        <div class="drawer-head">
+          <strong>Praxis Lindenmayer</strong>
+          <button type="button" id="drawer-close" class="drawer-close" aria-label="Menü schließen" autofocus>✕</button>
+        </div>
+        <ul class="drawer-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="../../site/kraftschmiede/">Kraftschmiede</a></li>
+          <li><a href="../../site/neurodivergenz/">Neurodivergenz</a></li>
+          <li><a href="../../site/naturheilpraxis/">Naturheilpraxis</a></li>
+          <li><a href="../../site/diagnostik/">Diagnostik</a></li>
+          <li><a href="../../site/fragebogen/">Fragebögen</a></li>
+          <li><a href="../../site/ueber-mich/">Über mich</a></li>
+          <li><a href="../index.html">← Entwurfs-Übersicht</a></li>
+        </ul>
+      </nav>
+    </div>
+  </dialog>
+
+  <main id="main-content">
+    <section class="guide-hero">
+      <div class="container guide-hero-grid">
+        <div>
+          <div class="eyebrow">Willkommen in Weißenburg · Rosenstraße 1</div>
+          <h1>Verstehen schafft Orientierung – für Kinder, Jugendliche &amp; Erwachsene.</h1>
+          <p class="hero-sub">Sich Zeit für den Menschen nehmen, Zuhören, Einfühlen – Zusammenhänge gemeinsam verstehen lernen.</p>
+          <div class="quick-contact-strip">
+            <span><strong>Direkter Kontakt:</strong></span>
+            <a href="tel:004915221767714">0152 217 677 14</a>
+            <span>·</span>
+            <a href="tel:004991419760620">09141 976 062 0</a>
+            <span>·</span>
+            <a href="mailto:info@praxis-lindenmayer.de">info@praxis-lindenmayer.de</a>
+          </div>
+        </div>
+        <aside class="portrait-badge">
+          <img src="../../site/assets/img/Naturheilpraxis-Marion-Lindenmayer-Bodman-Ludwigshafen-Marion_10_NEU.jpg" alt="Marion Lindenmayer" width="425" height="638" />
+          <div class="portrait-caption">Marion Lindenmayer · Heilpraktikerin &amp; über 20 Jahre Krankenschwester</div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="wegweiser-heading">
+      <div class="container">
+        <div class="finder-panel">
+          <div class="eyebrow">Interaktive Orientierung</div>
+          <h2 id="wegweiser-heading">Was führt Sie heute zu mir?</h2>
+          <p>Wählen Sie Ihr Thema aus – die passenden Angebote und der empfohlene Fragebogen für das Erstgespräch werden direkt hervorgehoben.</p>
+
+          <div class="filter-bar" role="group" aria-label="Anliegen auswählen">
+            <button type="button" class="filter-pill" data-filter="alle" aria-pressed="true">Alle Bereiche</button>
+            <button type="button" class="filter-pill" data-filter="kraftschmiede" aria-pressed="false">Kraftschmiede &amp; Lernen</button>
+            <button type="button" class="filter-pill" data-filter="neurodivergenz" aria-pressed="false">Neurodivergenz</button>
+            <button type="button" class="filter-pill" data-filter="naturheilpraxis" aria-pressed="false">Naturheilpraxis</button>
+            <button type="button" class="filter-pill" data-filter="ersttermin" aria-pressed="false">Ersttermin &amp; Fragebögen</button>
+          </div>
+
+          <div class="recommendation-box" aria-live="polite">
+            <div>
+              <strong id="rec-title">Alle Praxisbereiche im Überblick</strong>
+              <p id="rec-text">Wählen Sie oben Ihr Anliegen aus, um direkt die passenden Schwerpunkte und den richtigen Vorab-Fragebogen hervorgehoben zu sehen.</p>
+            </div>
+            <a id="rec-btn" class="btn" href="../../site/fragebogen/">Alle Fragebögen ansehen</a>
+          </div>
+
+          <div class="topic-grid">
+            <article class="topic-card" data-tags="kraftschmiede">
+              <div class="topic-head">
+                <h3>Kraftschmiede</h3>
+                <span class="topic-tag">Kinder &amp; Jugendliche</span>
+              </div>
+              <p>Kinder und junge Menschen dabei zu begleiten, ihre eigene Stärke zu entdecken und ihren individuellen Weg mit Vertrauen, Mut und Selbstvertrauen zu gehen, ist das Herzstück meiner Arbeit.</p>
+              <details>
+                <summary>Was gehört zur Kraftschmiede?</summary>
+                <div class="topic-detail-body">
+                  <ul>
+                    <li>Neurodivergenztraining &amp; Diagnostik/Testverfahren</li>
+                    <li>Reflexintegration (frühkindliche Reflexe)</li>
+                    <li>Audio- &amp; Visualtraining</li>
+                    <li>Kinder- &amp; Jugendcoach, Entwicklungstraining &amp; Lernunterstützung</li>
+                  </ul>
+                </div>
+              </details>
+              <div><a class="btn btn-soft" href="../../site/kraftschmiede/">Mehr zur Kraftschmiede</a></div>
+            </article>
+
+            <article class="topic-card" data-tags="neurodivergenz,kraftschmiede">
+              <div class="topic-head">
+                <h3>Arbeit mit Neurodivergenz</h3>
+                <span class="topic-tag">Verstehen vor Bewerten</span>
+              </div>
+              <p>Manche Menschen denken, fühlen und erleben die Welt anders – zum Beispiel bei ADHS, Autismus, Hochbegabung, Hochsensibilität oder Legasthenie. Gemeinsam stärken wir ein authentisches Selbstbild.</p>
+              <details>
+                <summary>Wobei unterstütze ich konkret?</summary>
+                <div class="topic-detail-body">
+                  <ul>
+                    <li>ADHS/ADS, Autismus-Spektrum, Hochbegabung &amp; Hochsensibilität</li>
+                    <li>Lern-Herausforderungen wie Legasthenie und Dyskalkulie</li>
+                    <li>Ressourcen fördern &amp; Strategien für Schule, Alltag und Beruf entwickeln</li>
+                  </ul>
+                </div>
+              </details>
+              <div><a class="btn btn-soft" href="../../site/neurodivergenz/">Mehr zu Neurodivergenz</a></div>
+            </article>
+
+            <article class="topic-card" data-tags="naturheilpraxis">
+              <div class="topic-head">
+                <h3>Naturheilpraxis</h3>
+                <span class="topic-tag">Komplementärmedizin</span>
+              </div>
+              <p>Komplementärmedizin bedeutet für mich, schulmedizinische Behandlungen sinnvoll zu ergänzen und den Menschen ganzheitlich und interdisziplinär zu begleiten – als Ergänzung, nicht als Ersatz.</p>
+              <details>
+                <summary>Therapie- &amp; Behandlungsschwerpunkte</summary>
+                <div class="topic-detail-body">
+                  <ul>
+                    <li>Kinder- und Jugendheilkunde &amp; Frauenheilkunde</li>
+                    <li>Kinderwunschtherapie &amp; Hormongesundheit</li>
+                    <li>Akupunktur, Infusionstherapie &amp; Immuntherapie (Sanum / Spenglersan)</li>
+                    <li>Validierte Labordiagnostik</li>
+                  </ul>
+                </div>
+              </details>
+              <div><a class="btn btn-soft" href="../../site/naturheilpraxis/">Mehr zur Naturheilpraxis</a></div>
+            </article>
+
+            <article class="topic-card" data-tags="ersttermin,naturheilpraxis,neurodivergenz">
+              <div class="topic-head">
+                <h3>Diagnostik &amp; Vorab-Fragebögen</h3>
+                <span class="topic-tag">Vor dem Ersttermin</span>
+              </div>
+              <p>Bitte füllen Sie den passenden Fragebogen bereits vor unserem ersten Termin in Ruhe zu Hause aus – direkt online im Browser ohne Datenspeicherung oder klassisch als PDF.</p>
+              <details>
+                <summary>Welche Fragebögen gibt es?</summary>
+                <div class="topic-detail-body">
+                  <ul>
+                    <li>Anamnesebogen (Kinder &amp; Erwachsene)</li>
+                    <li>Erhebungsbogen für Eltern &amp; für Jugendliche</li>
+                    <li>Fragebögen zur Augenfunktion &amp; Hörwahrnehmung</li>
+                  </ul>
+                </div>
+              </details>
+              <div><a class="btn btn-soft" href="../../site/fragebogen/">Zu den Fragebögen</a></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="ablauf-heading">
+      <div class="container">
+        <div class="eyebrow">Transparent von Anfang an</div>
+        <h2 id="ablauf-heading">In 3 ruhigen Schritten zum Ersttermin</h2>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Unverbindlicher Kontakt</h3>
+            <p>Rufen Sie mich unter <a href="tel:004915221767714">0152 217 677 14</a> / <a href="tel:004991419760620">09141 976 062 0</a> an oder schreiben Sie an <a href="mailto:info@praxis-lindenmayer.de">info@praxis-lindenmayer.de</a>.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>Fragebogen in Ruhe ausfüllen</h3>
+            <p>Im <a href="../../site/fragebogen/">Fragebogen-Portal</a> beantworten Sie alles ohne Zeitdruck. Nichts wird auf Servern gespeichert – Sie senden Ihre PDF selbst per Mail.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Ausführliches Erstgespräch</h3>
+            <p>In der Praxis in der Rosenstraße 1 nehmen wir uns Zeit für Anamnese, Diagnostik und Ihren persönlichen Therapie- und Begleitungsplan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="praxis-heading">
+      <div class="container">
+        <div class="about-box">
+          <div class="praxis-trio">
+            <img src="../../site/assets/img/JFL02784-scaled.jpg" alt="Praxisraum Naturheilpraxis Marion Lindenmayer" loading="lazy" />
+            <img src="../../site/assets/img/JFL02811-scaled.jpg" alt="Behandlungsraum" loading="lazy" />
+            <img src="../../site/assets/img/JFL02743-768x1152.jpg" alt="Praxisdetail" loading="lazy" />
+          </div>
+          <div>
+            <div class="eyebrow">Praxis in Weißenburg</div>
+            <h2 id="praxis-heading">Einen Ort schaffen, an dem Sie sich gesehen fühlen</h2>
+            <p>Nach über 20 erfüllenden Jahren als Krankenschwester freue ich mich, meine Erfahrungen und mein Wissen nun in meiner therapeutischen Arbeit einzubringen. Hier möchte ich den Menschen mit Ihren Anliegen Zeit und Raum geben.</p>
+            <p><em>„Ich wünsche mir, dass Menschen meine Praxis mit einem besseren Verständnis für sich selbst verlassen, als sie gekommen sind. Denn Verständnis schafft Orientierung, Orientierung gibt Sicherheit – und aus Sicherheit kann Entwicklung entstehen.“</em></p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:14px;">
+              <a class="btn" href="../../site/ueber-mich/">Über Marion Lindenmayer</a>
+              <a class="btn btn-soft" href="../../site/diagnostik/">Mehr zur Diagnostik</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Naturheilpraxis Marion Lindenmayer · Design-Vorschlag 2</p>
+      <ul class="footer-links">
+        <li><a href="../../site/impressum/">Impressum</a></li>
+        <li><a href="../../site/datenschutzerklaerung/">Datenschutzerklärung</a></li>
+        <li><a href="../index.html">Alle Design-Vorschläge</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

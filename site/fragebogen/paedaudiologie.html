@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Fragebogen Pädaudiologie / Hörwahrnehmung</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+<link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="bogen.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="card">
+      <header class="hero">
+        <div class="eyebrow" id="praxis-name"></div>
+        <h1 id="titel"></h1>
+        <p class="lead" id="untertitel"></p>
+        <div class="hinweis-box">
+          Dieser Bogen ersetzt keine ärztliche Diagnostik. Nichts wird auf der Website
+          gespeichert – die Angaben bleiben in diesem Browser, bis Sie selbst die
+          E-Mail senden.
+        </div>
+      </header>
+      <div class="progress-wrap" id="fortschritt-box">
+        <div class="progress-meta"><span id="schritt-label"></span><span id="schritt-zahl"></span></div>
+        <div class="bar"><span id="balken"></span></div>
+      </div>
+      <form id="formular" novalidate></form>
+      <section class="thanks" id="danke">
+        <div class="eyebrow">Vielen Dank</div>
+        <h2>Ihr Bogen ist fertig.</h2>
+        <p class="lead">Am sichersten: PDF herunterladen und in Ihrem eigenen Mailprogramm an info@praxis-lindenmayer.de senden. Die Website speichert nichts.</p>
+        <pre class="zusammenfassung" id="zusammenfassung"></pre>
+                <div class="aktionen">
+          <button type="button" class="btn-primaer" id="pdf">PDF herunterladen</button>
+          <button type="button" class="btn-sekundaer" id="teilen">Teilen</button>
+          <button type="button" class="btn-sekundaer" id="drucken">Drucken</button>
+        </div>
+      </section>
+            <footer class="note">
+        <p style="margin: 0 0 14px;"><a href="index.html">Zurück zur Übersicht</a></p>
+        <p class="legal-links">
+          <a href="../impressum/">Impressum</a> · 
+          <a href="../datenschutzerklaerung/">Datenschutz</a> · 
+          <a href="../cookie-richtlinie-eu/">Cookie-Richtlinie</a>
+        </p>
+        <p style="margin: 4px 0 0; font-size: 0.8rem;">Ihre Angaben bleiben geschützt in Ihrem Browser. Diese Website speichert keine Daten und setzt keine Cookies.</p>
+      </footer>
+    </div>
+  </div>
+  <script src="bogen.js"></script>
+  <script>
+    /* HIER BEARBEITEN — nur diesen Block an ChatGPT / Gemini geben */
+    const EINSTELLUNGEN = {
+      praxisName: "Naturheilpraxis Marion Lindenmayer",
+      titel: "Fragebogen zur Hörwahrnehmung (Pädaudiologie)",
+      untertitel: "Zur auditiven Verarbeitung und Wahrnehmung. Bitte einschätzen, wie gut die Fähigkeiten gelingen und was Ihnen im Alltag auffällt.",
+      dateiname: "Paedaudiologie-Fragebogen-Lindenmayer"
+    };
+
+    const GELINGT = ["ohne Probleme", "leichte Probleme", "deutliche Probleme", "große Probleme", "weiß nicht"];
+    const EMPFINDEN = ["angenehm", "gleichgültig", "unangenehm", "sehr unangenehm"];
+    const HAEUFIGKEIT = ["nie", "gelegentlich", "häufig", "immer"];
+
+    const ABSCHNITTE = [
+      {
+        titel: "Persönliche Angaben",
+        text: "Damit ich den Bogen zuordnen kann.",
+        felder: [
+          { id: "name", art: "text", frage: "Vor- und Nachname des Kindes", pflicht: true },
+          { id: "geburt", art: "datum", frage: "Geburtsdatum", pflicht: true },
+          { id: "wer", art: "auswahl", frage: "Wer füllt den Bogen aus?", optionen: ["Mutter", "Vater", "Lehrer/in", "Großeltern", "Sonstige"], pflicht: true },
+          { id: "schule", art: "text", frage: "Kindergarten / Schule / Klasse", pflicht: false },
+          { id: "email", art: "email", frage: "E-Mail (freiwillig)", pflicht: false },
+          { id: "telefon", art: "telefon", frage: "Telefon", pflicht: false },
+          { id: "datum", art: "datum", frage: "Datum heute", heute: true, pflicht: false }
+        ]
+      },
+      {
+        titel: "Anliegen",
+        text: "Es muss noch nicht fertig formuliert sein.",
+        felder: [
+          { id: "anliegen", art: "langtext", frage: "Was beobachten Sie? Worum geht es Ihnen?", pflicht: true }
+        ]
+      },
+      {
+        titel: "Allgemeine Fragen",
+        text: "Kurze Angaben zu Geburt, Entwicklung und Alltag. Was nicht zutrifft oder unbekannt ist, bitte offen lassen.",
+        felder: [
+          { id: "fruehgeburt", art: "jaNein", frage: "Wurde Ihr Kind früher als zum errechneten Geburtstermin geboren?", pflicht: false },
+          { id: "geburtsverlauf", art: "auswahl", frage: "Wie war der Geburtsverlauf?", optionen: ["spontan, ohne Besonderheiten", "Kaiserschnitt", "Saugglocke", "Zange", "anderer Verlauf"], pflicht: false },
+          { id: "geburt_notiz", art: "text", frage: "Besonderheiten rund um die Geburt", pflicht: false },
+          { id: "sprachentwicklung", art: "jaNein", frage: "Ist oder war Ihr Kind verzögert in der Sprachentwicklung?", pflicht: false },
+          { id: "therapie", art: "jaNein", frage: "Befindet sich Ihr Kind in einer Sprachtherapie oder einer sonstigen Therapie?", pflicht: false },
+          { id: "therapie_welche", art: "text", frage: "Falls ja: welche Therapie und seit wann?", pflicht: false },
+          { id: "diagnosen", art: "jaNein", frage: "Wurden bei Ihrem Kind Diagnosen gestellt (Lese-Rechtschreib-Schwäche, Dyskalkulie, Teilleistungsschwächen, Aufmerksamkeitsdefizitsyndrom, Sprach- oder Sprechstörungen o. Ä.)?", pflicht: false },
+          { id: "diagnosen_welche", art: "text", frage: "Falls ja: welche Diagnosen und wann gestellt?", pflicht: false },
+          { id: "allergien", art: "jaNein", frage: "Hat Ihr Kind Allergien oder Unverträglichkeiten?", pflicht: false },
+          { id: "allergien_welche", art: "text", frage: "Falls ja: welche?", pflicht: false },
+          {
+            id: "allgemein",
+            art: "jaNeinGruppe",
+            frage: "",
+            zeilen: [
+              "Hat Ihr Kind Probleme im Kindergarten oder in der Schule?",
+              "Hat Ihr Kind Schlafprobleme?",
+              "Leidet Ihr Kind unter Kopfschmerzen?",
+              "Ist Ihr Kind eher unruhig?",
+              "Ist Ihr Kind häufig verträumt oder abwesend?",
+              "Ist die Konzentrationsfähigkeit aus Ihrer Sicht altersgerecht?",
+              "Ist Ihr Kind langsam beim Antworten auf gesprochene Fragen?",
+              "Missversteht Ihr Kind häufig Wörter?",
+              "Ist die Intonation Ihres Kindes flach oder monoton?",
+              "Kann Ihr Kind die Melodie eines Liedes gut nachsummen oder nachsingen?"
+            ]
+          }
+        ]
+      },
+      {
+        titel: "Hörvorgeschichte",
+        text: "Rund um Ohren und frühere Hörauffälligkeiten.",
+        felder: [
+          { id: "ohrenentzuendungen", art: "auswahl", frage: "Ohrenentzündungen in der Vorgeschichte?", optionen: ["nie oder selten", "mehrmals", "sehr häufig"], pflicht: false },
+          { id: "paukenerguss", art: "jaNein", frage: "Paukenerguss oder Paukenröhrchen?", pflicht: false },
+          { id: "hoertest", art: "jaNein", frage: "Wurde bereits ein Hörtest gemacht?", pflicht: false },
+          { id: "hoertest_ergebnis", art: "langtext", frage: "Falls ja: wann, wo und mit welchem Ergebnis?", pflicht: false },
+          { id: "hoergeraet", art: "jaNein", frage: "Wird ein Hörgerät getragen?", pflicht: false },
+          { id: "frueh", art: "langtext", frage: "Frühere Hörauffälligkeiten oder Besonderheiten der Sprachentwicklung?", pflicht: false }
+        ]
+      },
+      {
+        titel: "Sprachverstehen im Gespräch",
+        text: "Gemeint ist das Verstehen in ruhiger Umgebung, im Gespräch zu zweit.",
+        felder: [
+          {
+            id: "verstehen",
+            art: "matrix",
+            frage: "Das Kind versteht in Gesprächen zu zweit …",
+            spalten: GELINGT,
+            zeilen: [
+              "… mündliche Aufforderungen beim ersten Mal",
+              "… wenn es den Sprecher nicht sieht (z. B. wenn es von hinten angesprochen wird)",
+              "… wenn schnell gesprochen wird",
+              "… wenn undeutlich (nuschelig) gesprochen wird",
+              "… wenn leise gesprochen wird"
+            ]
+          }
+        ]
+      },
+      {
+        titel: "Selektionsfähigkeit / Hören im Störschall",
+        text: "Wie gut gelingt dem Kind das Verstehen, wenn es im Hintergrund laut ist? Nicht Zutreffendes leer lassen.",
+        felder: [
+          {
+            id: "selektion",
+            art: "matrix",
+            frage: "Das Kind kann …",
+            spalten: GELINGT,
+            zeilen: [
+              "… ein Gespräch verstehen, wenn zwei Personen sprechen",
+              "… ein Gespräch verstehen, wenn mehrere Personen sprechen",
+              "… Gesprochenes bei Hintergrundgeräuschen verstehen (z. B. Straßenlärm)",
+              "… in einer Gruppe dem Gespräch folgen"
+            ]
+          }
+        ]
+      },
+      {
+        titel: "Richtungshören",
+        text: "Wie gut gelingt das Orten von Geräuschen?",
+        felder: [
+          {
+            id: "richtung",
+            art: "matrix",
+            frage: "Das Kind kann …",
+            spalten: GELINGT,
+            zeilen: [
+              "… erkennen, aus welcher Richtung es namentlich gerufen wird",
+              "… die Richtung bewegter Geräusche verfolgen (z. B. vorbeifahrende Autos)",
+              "… Warngeräusche erkennen (z. B. Hupen eines Autos)",
+              "… beim Sport die Zurufe der Mitspieler orten",
+              "… in Gruppengesprächen den jeweiligen Sprecher heraushören"
+            ]
+          }
+        ]
+      },
+      {
+        titel: "Auditives Gedächtnis & Sprache",
+        text: "Merken und Wiedergeben von Gehörtem.",
+        felder: [
+          {
+            id: "gedaechtnis",
+            art: "matrix",
+            frage: "Das Kind kann …",
+            spalten: GELINGT,
+            zeilen: [
+              "… sich Liedtexte und Reime merken",
+              "… Texte oder Gedichte auswendig lernen",
+              "… den Inhalt einer gehörten Geschichte nacherzählen",
+              "… sich mündliche Aufforderungen merken",
+              "… Rhythmen oder Lieder nachklatschen",
+              "… Diktate schreiben, ohne Wörter auszulassen",
+              "… sich den Inhalt längerer Sätze merken"
+            ]
+          }
+        ]
+      },
+      {
+        titel: "Laute unterscheiden",
+        text: "Ähnliche Laute und Wörter heraushören.",
+        felder: [
+          {
+            id: "laute",
+            art: "matrix",
+            frage: "Das Kind kann …",
+            spalten: GELINGT,
+            zeilen: [
+              "… unbekannte Wörter nachsprechen",
+              "… ähnlich klingende Wörter unterscheiden (Haus–Maus, Buch–Tuch)",
+              "… Reimwörter erkennen",
+              "… einzelne Laute in Wörtern heraushören (Anlaut, Auslaut)",
+              "… unterschiedliche Geräusche auseinanderhalten (z. B. Staubsauger oder Küchenmaschine)"
+            ]
+          }
+        ]
+      },
+      {
+        titel: "Geräuschempfinden",
+        text: "Wie empfindet das Kind folgende Geräusche?",
+        felder: [
+          {
+            id: "empfinden",
+            art: "matrix",
+            frage: "Dem Kind sind …",
+            spalten: EMPFINDEN,
+            zeilen: [
+              "laute Geräusche",
+              "starker Lärm (Kindergarten, Schule, Feste)",
+              "schrille Geräusche",
+              "bestimmte Alltagsgeräusche"
+            ]
+          },
+          { id: "empfinden_welche", art: "langtext", frage: "Ggf. welche Alltagsgeräusche sind das?", pflicht: false }
+        ]
+      },
+      {
+        titel: "Verhalten & Alltag",
+        text: "Erste Liste: bitte Ja oder Nein wählen. Zweite Liste: bitte einschätzen, wie häufig es zutrifft.",
+        felder: [
+          {
+            id: "verhalten",
+            art: "jaNeinGruppe",
+            frage: "",
+            zeilen: [
+              "Fragt häufig nach („Was?“, „Wie bitte?“)",
+              "Reagiert verzögert oder inkonsequent auf Ansprache",
+              "Lässt sich durch Geräusche leicht ablenken",
+              "Hat Schwierigkeiten, Anweisungen zu folgen",
+              "Verwechselt ähnlich klingende Wörter",
+              "Spricht sehr laut oder sehr leise",
+              "Wirkt in lauter Umgebung überfordert oder zieht sich zurück"
+            ]
+          },
+          {
+            id: "verhalten_haeufigkeit",
+            art: "matrix",
+            frage: "Das Kind …",
+            spalten: HAEUFIGKEIT,
+            zeilen: [
+              "… ist schnell aufbrausend oder wird schnell wütend",
+              "… verhält sich gegenüber Erwachsenen trotzig bzw. herausfordernd, verweigert Bitten oder bricht Regeln",
+              "… reagiert deutlich mit Stress auf Veränderungen des Alltags oder der Umgebung",
+              "… hat wenig Interesse an Fantasiespielen, z. B. Rollenspielen, oder an Geschichten über Fantasieereignisse",
+              "… hat Schwierigkeiten, Freundschaften mit Gleichaltrigen zu schließen",
+              "… geht ungern in die Schule"
+            ]
+          }
+        ]
+      },
+      {
+        titel: "Schule & Unterricht",
+        text: "Rückmeldungen aus dem Schulalltag.",
+        felder: [
+          {
+            id: "schule_beob",
+            art: "jaNeinGruppe",
+            frage: "",
+            zeilen: [
+              "Versteht schlecht, wenn es in der Klasse laut ist",
+              "Überhört oder missversteht Arbeitsanweisungen",
+              "Kommt bei Diktaten schlecht mit",
+              "Fragt in der Schule häufig bei Mitschülern nach",
+              "Wirkt im Unterricht unaufmerksam oder abwesend",
+              "Sitzt weit vorne oder braucht Blickkontakt, um zu verstehen",
+              "Kann mündlichem Unterricht über längere Zeit schlecht folgen",
+              "Ist mündlich deutlich besser als schriftlich (oder umgekehrt)",
+              "Ermüdet gegen Ende des Schultags stark"
+            ]
+          },
+          { id: "nachteilsausgleich", art: "jaNein", frage: "Wurde in der Schule ein Nachteilsausgleich oder Förderbedarf besprochen?", pflicht: false },
+          { id: "schule_rueckmeldung", art: "langtext", frage: "Rückmeldungen der Schule oder Lehrkräfte?", pflicht: false }
+        ]
+      },
+      {
+        titel: "Koordination & Sprache",
+        text: "Bitte einschätzen, wie häufig das Beschriebene zutrifft.",
+        felder: [
+          {
+            id: "koordination",
+            art: "matrix",
+            frage: "Das Kind …",
+            spalten: HAEUFIGKEIT,
+            zeilen: [
+              "… hat Schwierigkeiten beim Anziehen, z. B. etwas zuknöpfen, Schleifen binden",
+              "… hat Schwierigkeiten bei Ballspielen",
+              "… ist Bettnässer",
+              "… hat Schwierigkeiten mit dem Schreiben",
+              "… hat Leseprobleme",
+              "… hat Rechtschreibprobleme",
+              "… hat Mühe, beim Sprechen bzw. Zuhören den Blickkontakt zum Gesprächspartner zu halten"
+            ]
+          }
+        ]
+      },
+      {
+        titel: "Aufmerksamkeit",
+        text: "Bitte einschätzen, wie häufig das Beschriebene zutrifft.",
+        felder: [
+          {
+            id: "aufmerksamkeit",
+            art: "matrix",
+            frage: "Das Kind …",
+            spalten: HAEUFIGKEIT,
+            zeilen: [
+              "… kann in Gruppensituationen oder bei Spielen kaum abwarten, bis es dran ist",
+              "… platzt mit der Antwort heraus, bevor die Frage beendet wurde",
+              "… wechselt von einer unvollendeten Tätigkeit oder Handlung zur nächsten",
+              "… hat Mühe, leise und ruhig zu spielen",
+              "… unterbricht oder stört andere Kinder, es bricht beispielsweise in Spiele anderer Kinder ein",
+              "… verliert Dinge, die es für Aufgaben oder Aktivitäten in der Schule oder zu Hause braucht (Spielzeug, Stifte, Bücher usw.)"
+            ]
+          }
+        ]
+      },
+      {
+        titel: "Sonstiges",
+        felder: [
+          { id: "sonstiges", art: "langtext", frage: "Gibt es noch etwas, das ich wissen sollte?", pflicht: false }
+        ]
+      }
+    ];
+
+    Bogen.starten(EINSTELLUNGEN, ABSCHNITTE);
+  </script>
+</body>
+</html>

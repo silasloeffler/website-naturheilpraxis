@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Erhebungsbogen für Eltern</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+<link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="bogen.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="card">
+      <header class="hero">
+        <div class="eyebrow" id="praxis-name"></div>
+        <h1 id="titel"></h1>
+        <p class="lead" id="untertitel"></p>
+        <div class="hinweis-box">
+          Nichts wird auf der Website gespeichert. Ihre Angaben bleiben in diesem Browser
+          und gehen erst an die Praxis, wenn Sie selbst die E-Mail senden.
+          Pro Bildschirm nur ein Thema — alle 72 Fragen aus dem Papierbogen sind enthalten.
+        </div>
+      </header>
+      <div class="progress-wrap" id="fortschritt-box">
+        <div class="progress-meta"><span id="schritt-label"></span><span id="schritt-zahl"></span></div>
+        <div class="bar"><span id="balken"></span></div>
+      </div>
+      <form id="formular" novalidate></form>
+      <section class="thanks" id="danke">
+        <div class="eyebrow">Vielen Dank</div>
+        <h2>Der Bogen ist fertig.</h2>
+        <p class="lead">PDF laden und in Ihrem Mailprogramm an info@praxis-lindenmayer.de senden. Die Website speichert nichts.</p>
+        <pre class="zusammenfassung" id="zusammenfassung"></pre>
+                <div class="aktionen">
+          <button type="button" class="btn-primaer" id="pdf">PDF herunterladen</button>
+          <button type="button" class="btn-sekundaer" id="teilen">Teilen</button>
+          <button type="button" class="btn-sekundaer" id="drucken">Drucken</button>
+        </div>
+      </section>
+            <footer class="note">
+        <p style="margin: 0 0 14px;"><a href="index.html">Zurück zur Übersicht</a></p>
+        <p class="legal-links">
+          <a href="../impressum/">Impressum</a> · 
+          <a href="../datenschutzerklaerung/">Datenschutz</a> · 
+          <a href="../cookie-richtlinie-eu/">Cookie-Richtlinie</a>
+        </p>
+        <p style="margin: 4px 0 0; font-size: 0.8rem;">Ihre Angaben bleiben geschützt in Ihrem Browser. Diese Website speichert keine Daten und setzt keine Cookies.</p>
+      </footer>
+    </div>
+  </div>
+  <script src="bogen.js"></script>
+  <script>
+    /* HIER BEARBEITEN — nur diesen Block an ChatGPT / Gemini geben */
+    const EINSTELLUNGEN = {
+      praxisName: "Marion Lindenmayer · Heilpraktikerin & Kinesiologin",
+      titel: "Erhebungsbogen für Eltern",
+      untertitel: "Schwangerschaft, Geburt, Entwicklung des Kindes und aktuelle Situation.",
+      dateiname: "Erhebungsbogen-Eltern-Lindenmayer"
+    };
+
+    function gruppe(titel, text, zeilen, id) {
+      return {
+        titel, text,
+        felder: [{ id, art: "jaNeinGruppe", frage: "Bitte jeweils Ja oder Nein tippen.", zeilen }]
+      };
+    }
+
+    const ABSCHNITTE = [
+      {
+        titel: "Zum Kind",
+        text: "Zuerst die Angaben, damit ich den Bogen zuordnen kann.",
+        felder: [
+          { id: "kind_name", art: "text", frage: "Name des Kindes", pflicht: true },
+          { id: "kind_geburt", art: "datum", frage: "Geburtsdatum", pflicht: true },
+          { id: "kita", art: "text", frage: "Kindergarten / Klasse", pflicht: false },
+          { id: "datum", art: "datum", frage: "Datum heute", heute: true, pflicht: false }
+        ]
+      },
+      gruppe("Geburt und erste Monate", "Fragen 1–5", [
+        "War Ihr Kind eine Kaiserschnittgeburt?",
+        "War der Geburtsvorgang stressig für Mutter und Kind?",
+        "Gab es wehenfördernde oder Wehen hemmende Maßnahmen?",
+        "Lag Ihr Kind in den ersten Monaten überwiegend auf dem Rücken?",
+        "Ist Ihr Kind ein Zehen oder Fersengänger?"
+      ], "g_geburt"),
+      gruppe("Sinne und Angst", "Fragen 6–9", [
+        "Reagiert Ihr Kind übergebührlich empfindlich auf Geräusche?",
+        "Reagiert Ihr Kind übergebührlich empfindlich auf Licht / Helligkeit?",
+        "Reagiert Ihr Kind übergebührlich empfindlich auf Berührung?",
+        "Ist Ihr Kind überdurchschnittlich ängstlich?",
+        "Fällt es Ihrem Kind schwer, eine feste Faust zu machen?",
+        "Hat Ihr Kind Angst vor der Schule (Bauchschmerzen, Übelkeit usw.)?"
+      ], "g_sinne"),
+      gruppe("Schreiben und Haltung", "Fragen 10–16", [
+        "Hält Ihr Kind den Stift fest oder verkrampft?",
+        "Hat Ihr Kind wenig Lust zu schreiben, ermüdet es sehr schnell beim Schreiben?",
+        "Spricht Ihr Kind eher undeutlich?",
+        "Schlechte Körper-/Sitzhaltung — stützt Ihr Kind beim Sitzen am Tisch häufig den Kopf in eine oder beide Hände?",
+        "Räkelt und streckt sich Ihr Kind häufig beim Sitzen (Kopf nach hinten — Beine nach vorne)?",
+        "Hat Ihr Kind Gleichgewichtsprobleme?",
+        "Hat Ihr Kind Schwierigkeiten, von der Tafel abzuschreiben?"
+      ], "g_schreiben"),
+      gruppe("Lernen und Schule", "Fragen 17–25", [
+        "Arbeitet Ihr Kind eher zu langsam?",
+        "Fragt Ihr Kind oft nach oder fragt oft „was“?",
+        "Leidet Ihr Kind an Reiseübelkeit, Höhenangst oder Schwindel?",
+        "Verdreht Ihr Kind Buchstaben, zum Beispiel b und d, oder schreibt in Spiegelschrift?",
+        "Legt Ihr Kind beim Schreiben das Blatt im 90°-Winkel vor sich oder legt dabei den Kopf fast auf den Tisch?",
+        "Hat es Schwierigkeiten in Rechtschreibung, Grammatik oder Rechnen?",
+        "Lässt Ihr Kind beim Lesen oft Buchstaben oder Wörter aus?",
+        "Ist Ihr Kind leicht reizbar, schnell wütend?",
+        "Hat Ihr Kind Leseschwierigkeiten (zu langsam / fehlendes Leseverständnis)?"
+      ], "g_schule"),
+      gruppe("Entwicklung und Alltag", "Fragen 26–36", [
+        "Hat Ihr Kind über das Alter von 5 Jahren hinaus nachts eingenässt?",
+        "Wirkt Ihr Kind oft unorganisiert und vergisst oft etwas?",
+        "Neigt es zur Schwatzhaftigkeit bzw. redet es auffallend viel?",
+        "Hat Ihr Kind das Krabbeln ausgelassen?",
+        "Schlingt Ihr Kind beim Schreiben seine Beine um die Stuhlbeine?",
+        "Hat Ihr Kind Probleme, einen Ball zu fangen?",
+        "Hat Ihr Kind Probleme beim Schwimmenlernen, vor allem beim Brustschwimmen?",
+        "Hat Ihr Kind Schwierigkeiten, über längere Zeit still zu sitzen?",
+        "Fällt Ihrem Kind das Lernen schwer?",
+        "Ermüdet Ihr Kind schnell beim Lesen?",
+        "Liebt Ihr Kind Routine?"
+      ], "g_alltag"),
+      gruppe("Gesundheit und Gefühle", "Fragen 37–44", [
+        "Leidet Ihr Kind an Asthma, Allergien oder häufigen Infekten?",
+        "Flüchtet sich Ihr Kind gerne in eine Fantasiewelt?",
+        "Ist Ihr Kind oft weinerlich?",
+        "Kann sich Ihr Kind schlecht konzentrieren?",
+        "Trägt oder trug Ihr Kind eine Zahnspange?",
+        "Sind Zahnfehlstellungen zu erkennen / Gotischer Gaumen?",
+        "Hat Ihr Kind einen übermäßig starken Speichelfluss?",
+        "Hat Ihr Kind sehr lange Daumen gelutscht?"
+      ], "g_gesundheit"),
+      gruppe("Körper und Aufmerksamkeit", "Fragen 45–58", [
+        "Ist Ihr Kind zappelig (vor allem, wenn es auf einem Stuhl mit Lehne sitzt)?",
+        "Hat Ihr Kind eine schlechte Balance / Koordination?",
+        "Hat Ihr Kind Sehschwierigkeiten?",
+        "Hat Ihr Kind eine schlechte Handschrift?",
+        "Kann Ihr Kind schlecht Augenkontakt halten?",
+        "Kann Ihr Kind Gefühle schlecht ausdrücken?",
+        "Hat Ihr Kind eine schlechte Impulskontrolle?",
+        "Hat Ihr Kind regelmäßig Kopfschmerzen?",
+        "Ermüdet Ihr Kind leicht?",
+        "Hat Ihr Kind ein geringes Selbstvertrauen / Selbstwertgefühl?",
+        "Ist Ihr Kind kurzatmig?",
+        "Hat Ihr Kind Koordinationsprobleme?",
+        "Ist Ihr Kind unordentlich?",
+        "Hat Ihr Kind eine schlechte räumliche Orientierung?"
+      ], "g_koerper"),
+      gruppe("Schlaf, Haltung, Abgrenzung", "Fragen 59–72", [
+        "Hat Ihr Kind ein schwaches Immunsystem?",
+        "Leidet Ihr Kind an Kurzsichtigkeit oder Leseschwäche?",
+        "Hat Ihr Kind eine schlechte Körperhaltung?",
+        "Fehlt es Ihrem Kind an Aufmerksamkeit und kann es sich schlecht konzentrieren?",
+        "Ist Ihr Kind schüchtern?",
+        "Ist Ihr Kind motorisch unruhig / hyperaktiv?",
+        "Leidet Ihr Kind an einer Lese-Rechtschreib-Schwäche / schlechte Handschrift?",
+        "Leidet Ihr Kind an Schlafstörungen?",
+        "Hat Ihr Kind eine Fußfehlstellung und Gangstörungen?",
+        "Knirscht Ihr Kind mit den Zähnen?",
+        "Hat Ihr Kind Probleme, Entscheidungen zu treffen?",
+        "Ist Ihr Kind ungeduldig?",
+        "Ist Ihr Kind oft antriebslos?",
+        "Fällt es Ihrem Kind schwer, sich abzugrenzen und „Nein“ zu sagen?"
+      ], "g_abschluss"),
+      {
+        titel: "Bemerkungen",
+        felder: [
+          { id: "bemerkungen", art: "langtext", frage: "Bemerkungen", pflicht: false }
+        ]
+      }
+    ];
+
+    Bogen.starten(EINSTELLUNGEN, ABSCHNITTE);
+  </script>
+</body>
+</html>

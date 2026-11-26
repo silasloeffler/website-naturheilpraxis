@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anamnesebogen</title>
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="shortcut icon" href="favicon.ico" />
+  <link rel="apple-touch-icon" href="favicon.png" />
+<link rel="stylesheet" href="../assets/css/fonts.css" />
+  <link rel="stylesheet" href="bogen.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="card">
+      <header class="hero">
+        <div class="eyebrow" id="praxis-name"></div>
+        <h1 id="titel"></h1>
+        <p class="lead" id="untertitel"></p>
+        <div class="hinweis-box">
+          Nichts wird auf der Website gespeichert. Ihre Angaben bleiben in diesem Browser.
+          Erst wenn Sie selbst die E-Mail senden, gehen sie an die Praxis.
+          Leere Zeilen bei Listen bedeuten „trifft nicht zu“.
+        </div>
+      </header>
+      <div class="progress-wrap" id="fortschritt-box">
+        <div class="progress-meta">
+          <span id="schritt-label"></span>
+          <span id="schritt-zahl"></span>
+        </div>
+        <div class="bar"><span id="balken"></span></div>
+      </div>
+      <form id="formular" novalidate></form>
+      <section class="thanks" id="danke">
+        <div class="eyebrow">Vielen Dank</div>
+        <h2>Ihr Bogen ist fertig.</h2>
+        <p class="lead">Am sichersten: PDF herunterladen und in Ihrem eigenen Mailprogramm an info@praxis-lindenmayer.de senden. Die Website speichert nichts.</p>
+        <pre class="zusammenfassung" id="zusammenfassung"></pre>
+                <div class="aktionen">
+          <button type="button" class="btn-primaer" id="pdf">PDF herunterladen</button>
+          <button type="button" class="btn-sekundaer" id="teilen">Teilen</button>
+          <button type="button" class="btn-sekundaer" id="drucken">Drucken</button>
+        </div>
+      </section>
+            <footer class="note">
+        <p style="margin: 0 0 14px;"><a href="index.html">Zurück zur Übersicht</a></p>
+        <p class="legal-links">
+          <a href="../impressum/">Impressum</a> · 
+          <a href="../datenschutzerklaerung/">Datenschutz</a> · 
+          <a href="../cookie-richtlinie-eu/">Cookie-Richtlinie</a>
+        </p>
+        <p style="margin: 4px 0 0; font-size: 0.8rem;">Ihre Angaben bleiben geschützt in Ihrem Browser. Diese Website speichert keine Daten und setzt keine Cookies.</p>
+      </footer>
+    </div>
+  </div>
+  <script src="bogen.js"></script>
+  <script>
+    /* HIER BEARBEITEN — nur diesen Block an ChatGPT / Gemini geben */
+    const EINSTELLUNGEN = {
+      praxisName: "Naturheilpraxis Marion Lindenmayer",
+      titel: "Allgemeiner Gesundheitsfragebogen",
+      untertitel: "Liebe Patientin, lieber Patient! Je mehr ich über Sie erfahre, desto besser kann ich mich auf Ihren Besuch vorbereiten und Sie gesundheitlich unterstützen. In diesem Sinne bitte ich Sie, den Bogen auszufüllen und ihn mir frühzeitig zukommen zu lassen. Herzlichen Dank für Ihre Mitarbeit!",
+      dateiname: "Anamnesebogen-Lindenmayer"
+    };
+
+    const FREQ = ["(fast) nie", "ab & zu", "häufig", "(fast) immer", "derzeit"];
+    const ESSEN = ["(fast) nie", "ab & zu", "mehrmals/Woche", "1× täglich", "mehrmals täglich"];
+
+    const ABSCHNITTE = [
+      {
+        titel: "Persönliche Angaben",
+        text: "Damit ich den Bogen zuordnen und Sie erreichen kann.",
+        felder: [
+          { id: "name", art: "text", frage: "Name", pflicht: true },
+          { id: "vorname", art: "text", frage: "Vorname", pflicht: true },
+          { id: "geburt", art: "datum", frage: "Geburtsdatum", pflicht: true },
+          { id: "strasse", art: "text", frage: "Straße und Hausnummer", pflicht: true },
+          { id: "plz", art: "text", frage: "Postleitzahl", pflicht: true },
+          { id: "ort", art: "text", frage: "Ort", pflicht: true },
+          { id: "email", art: "email", frage: "E-Mail", pflicht: true },
+          { id: "festnetz", art: "telefon", frage: "Telefon Festnetz", pflicht: false },
+          { id: "mobil", art: "telefon", frage: "Mobil", pflicht: true },
+          { id: "kasse", art: "text", frage: "Krankenkasse", pflicht: false },
+          { id: "groesse", art: "text", frage: "Größe", pflicht: false },
+          { id: "gewicht", art: "text", frage: "Gewicht", pflicht: false },
+          { id: "hausarzt", art: "text", frage: "Hausarzt / Hausärztin", pflicht: false }
+        ]
+      },
+      {
+        titel: "Ihr Anliegen",
+        text: "Es muss noch nicht fertig formuliert sein.",
+        felder: [
+          { id: "anliegen", art: "langtext", frage: "Welches Anliegen führt Sie zu mir?", pflicht: true }
+        ]
+      },
+      {
+        titel: "Erkrankungen der Familie",
+        text: "Bitte ankreuzen, bei wem es vorkommt. Mehrere Personen sind möglich.",
+        felder: [
+          {
+            id: "familie",
+            art: "familie",
+            frage: "Welche Erkrankungen gibt es in der Familie?",
+            zeilen: [
+              "Bluthochdruck", "Diabetes", "Herzinfarkt", "Schlaganfall",
+              "Krebserkrankung", "Neurodermitis / Allergie / Asthma",
+              "Depression / Nervenleiden"
+            ],
+            spalten: ["Mutter", "Vater", "Geschwister"]
+          },
+          { id: "krebs_welche", art: "text", frage: "Falls Krebserkrankung: welche?", pflicht: false },
+          { id: "familie_andere", art: "langtext", frage: "Andere wichtige Erkrankungen in der Familie", pflicht: false },
+          { id: "mutter_verstorben", art: "jaNein", frage: "Mutter verstorben?", pflicht: false },
+          { id: "mutter_details", art: "text", frage: "Falls ja: wann, in welchem Alter, woran?", pflicht: false },
+          { id: "vater_verstorben", art: "jaNein", frage: "Vater verstorben?", pflicht: false },
+          { id: "vater_details", art: "text", frage: "Falls ja: wann, in welchem Alter, woran?", pflicht: false }
+        ]
+      },
+      {
+        titel: "Eigene Erkrankungen",
+        text: "Welche Erkrankungen gab oder gibt es bei Ihnen selbst — und seit wann?",
+        felder: [
+          {
+            id: "eigene",
+            art: "checks",
+            frage: "Bitte Zutreffendes ankreuzen und bei Bedarf „seit …“ ergänzen.",
+            optionen: [
+              { id: "bluthochdruck", label: "Bluthochdruck", extra: "seit" },
+              { id: "herzinfarkt", label: "Herzinfarkt", extra: "seit" },
+              { id: "kHK", label: "Koronare Herzkrankheit", extra: "seit" },
+              { id: "schlaganfall", label: "Schlaganfall", extra: "seit" },
+              { id: "rhythmus", label: "Herzrhythmusstörungen", extra: "seit" },
+              { id: "thrombose", label: "Thrombose", extra: "seit" },
+              { id: "embolie", label: "Lungenembolie", extra: "seit" },
+              { id: "diabetes", label: "Diabetes mellitus", extra: "seit" },
+              { id: "asthma", label: "Asthma", extra: "seit" },
+              { id: "copd", label: "COPD / Emphysem", extra: "seit" },
+              { id: "reizdarm", label: "Reizdarm", extra: "seit" },
+              { id: "krebs", label: "Krebserkrankung", extra: "seit / welche" },
+              { id: "schilddruese", label: "Schilddrüsenerkrankung", extra: "seit" },
+              { id: "niere", label: "Nierenerkrankung", extra: "seit" },
+              { id: "darm", label: "Chron. Darmerkrankung", extra: "seit" },
+              { id: "leber", label: "Lebererkrankung", extra: "seit" },
+              { id: "rheuma", label: "Rheuma", extra: "seit" },
+              { id: "tinnitus", label: "Hörsturz / Tinnitus", extra: "seit" },
+              { id: "psyche", label: "Depression / Nervenleiden", extra: "seit" },
+              { id: "neurodermitis", label: "Neurodermitis", extra: "seit" },
+              { id: "heuschnupfen", label: "Heuschnupfen", extra: "seit" },
+              { id: "allergien", label: "Andere Allergien", extra: "welche / seit" }
+            ]
+          },
+          { id: "allergietest", art: "text", frage: "Der letzte Allergietest war im Jahr", pflicht: false },
+          { id: "allergietest_welche", art: "text", frage: "Wenn ja: welche Allergien?", pflicht: false },
+          { id: "weitere_erkrankungen", art: "langtext", frage: "Welche Erkrankungen gibt oder gab es bei Ihnen noch — und (seit) wann?", pflicht: false },
+          { id: "operationen", art: "langtext", frage: "Gibt es bedeutsame Operationen, Unfälle oder Verletzungen, insbesondere der Halswirbelsäule?", pflicht: false }
+        ]
+      },
+      {
+        titel: "Laborwerte",
+        text: "Gab es bei früheren Laboruntersuchungen einmal Auffälligkeiten?",
+        felder: [
+          { id: "labor_nie", art: "jaNein", frage: "Noch nie auffällig?", pflicht: false },
+          {
+            id: "labor",
+            art: "mehrfach",
+            frage: "Auffällig war schon einmal:",
+            optionen: [
+              "Leberwert", "Nierenwert", "Blutzuckerwert", "Schilddrüsenwert",
+              "Cholesterin", "Entzündungswert", "Eisenmangel", "Blutarmut"
+            ]
+          }
+        ]
+      },
+      {
+        titel: "Beschwerden: Atemwege & Schlaf",
+        text: "Leiden Sie oder litten Sie früher an folgenden Beschwerden? Nicht Zutreffendes leer lassen.",
+        felder: [
+          {
+            id: "symptome_atem",
+            art: "matrix",
+            frage: "Bitte Häufigkeit wählen",
+            spalten: FREQ,
+            zeilen: [
+              "Husten", "Auswurf", "Schleimgefühl im Hals oder Rachen",
+              "Verstopfte Nase / Naselaufen / Niesen",
+              "Luftnot bei Anstrengung", "Luftnot in körperlicher Ruhe",
+              "Engegefühl / Beklemmung der Brust",
+              "Einschlafstörung", "Durchschlafstörung", "Schnarchen",
+              "Nächtliche Atemauffälligkeiten / -pausen"
+            ]
+          }
+        ]
+      },
+      {
+        titel: "Beschwerden: Energie & Kopf",
+        felder: [
+          {
+            id: "symptome_energie",
+            art: "matrix",
+            frage: "Bitte Häufigkeit wählen",
+            spalten: FREQ,
+            zeilen: [
+              "Nächtliches Wasserlassen", "Nächtliches Zähneknirschen",
+              "Morgendliche Unausgeschlafenheit", "Müdigkeit am Tage",
+              "Rasche Erschöpfung bei Anstrengung",
+              "Konzentrationsstörung", "Gedächtnisstörung", "Schwindel",
+              "Heißhungerattacken", "Appetitlosigkeit", "Mundgeruch", "Kopfschmerzen"
+            ]
+          }
+        ]
+      },
+      {
+        titel: "Beschwerden: Körper & Befinden",
+        felder: [
+          {
+            id: "symptome_koerper",
+            art: "matrix",
+            frage: "Bitte Häufigkeit wählen",
+            spalten: FREQ,
+            zeilen: [
+              "Rückenschmerzen: Halswirbelsäule",
+              "Rückenschmerzen: Lendenwirbelsäule",
+              "Hüftprobleme / -schmerzen", "Knieprobleme / -schmerzen",
+              "Sonstige Gelenkbeschwerden", "Muskel- oder Wadenkrämpfe", "Muskelschwäche",
+              "Antriebslosigkeit / Lustlosigkeit", "Traurigkeit / Depressivität", "Ängste",
+              "Vermehrtes Schwitzen tagsüber", "Vermehrtes Schwitzen nächtlich",
+              "Haarausfall", "Hautprobleme (Jucken, Rötung, Akne, …)",
+              "Gehäuftes Wasserlassen", "Augentrockenheit", "Mundtrockenheit",
+              "Wassereinlagerungen (Hände? Füße?)"
+            ]
+          }
+        ]
+      },
+      {
+        titel: "Infekte",
+        felder: [
+          { id: "grippe", art: "zahl", frage: "Grippe / Erkältung o. Ä.: in den letzten 5 Jahren durchschnittlich … mal pro Jahr", min: 0, pflicht: false },
+          { id: "blase", art: "zahl", frage: "Blasenentzündungen: in den letzten 5 Jahren durchschnittlich … mal pro Jahr", min: 0, pflicht: false },
+          { id: "antibiotika_kind", art: "zahl", frage: "Antibiotikabehandlungen in Ihren ersten 5 Lebensjahren insgesamt (egal ob Erkältung, Blase, Zähne, Operationen …)", min: 0, pflicht: false },
+          { id: "antibiotika_10", art: "zahl", frage: "Antibiotikabehandlungen in den letzten 10 Jahren insgesamt", min: 0, pflicht: false },
+          { id: "impfstatus", art: "auswahl", frage: "Wie ist Ihr Impfstatus?", optionen: ["nach STIKO-Empfehlung vollständig", "teilweise geimpft", "nicht geimpft", "unsicher / weiß ich nicht"], pflicht: false },
+          { id: "impf_details", art: "langtext", frage: "Anmerkungen zur Impfhistorie (z. B. bestimmte Impfungen, letzte Auffrischung, Reaktionen)?", pflicht: false }
+        ]
+      },
+      {
+        titel: "Verdauung",
+        felder: [
+          { id: "stuhl_tag", art: "text", frage: "Wie oft haben Sie Stuhlgang? … mal pro Tag", pflicht: false },
+          { id: "stuhl_woche", art: "text", frage: "Wenn nicht täglich: … mal pro Woche", pflicht: false },
+          { id: "stuhl_konsistenz", art: "auswahl", frage: "Konsistenz des Stuhls überwiegend", optionen: ["hart", "normal", "breiig", "Durchfall", "wechselnd"] },
+          {
+            id: "verdauung",
+            art: "matrix",
+            frage: "Verdauungsbeschwerden",
+            spalten: FREQ,
+            zeilen: [
+              "Blähungen", "Bauchschmerzen / -krämpfe", "Völlegefühle",
+              "Übelkeit", "Erbrechen", "Sodbrennen",
+              "Saures Aufstoßen", "Vermehrtes Aufstoßen (nicht sauer)"
+            ]
+          }
+        ]
+      },
+      {
+        titel: "Lebensstil",
+        felder: [
+          { id: "rauchen", art: "auswahl", frage: "Rauchgewohnheiten", optionen: [
+            "Ich bin Nichtraucher/in — immer schon",
+            "Ich bin Nichtraucher/in, habe früher geraucht",
+            "Ich rauche derzeit"
+          ] },
+          { id: "rauchen_seit", art: "text", frage: "Falls früher geraucht: seit … Jahren rauchfrei, damals ca. … Zigaretten am Tag", pflicht: false },
+          { id: "rauchen_jetzt", art: "text", frage: "Falls Sie rauchen: durchschnittlich … Zigaretten pro Tag", pflicht: false },
+          { id: "gewicht_10", art: "auswahl", frage: "Körpergewicht in den letzten 10 Jahren unterm Strich", optionen: [
+            "kaum verändert", "abgenommen", "zugenommen"
+          ] },
+          { id: "gewicht_kg", art: "text", frage: "Falls verändert: um ca. … kg", pflicht: false },
+          { id: "sport", art: "jaNein", frage: "Treiben Sie regelmäßig Sport?", pflicht: false },
+          { id: "sport_details", art: "text", frage: "Falls ja: wie oft pro Woche, wie viele Minuten, welche Sportart(en)?", pflicht: false }
+        ]
+      },
+      {
+        titel: "Zähne, Trinken, Unverträglichkeiten",
+        felder: [
+          { id: "amalgam_jetzt", art: "jaNein", frage: "Tragen Sie aktuell Amalgamfüllungen?", pflicht: false },
+          { id: "amalgam_jetzt_zahl", art: "zahl", frage: "Falls ja: wie viele Amalgamfüllungen?", min: 0, pflicht: false },
+          { id: "amalgam_frueher", art: "jaNein", frage: "Hatten Sie früher Amalgamfüllungen, die inzwischen entfernt wurden?", pflicht: false },
+          { id: "amalgam_frueher_zahl", art: "zahl", frage: "Falls ja: wie viele hatten Sie?", min: 0, pflicht: false },
+          { id: "implantate", art: "jaNein", frage: "Haben Sie Implantate?", pflicht: false },
+          { id: "implantate_zahl", art: "zahl", frage: "Falls ja: wie viele Implantate?", min: 0, pflicht: false },
+          { id: "kronen", art: "jaNein", frage: "Überkronte Zähne?", pflicht: false },
+          { id: "kronen_zahl", art: "zahl", frage: "Falls ja: wie viele überkronte Zähne?", min: 0, pflicht: false },
+          { id: "wurzel", art: "jaNein", frage: "Wurzelgefüllte / tote Zähne?", pflicht: false },
+          { id: "wurzel_zahl", art: "zahl", frage: "Falls ja: wie viele?", min: 0, pflicht: false },
+          { id: "zahnfleischbluten", art: "jaNein", frage: "Leiden Sie unter Zahnfleischbluten?", pflicht: false },
+          { id: "weisheitszaehne", art: "jaNein", frage: "Wurden in letzter Zeit Weisheitszähne entfernt?", pflicht: false },
+          { id: "trinken", art: "text", frage: "Wie viel Liter trinken Sie durchschnittlich pro Tag (alle Getränke)?", pflicht: false },
+          { id: "unvertraeglich", art: "langtext", frage: "Gibt es Nahrungsmittel, die Ihnen (egal wie) nicht gut bekommen?", pflicht: false }
+        ]
+      },
+      {
+        titel: "Ernährung",
+        text: "Wie oft essen/trinken Sie durchschnittlich folgende Nahrungsmittel?",
+        felder: [
+          {
+            id: "essen",
+            art: "matrix",
+            frage: "Bitte Häufigkeit wählen",
+            spalten: ESSEN,
+            zeilen: [
+              "Milch", "Quark", "Joghurt", "Käse", "Eier",
+              "Brot / Brötchen", "Müsli", "Nudeln", "Kuchen", "Süßigkeiten",
+              "Fleisch", "Fisch", "Wurst", "Gemüse", "Obst",
+              "Kaffee", "Tee", "Wasser mit / ohne Kohlensäure",
+              "Fruchtsäfte", "Coca Cola", "Süßgetränke",
+              "Bier (Gläser)", "Wein (Gläser)"
+            ]
+          }
+        ]
+      },
+      {
+        titel: "Leben und Erwartungen",
+        felder: [
+          { id: "geburtsart", art: "auswahl", frage: "Wie wurden Sie geboren?", optionen: ["spontane Geburt", "per Kaiserschnitt", "weiß ich nicht"] },
+          { id: "beziehung", art: "mehrfach", frage: "Beziehungssituation", optionen: [
+            "allein lebend", "in fester Partnerschaft", "geschieden", "verheiratet", "kinderlos"
+          ] },
+          { id: "kinder_zahl", art: "zahl", frage: "Ich habe … Kind/-er", min: 0, pflicht: false },
+          { id: "beruf", art: "text", frage: "Derzeitige berufliche Tätigkeit", pflicht: false },
+          { id: "wochenstunden", art: "zahl", frage: "Wochenarbeitszeit in Stunden", min: 0, pflicht: false },
+          {
+            id: "medikamente",
+            art: "zeilen",
+            klasse: "medis",
+            frage: "Alle aktuellen Medikamente und Nahrungsergänzungsmittel (inkl. Verhütung, Sprays, Schmerz-, Allergie- und Schlaftabletten). Wenn auf der Packung eine Menge steht, bitte angeben, z. B. Ramipril 5 mg.",
+            spalten: [
+              { id: "name", label: "Medikament" },
+              { id: "morgens", label: "morgens" },
+              { id: "mittags", label: "mittags" },
+              { id: "abends", label: "abends" },
+              { id: "nacht", label: "zur Nacht" },
+              { id: "bedarf", label: "bei Bedarf" }
+            ]
+          },
+          { id: "erwartung", art: "langtext", frage: "Was erwarten Sie von meiner Behandlung?", pflicht: false }
+        ]
+      }
+    ];
+
+    Bogen.starten(EINSTELLUNGEN, ABSCHNITTE);
+  </script>
+</body>
+</html>
