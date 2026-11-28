@@ -51,7 +51,7 @@
     <text x="1132.3" y="1097.7" font-size="5.2" transform="rotate(20.7 1132.3 1097.7)">Pfarrgasse</text>
     <text x="1251.9" y="1042.7" font-size="5.2" transform="rotate(-74.4 1251.9 1042.7)">Paradeisgasse</text>
     <text x="1209.8" y="1178.0" font-size="5.8" transform="rotate(17.2 1209.8 1178.0)">Marktplatz</text>
-    <text x="1298.2" y="1130.5" font-size="5.8" transform="rotate(11.7 1298.2 1130.5)">Luitpoldstraße</text>
+    <text x="1338.9" y="1136.3" font-size="5.8">Luitpoldstraße</text>
     <text x="1142.0" y="1032.7" font-size="5.1" transform="rotate(12.7 1142.0 1032.7)">Martin-Luther-Platz</text>
     <text x="1240.4" y="1022.4" font-size="5.2" transform="rotate(-74.4 1240.4 1022.4)">Auf der Kapelle</text>
     <text x="1262.2" y="1192.0" font-size="5.2" transform="rotate(14.7 1262.2 1192.0)">Judengasse</text>
@@ -65,9 +65,10 @@
     <text x="1139.1" y="1247.0" font-size="5.5" transform="rotate(-62.6 1139.1 1247.0)">Friedrich-Ebert-Straße</text>
     <text x="1054.0" y="1177.7" font-size="5.6" transform="rotate(-74.7 1054.0 1177.7)">Schanzmauer</text>
     <text x="1398.0" y="1145.9" font-size="6.2" transform="rotate(18.2 1398.0 1145.9)">Obertorstraße</text>
-    <g class="map-lm-pill"><circle cx="1197.0" cy="1001.7" r="1.9" fill="#b8859a" stroke="#ffffff" stroke-width="0.8"/><text class="lm-txt" x="1176.0" y="999.7" font-size="5.3" text-anchor="middle" style="stroke-width:1.8px">Ellinger Tor</text></g>
-    <g class="map-lm-pill"><circle cx="1137.4" cy="1069.7" r="1.8" fill="#8b82ad" stroke="#ffffff" stroke-width="0.8"/><text class="lm-txt" x="1137.4" y="1076.7" font-size="5.1" text-anchor="middle" style="stroke-width:1.8px">Römermuseum</text></g>
-    <text class="lm-txt" x="1232.2" y="1130.4" font-size="5.2" text-anchor="middle" style="fill:#6c6382;stroke-width:1.8px">Rathausplatz</text>
+    <g class="map-lm-pill"><circle cx="1197.0" cy="1001.7" r="2.0" fill="#b8859a" stroke="#ffffff" stroke-width="0.85"/><text class="lm-txt" x="1176.0" y="999.7" font-size="5.3" text-anchor="middle" style="stroke-width:1.8px">Ellinger Tor</text></g>
+    <g class="map-lm-pill"><circle cx="1137.4" cy="1069.7" r="2.0" fill="#b8859a" stroke="#ffffff" stroke-width="0.85"/><text class="lm-txt" x="1137.4" y="1076.7" font-size="5.1" text-anchor="middle" style="stroke-width:1.8px">Römermuseum</text></g>
+    <g class="map-lm-pill"><circle cx="1232.2" cy="1134.9" r="2.0" fill="#b8859a" stroke="#ffffff" stroke-width="0.85"/><text class="lm-txt" x="1232.2" y="1129.4" font-size="5.1" text-anchor="middle" style="stroke-width:1.8px">Rathausplatz</text></g>
+    <g class="map-lm-pill"><circle cx="1254.0" cy="1120.5" r="2.0" fill="#b8859a" stroke="#ffffff" stroke-width="0.85"/><text class="lm-txt" x="1264.0" y="1113.5" font-size="4.9" text-anchor="middle" style="stroke-width:1.8px">Altstadt (Weißenburg)</text></g>
   </g>
   <g class="map-lbl lbl-mid">
     <text x="1343.4" y="1019.8" font-size="15.0" transform="rotate(29.3 1343.4 1019.8)">Nördliche Ringstraße</text>
@@ -81,9 +82,9 @@
     <text x="1054.0" y="1177.7" font-size="13.0" transform="rotate(-74.7 1054.0 1177.7)">Schanzmauer</text>
     <text x="989.8" y="1069.3" font-size="13.0" transform="rotate(-66.3 989.8 1069.3)">Bismarckanlage</text>
     <text x="854.7" y="587.1" font-size="13.5" transform="rotate(27.3 854.7 587.1)">Schmalwieser Weg</text>
-    <g class="map-lm-pill"><circle cx="881.0" cy="1212.1" r="7.5" fill="#726ca8" stroke="#ffffff" stroke-width="2"/><text class="lm-sym" x="881.0" y="1214.9" text-anchor="middle" font-size="8.5">B</text><text class="lm-txt" x="881.0" y="1192.1" text-anchor="middle" font-size="14.5">Bahnhof</text></g>
+    <g class="map-lm-pill"><circle cx="881.0" cy="1212.1" r="7.5" fill="#b8859a" stroke="#ffffff" stroke-width="2"/><text class="lm-sym" x="881.0" y="1214.9" text-anchor="middle" font-size="8.5">B</text><text class="lm-txt" x="881.0" y="1192.1" text-anchor="middle" font-size="14.5">Bahnhof</text></g>
     <g class="map-lm-pill"><circle cx="1197.0" cy="1001.7" r="5.0" fill="#b8859a" stroke="#ffffff" stroke-width="1.6"/><text class="lm-txt" x="1197.0" y="985.7" text-anchor="middle" font-size="13.5">Ellinger Tor</text></g>
-    <text class="lm-area" x="1190.0" y="1155.0" text-anchor="middle" font-size="12.5">Altstadt (Weißenburg)</text>
+    <g class="map-lm-pill"><circle cx="1195.0" cy="1155.0" r="5.0" fill="#b8859a" stroke="#ffffff" stroke-width="1.6"/><text class="lm-txt" x="1195.0" y="1140.0" text-anchor="middle" font-size="12.5">Altstadt (Weißenburg)</text></g>
   </g>
   <g class="map-lbl lbl-wide">
     <text x="1191.9" y="734.3" font-size="31.0" transform="rotate(85.9 1191.9 734.3)">Nürnberger Str.</text>
@@ -97,10 +98,10 @@
     <text x="403.9" y="943.8" font-size="28.0" transform="rotate(-52.7 403.9 943.8)">Lehenwiesenweg</text>
     <g class="b2-shield"><rect x="1066.9" y="1920.2" width="62" height="34" rx="10" fill="#fbf0cf" stroke="#b9a063" stroke-width="3.2"/><text x="1097.9" y="1938.7" font-size="22" text-anchor="middle" dominant-baseline="central">B 2</text></g>
     <g class="b2-shield"><rect x="1976.4" y="661.0" width="62" height="34" rx="10" fill="#fbf0cf" stroke="#b9a063" stroke-width="3.2"/><text x="2007.4" y="679.5" font-size="22" text-anchor="middle" dominant-baseline="central">B 2</text></g>
-    <text class="lm-area" x="1192.0" y="1192.0" text-anchor="middle" font-size="23.5">Altstadt (Weißenburg)</text>
-    <g class="map-lm-pill"><circle cx="881.0" cy="1212.1" r="15" fill="#726ca8" stroke="#ffffff" stroke-width="3.8"/><text class="lm-sym" x="881.0" y="1217.6" text-anchor="middle" font-size="17">B</text><text class="lm-txt" x="881.0" y="1178.1" text-anchor="middle" font-size="30.0">Bahnhof</text></g>
+    <g class="map-lm-pill"><circle cx="1220.0" cy="1172.0" r="11" fill="#b8859a" stroke="#ffffff" stroke-width="3.2"/><text class="lm-txt" x="1220.0" y="1206.0" text-anchor="middle" font-size="24.5">Altstadt (Weißenburg)</text></g>
+    <g class="map-lm-pill"><circle cx="881.0" cy="1212.1" r="15" fill="#b8859a" stroke="#ffffff" stroke-width="3.8"/><text class="lm-sym" x="881.0" y="1217.6" text-anchor="middle" font-size="17">B</text><text class="lm-txt" x="881.0" y="1178.1" text-anchor="middle" font-size="30.0">Bahnhof</text></g>
     <g class="map-lm-pill"><circle cx="1914.8" cy="832.5" r="15" fill="#b8859a" stroke="#ffffff" stroke-width="3.8"/><text class="lm-sym" x="1914.8" y="838.5" text-anchor="middle" font-size="21">+</text><text class="lm-txt" x="1850.0" y="798.5" text-anchor="middle" font-size="29.0">Klinikum Altmühlfranken</text></g>
-    <g class="map-lm-pill"><circle cx="521.4" cy="1151.3" r="11" fill="#8b82ad" stroke="#ffffff" stroke-width="3.2"/><text class="lm-txt" x="540.0" y="1119.3" text-anchor="middle" font-size="28.0">Römische Thermen</text></g>
+    <g class="map-lm-pill"><circle cx="521.4" cy="1151.3" r="11" fill="#b8859a" stroke="#ffffff" stroke-width="3.2"/><text class="lm-txt" x="540.0" y="1119.3" text-anchor="middle" font-size="28.0">Römische Thermen</text></g>
   </g>
   <g id="map-pin" data-pin-x="1200" data-pin-y="1100">
     <circle cx="1200" cy="1100" r="9" fill="#726ca8" fill-opacity="0.18"/>
