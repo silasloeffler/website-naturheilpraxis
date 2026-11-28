@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="de" data-quote-style="card">
+<html lang="de" data-quote-style="lines">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,7 +9,7 @@
   <link rel="shortcut icon" href="../site/favicon.ico" />
   <link rel="apple-touch-icon" href="../site/favicon.png" />
   <link rel="stylesheet" href="../site/assets/css/fonts.css" />
-  <link rel="stylesheet" href="../site/assets/css/style.css?v=5" />
+  <link rel="stylesheet" href="../site/assets/css/style.css?v=6" />
   <!-- SEO & Open Graph -->
   <link rel="canonical" href="https://www.praxis-lindenmayer.de/" />
   <meta property="og:type" content="website" />
@@ -58,49 +58,28 @@
   </script>
   <!-- /SEO & Open Graph -->
   <style>
-    /* 3-Wege-Vergleich für die Zitat-Hervorhebung (Default: Karte wie im Live-Stand) */
-    html[data-quote-style="lines"] .editorial-quote {
-      padding: clamp(46px, 6vw, 76px) 0;
+    /* 2-Wege-Vergleich für Zitat-Stile (Default: Minimal-Linien wie im Live-Stand; Option: Weiße Box) */
+    html[data-quote-style="card"] .editorial-quote {
+      padding: clamp(34px, 5vw, 60px) 0;
     }
 
-    html[data-quote-style="lines"] .editorial-quote .container {
-      max-width: 740px;
-      background: transparent;
-      border: 0;
-      border-radius: 0;
-      padding: 0 20px;
-      box-shadow: none;
-    }
-
-    html[data-quote-style="lines"] .editorial-quote .container::before {
-      width: 64px;
-      height: 2px;
-      margin: 0 auto 24px;
-    }
-
-    html[data-quote-style="lines"] .editorial-quote .container::after {
-      content: "";
-      display: block;
-      width: 64px;
-      height: 2px;
-      margin: 24px auto 0;
-      border-radius: 999px;
-      background: var(--rose);
-    }
-
-    html[data-quote-style="lilac"] .editorial-quote .container {
+    html[data-quote-style="card"] .editorial-quote .container {
       max-width: 880px;
-      background: var(--lilac-deep);
-      border: 0;
-      box-shadow: 0 18px 40px -18px rgba(74, 68, 80, 0.34);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-card);
+      padding: clamp(30px, 4.5vw, 52px) clamp(22px, 5vw, 60px);
+      box-shadow: 0 10px 30px -18px rgba(114, 108, 168, 0.16);
     }
 
-    html[data-quote-style="lilac"] .editorial-quote .container::before {
-      background: rgba(255, 255, 255, 0.45);
+    html[data-quote-style="card"] .editorial-quote .container::before {
+      width: 44px;
+      height: 2.5px;
+      margin: 0 auto 20px;
     }
 
-    html[data-quote-style="lilac"] .editorial-quote blockquote {
-      color: #ffffff;
+    html[data-quote-style="card"] .editorial-quote .container::after {
+      display: none;
     }
 
     /* Extra bottom clearance so fixed pills never cover footer links */
@@ -123,11 +102,11 @@
       gap: 6px;
       padding: 6px;
       border-radius: 24px;
-      background: rgba(255, 255, 255, 0.90);
+      background: rgba(255, 255, 255, 0.78);
       backdrop-filter: blur(22px) saturate(160%);
       -webkit-backdrop-filter: blur(22px) saturate(160%);
-      border: 1px solid rgba(114, 108, 168, 0.24);
-      box-shadow: 0 8px 28px rgba(74, 68, 80, 0.12);
+      border: 1px solid var(--line);
+      box-shadow: 0 4px 20px rgba(74, 68, 80, 0.06);
     }
 
     .ps-toggle-group {
@@ -483,15 +462,14 @@
 
   <aside class="proposal-switcher" aria-label="Zitat-Darstellung vergleichen">
     <div class="ps-toggle-group" role="group" aria-label="Zitat-Stil">
-      <button type="button" class="ps-btn" data-quote-mode="card" aria-pressed="true">Zitat: Karte</button>
-      <button type="button" class="ps-btn" data-quote-mode="lines" aria-pressed="false">Zitat: Minimal-Linien</button>
-      <button type="button" class="ps-btn" data-quote-mode="lilac" aria-pressed="false">Zitat: Flieder-Insel</button>
+      <button type="button" class="ps-btn" data-quote-mode="lines" aria-pressed="true">Zitat: Minimal-Linien</button>
+      <button type="button" class="ps-btn" data-quote-mode="card" aria-pressed="false">Zitat: Weiße Box</button>
     </div>
     <span class="ps-sep" aria-hidden="true"></span>
     <a class="ps-link" href="../site/">← Live-Stand</a>
   </aside>
 
-  <script src="../site/assets/js/main.js?v=5" defer></script>
+  <script src="../site/assets/js/main.js?v=6" defer></script>
   <script>
     (() => {
       const root = document.documentElement;

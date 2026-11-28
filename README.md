@@ -1,66 +1,64 @@
-# Naturheilpraxis Marion Lindenmayer – Static Website & Client-Side Questionnaire Portal
+# Naturheilpraxis Marion Lindenmayer – Statische Website & Fragebogen-Portal
 
-Static, zero-dependency **HTML5 / CSS3 / Vanilla JavaScript** migration and modernization of [`praxis-lindenmayer.de`](https://www.praxis-lindenmayer.de/), replacing a fragile WordPress/Elementor setup with fast, maintenance-free, DSGVO-friendly static web pages.
-
----
-
-## Project Goals & Technical Highlights
-
-* **Zero Runtime Dependencies:** Pure HTML5, modern CSS3, and Vanilla JS — no database, no PHP runtime, no CMS plugin updates, and no build step required.
-* **Privacy & DSGVO by Design:**
-  * **Self-hosted typography:** `Montserrat Alternates` and `Quicksand` (`.woff2`) served directly from `site/assets/fonts/` — zero requests to external font CDNs.
-  * **Client-side PDF questionnaires (`site/fragebogen/`):** Five interactive patient intake forms (*Anamnesebogen*, *Eltern*, *Jugendliche*, *Augenfunktion*, *Hörwahrnehmung*) built with a dependency-free binary PDF writer (`pdfBytes` in `bogen.js`), keeping sensitive health data strictly inside the visitor's browser without server storage or cookies.
-* **Modern Accessible Web Patterns:**
-  * Scroll-snap `<dialog>` mobile navigation drawer with `IntersectionObserver` state tracking, `@supports (animation-timeline: scroll())` backdrop fade, and progressive JS fallbacks.
-  * Native `<details>` disclosure accordions with `::details-content` transitions and `prefers-reduced-motion` support.
-  * Clean semantic landmarks, keyboard-navigable dropdowns/tabs, and high-contrast lilac/rose palette (`#938BC2`, `#CE9CB5`, `#4A4450`).
+Schlanke, wartungsfreie und datenschutzfreundliche Webpräsenz der **Naturheilpraxis Marion Lindenmayer** (Weißenburg i. Bay.) auf reiner **HTML5 / CSS3 / Vanilla-JavaScript**-Basis – ohne CMS, Datenbank oder Build-Prozess.
 
 ---
 
-## Repository Structure
+## Highlights & Architektur
+
+* **Zero-Dependency & statisch:** Pure HTML5/CSS3/JS-Dateien unter [`site/`](site/), direkt lauffähig auf klassischem Webspace (IONOS Apache + `.htaccess`).
+* **Datenschutz by Design (DSGVO-konform):**
+  * **Selbst gehostete Schriften:** *Montserrat Alternates* und *Quicksand* (`.woff2`) werden lokal aus `site/assets/fonts/` geladen – keine Anfragen an Google Fonts.
+  * **Keine Cookies & kein Tracking:** Kein Analytics, kein Cookie-Banner nötig.
+  * **Google Maps 2-Klick-Lösung:** Im Kontaktbereich lädt die interaktive Karte erst nach aktiver Einwilligung per Klick.
+  * **Clientseitige Anamnese- & Fragebögen (`site/fragebogen/`):** Alle 5 Fragebögen (*Anamnese*, *Eltern*, *Jugendliche*, *Augenfunktion*, *Hörwahrnehmung*) erzeugen druckfertige PDFs über einen reinen JavaScript-PDF-Generator (`pdfBytes` in `bogen.js`) direkt im Browser – sensible Gesundheitsdaten verlassen zu keinem Zeitpunkt das Endgerät des Besuchers.
+* **Moderne UI & Performance:**
+  * Schwebender Floating-Glass-Header (`backdrop-filter: blur`) und ruhiger durchgehender Flieder-Mittelteil mit weichen Übergängen am Kopf- und Fußbereich.
+  * Back-to-Top-Button mit dynamischem Scroll-Fortschrittsring (`prefers-reduced-motion` berücksichtigt).
+  * Durchgehend auf `.webp` komprimierte Bild-Assets (`2,61 MB` gesamt) ohne EXIF-/GPS-Metadaten.
+
+---
+
+## Projektstruktur
 
 ```text
 .
-├── site/                     # Deployable webroot (Phase 1: 1:1 static HTML copy + Fragebögen)
-│   ├── index.html            # Homepage
-│   ├── kraftschmiede/        # Kraftschmiede & learning support
-│   ├── neurodivergenz/       # Neurodivergent support
-│   ├── naturheilpraxis/      # Naturopathy & complementary therapies
-│   ├── diagnostik/           # Diagnostics & anamnesis
-│   ├── ueber-mich/           # Vita & qualifications
-│   ├── fragebogen/           # Existing client-side PDF questionnaire portal
-│   ├── assets/               # Shared CSS, JS, local WOFF2 fonts & optimized images
+├── site/                             # Produktiver Webroot (wird nach IONOS deployed)
+│   ├── index.html                    # Startseite inkl. 2-Klick-Standortkarte
+│   ├── kraftschmiede/                # Kraftschmiede & Lernunterstützung
+│   ├── neurodivergenz/               # Begleitung neurodivergenter Menschen
+│   ├── naturheilpraxis/              # Naturheilkunde & Komplementärmedizin
+│   ├── diagnostik/                   # Diagnostik & Ablauf-Übersicht
+│   ├── reflexintegration/            # Reflexintegration (Subseite)
+│   ├── kinder-therapien/             # Kinder-Therapien & Klangpädagogik
+│   ├── ueber-mich/                   # Werdegang & Qualifikationen
+│   ├── fragebogen/                   # Clientseitiges PDF-Fragebogenportal + Blanko-PDFs
 │   ├── impressum/, datenschutzerklaerung/, cookie-richtlinie-eu/
-│   ├── .htaccess, robots.txt, sitemap.xml
-├── design-proposals/         # Phase 2: 4 interactive redesign concepts for review
-│   ├── index.html            # Side-by-side comparison overview
-│   ├── vorschlag-1-ruhe-minimal/       # Editorial minimalism & calm whitespace
-│   ├── vorschlag-2-praxis-wegweiser/   # Interactive topic guide & low-cognitive-load UX
-│   ├── vorschlag-3-moderne-harmonie/   # Card-based Bento design matching fragebogen/
-│   └── vorschlag-4-liquid-glass/       # Flat minimalism (V1) + floating Gaussian-blur header & seamless frageboegen.html subpage
+│   ├── assets/                       # CSS, JS, lokale WOFF2-Fonts & WebP-Bilder
+│   └── .htaccess, robots.txt, sitemap.xml
+├── .github/workflows/deploy-ionos.yml# Automatisches SFTP-Deployment von site/ zu IONOS
 ├── scripts/
-│   └── pdf-erzeugen.mjs      # Regenerates blank printable PDFs in site/fragebogen/pdf/
-└── _private/                 # Gitignored local backups, raw exports & helper scripts
+│   └── pdf-erzeugen.mjs              # Erzeugt die 5 Blanko-PDFs in site/fragebogen/pdf/
+├── design-proposals/                 # Dokumentierte Design-Entwürfe & Vergleichsseiten
+├── .editorconfig & .gitattributes    # Einheitliche Formatierung & Binärdatei-Regeln
+└── _private/                         # Lokal per .gitignore ausgeschlossen (Backups/Skripte)
 ```
 
 ---
 
-## Local Preview
+## Lokale Vorschau & PDF-Erzeugung
 
-Run any static HTTP server from the repository root:
+Einen einfachen statischen Webserver im Projektverzeichnis starten:
 
 ```bash
-python -m http.server 8080
+python -m http.server 8765
 ```
 
-Then open in your browser:
-* **Phase 1 (1:1 HTML Copy):** `http://localhost:8080/site/`
-* **Questionnaire Portal:** `http://localhost:8080/site/fragebogen/`
-* **Phase 2 Design Proposals Comparison:** `http://localhost:8080/design-proposals/`
+Anschließend im Browser öffnen:
+* **Website:** `http://localhost:8765/site/`
+* **Fragebogen-Portal:** `http://localhost:8765/site/fragebogen/`
 
-### Regenerating Blank Printable PDFs
-
-If questions in `site/fragebogen/*.html` are updated, regenerate the static PDF templates under `site/fragebogen/pdf/` with Node.js:
+Falls Fragen in `site/fragebogen/*.html` geändert werden, lassen sich die 5 statischen Blanko-PDFs unter `site/fragebogen/pdf/` mit Node.js neu erzeugen:
 
 ```bash
 node scripts/pdf-erzeugen.mjs
@@ -68,18 +66,24 @@ node scripts/pdf-erzeugen.mjs
 
 ---
 
-## Deployment (IONOS Webspace)
+## Automatisches Deployment zu IONOS (GitHub Actions)
 
-1. Upload the contents of `site/` into the IONOS target directory (or upload into a new folder and switch the domain target in the IONOS Control Center).
-2. `site/.htaccess` handles HTTPS/`www` canonicalization, 301 redirects for legacy `/fragebogen-fuer-eltern*` URLs, security headers, and static asset caching.
+Der Workflow [`.github/workflows/deploy-ionos.yml`](.github/workflows/deploy-ionos.yml) überträgt bei jedem Push auf `main` (sobald Änderungen unter `site/` vorliegen) automatisch ausschließlich den Inhalt von [`site/`](site/) per SFTP (`lftp mirror --reverse --delete`) inklusive `.htaccess`.
+
+Dazu im GitHub-Repository unter **Settings → Secrets and variables → Actions** folgende 4 Repository Secrets hinterlegen:
+
+| Secret | Beschreibung / Beispiel |
+|---|---|
+| `IONOS_SFTP_HOST` | SFTP-Hostname aus dem IONOS-Kundencenter |
+| `IONOS_SFTP_USER` | Zugehöriger SFTP-Benutzername |
+| `IONOS_SFTP_PASSWORD` | SFTP-Passwort |
+| `IONOS_REMOTE_DIR` | Zielordner auf dem Webspace (z. B. `/praxis-neu`) |
+
+**Empfehlung für den Live-Test:** Zuerst in einen separaten Unterordner (z. B. `/praxis-neu`) deployen und vorübergehend über eine Subdomain testen; danach im IONOS-Kundencenter einfach das Domainziel von `www.praxis-lindenmayer.de` umschalten.
 
 ---
 
-## Note Before Publishing to GitHub
+## Datenschutz & Urheberrecht
 
-1. Keep the repository **private** on GitHub while legal/content reviews are still in progress, and verify that `_private/` remains untracked before publishing.
-2. Git author metadata for this repository is configured to `silasloeffler <silas-loeffler@web.de>`. You can switch to your GitHub noreply address anytime via:
-
-```bash
-git config user.email "your-github-id+silasloeffler@users.noreply.github.com"
-```
+* `_private/`, Backups, lokale Logdateien und `*.zip`-Archive werden über [`.gitignore`](.gitignore) strikt ausgeschlossen und gelangen nicht ins Repository.
+* Alle Inhalte, Texte, Markenelemente und eigenen Praxisaufnahmen sind Eigentum der **Naturheilpraxis Marion Lindenmayer**.
