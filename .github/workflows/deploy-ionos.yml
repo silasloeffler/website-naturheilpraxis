@@ -46,12 +46,16 @@ jobs:
             echo "Fehler: IONOS_REMOTE_DIR darf nicht leer oder '/' sein (bitte einen eigenen Zielordner wie z. B. /praxis-neu eintragen)." >&2
             exit 1
           fi
-          lftp -e "
-            set sftp:auto-confirm yes
-            set net:max-retries 3
-            set net:timeout 20
-            open -u \"${IONOS_SFTP_USER}\",\"${IONOS_SFTP_PASSWORD}\" \"sftp://${IONOS_SFTP_HOST}\"
-            mkdir -p \"${REMOTE_DIR}\" || true
-            mirror --reverse --delete --verbose --no-perms site \"${REMOTE_DIR}\"
-            bye
-          "
+          SFTP_HOST="${IONOS_SFTP_HOST#sftp://}"
+          SFTP_HOST="${SFTP_HOST#ssh://}"
+          SFTP_HOST="${SFTP_HOST%/}"
+          export LFTP_PASSWORD="${IONOS_SFTP_PASSWORD}"
+          lftp --env-password -u "${IONOS_SFTP_USER}" "sftp://${SFTP_HOST}" <<EOF
+set sftp:auto-confirm yes
+set net:max-retries 3
+set net:timeout 20
+mkdir -p "${REMOTE_DIR}"
+set cmd:fail-exit yes
+mirror --reverse --delete --verbose --no-perms site "${REMOTE_DIR}"
+bye
+EOF

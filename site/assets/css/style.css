@@ -998,6 +998,18 @@ main > section:last-child {
     grid-template-columns: 1fr 1fr;
     gap: 52px;
   }
+
+  .praxis-content-col {
+    padding-top: 2px;
+  }
+}
+
+.praxis-media-col h2 {
+  margin-bottom: 18px;
+}
+
+.praxis-content-col > p:first-child {
+  margin-top: 0;
 }
 
 .gallery-2x2 {
