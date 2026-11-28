@@ -10,10 +10,10 @@ Schlanke, wartungsfreie und datenschutzfreundliche Webpräsenz der **Naturheilpr
 * **Datenschutz by Design (DSGVO-konform):**
   * **Selbst gehostete Schriften:** *Montserrat Alternates* und *Quicksand* (`.woff2`) werden lokal aus `site/assets/fonts/` geladen – keine Anfragen an Google Fonts.
   * **Keine Cookies & kein Tracking:** Kein Analytics, kein Cookie-Banner nötig.
-  * **Google Maps 2-Klick-Lösung:** Im Kontaktbereich lädt die interaktive Karte erst nach aktiver Einwilligung per Klick.
+  * **Lokale interaktive Anfahrtskarte (0 externe Requests):** Im Kontaktbereich wird eine auf OpenStreetMap-Geometrie basierende Vektor-Karte (`anfahrt-weissenburg.svg`) direkt vom eigenen Webspace geladen – verschiebbar und zoombar ohne Drittanbieter-Skripte, plus direkter Link zu Google Maps.
   * **Clientseitige Anamnese- & Fragebögen (`site/fragebogen/`):** Alle 5 Fragebögen (*Anamnese*, *Eltern*, *Jugendliche*, *Augenfunktion*, *Hörwahrnehmung*) erzeugen druckfertige PDFs über einen reinen JavaScript-PDF-Generator (`pdfBytes` in `bogen.js`) direkt im Browser – sensible Gesundheitsdaten verlassen zu keinem Zeitpunkt das Endgerät des Besuchers.
 * **Moderne UI & Performance:**
-  * Schwebender Floating-Glass-Header (`backdrop-filter: blur`) und ruhiger durchgehender Flieder-Mittelteil mit weichen Übergängen am Kopf- und Fußbereich.
+  * Schwebender Floating-Glass-Header (`backdrop-filter: blur`) auf ruhiger Off-White-Fläche (`#fcfbfd`) mit Flieder-Akzenten.
   * Back-to-Top-Button mit dynamischem Scroll-Fortschrittsring (`prefers-reduced-motion` berücksichtigt).
   * Durchgehend auf `.webp` komprimierte Bild-Assets (`2,61 MB` gesamt) ohne EXIF-/GPS-Metadaten.
 
@@ -24,7 +24,7 @@ Schlanke, wartungsfreie und datenschutzfreundliche Webpräsenz der **Naturheilpr
 ```text
 .
 ├── site/                             # Produktiver Webroot (wird nach IONOS deployed)
-│   ├── index.html                    # Startseite inkl. 2-Klick-Standortkarte
+│   ├── index.html                    # Startseite inkl. interaktiver lokaler Anfahrtskarte
 │   ├── kraftschmiede/                # Kraftschmiede & Lernunterstützung
 │   ├── neurodivergenz/               # Begleitung neurodivergenter Menschen
 │   ├── naturheilpraxis/              # Naturheilkunde & Komplementärmedizin

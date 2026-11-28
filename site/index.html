@@ -9,7 +9,7 @@
   <link rel="shortcut icon" href="favicon.ico" />
   <link rel="apple-touch-icon" href="favicon.png" />
   <link rel="stylesheet" href="assets/css/fonts.css" />
-  <link rel="stylesheet" href="assets/css/style.css?v=7" />
+  <link rel="stylesheet" href="assets/css/style.css?v=8" />
   <!-- SEO & Open Graph -->
   <link rel="canonical" href="https://www.praxis-lindenmayer.de/" />
   <meta property="og:type" content="website" />
@@ -192,8 +192,7 @@
     <section class="section" aria-labelledby="marion-heading" data-reveal>
       <div class="container about-editorial-text">
         <div class="about-heading-col">
-          <div class="eyebrow">Über meine Arbeitsweise</div>
-          <h2 id="marion-heading">Marion Lindenmayer</h2>
+          <h2 id="marion-heading">Über meine Arbeitsweise</h2>
           <div class="about-heading-rule" aria-hidden="true"></div>
         </div>
         <div class="prose-col">
@@ -270,21 +269,48 @@
               <a class="btn" href="fragebogen/">Zu den Fragebögen</a>
             </div>
           </div>
-          <div
-            class="contact-map-card"
-            data-map-card
-            data-map-src="https://maps.google.com/maps?q=Naturheilpraxis+Marion+Lindenmayer,+Rosenstra%C3%9Fe+1,+91781+Wei%C3%9Fenburg&amp;hl=de&amp;z=16&amp;output=embed"
-            data-map-title="Standort Naturheilpraxis Marion Lindenmayer, Rosenstraße 1, 91781 Weißenburg"
-            data-map-link="https://www.google.com/maps/search/?api=1&amp;query=Naturheilpraxis+Marion+Lindenmayer,+Rosenstra%C3%9Fe+1,+91781+Wei%C3%9Fenburg"
-          >
-            <div class="contact-map-visual">
-              <img class="contact-map-svg" src="assets/img/anfahrt-weissenburg.svg" alt="Minimalistische Anfahrtskarte: Naturheilpraxis Marion Lindenmayer, Rosenstraße 1, 91781 Weißenburg i. Bay." loading="lazy" />
-              <div class="contact-map-dock">
-                <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Naturheilpraxis+Marion+Lindenmayer,+Rosenstra%C3%9Fe+1,+91781+Wei%C3%9Fenburg" target="_blank" rel="noopener noreferrer">In Google Maps öffnen ↗</a>
-                <button type="button" class="btn btn-quiet btn-sm" data-map-load>Interaktive Karte</button>
-              </div>
+          <div class="contact-map-card" data-map-card>
+            <div
+              class="contact-map-stage"
+              data-map-stage
+              data-map-svg="assets/img/anfahrt-weissenburg.svg"
+              tabindex="0"
+              role="application"
+              aria-label="Anfahrtskarte Rosenstraße 1, 91781 Weißenburg – ziehen zum Verschieben, Plus und Minus zum Zoomen"
+            >
+              <img
+                class="contact-map-svg"
+                src="assets/img/anfahrt-weissenburg.svg"
+                alt="Anfahrtskarte: Naturheilpraxis Marion Lindenmayer, Rosenstraße 1, 91781 Weißenburg i. Bay."
+                width="1200"
+                height="900"
+                loading="lazy"
+                draggable="false"
+              />
             </div>
-            <div class="contact-map-foot">Interaktive Karte lädt erst nach Klick · <a href="datenschutzerklaerung/#google-maps">Datenschutz</a></div>
+            <div class="contact-map-zoom" aria-label="Kartensteuerung">
+              <button type="button" class="contact-map-ctrl" data-map-zoom="in" aria-label="Karte vergrößern" title="Vergrößern">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+              <button type="button" class="contact-map-ctrl" data-map-zoom="out" aria-label="Karte verkleinern" title="Verkleinern">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>
+              </button>
+              <button type="button" class="contact-map-ctrl" data-map-reset aria-label="Auf Praxis zentrieren" title="Ansicht zurücksetzen">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
+              </button>
+            </div>
+            <a
+              class="btn btn-sm contact-map-open"
+              href="https://www.google.com/maps/search/?api=1&amp;query=Naturheilpraxis+Marion+Lindenmayer,+Rosenstra%C3%9Fe+1,+91781+Wei%C3%9Fenburg"
+              target="_blank"
+              rel="noopener noreferrer"
+            >In Google Maps öffnen ↗</a>
+            <a
+              class="contact-map-attr"
+              href="https://www.openstreetmap.org/copyright"
+              target="_blank"
+              rel="noopener noreferrer"
+            >© OpenStreetMap</a>
           </div>
         </div>
       </div>
@@ -305,6 +331,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=7" defer></script>
+  <script src="assets/js/main.js?v=8" defer></script>
 </body>
 </html>

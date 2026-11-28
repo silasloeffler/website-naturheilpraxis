@@ -31,9 +31,19 @@ jobs:
           IONOS_REMOTE_DIR: ${{ secrets.IONOS_REMOTE_DIR }}
         run: |
           set -euo pipefail
+          if [ -z "${IONOS_SFTP_HOST:-}" ] && [ -z "${IONOS_SFTP_USER:-}" ] && [ -z "${IONOS_SFTP_PASSWORD:-}" ] && [ -z "${IONOS_REMOTE_DIR:-}" ]; then
+            if [ "${GITHUB_EVENT_NAME}" = "push" ]; then
+              echo "Hinweis: IONOS SFTP Secrets sind noch nicht hinterlegt – Deployment wird übersprungen. Bitte alle 4 Secrets unter Settings -> Secrets and variables -> Actions eintragen."
+              exit 0
+            fi
+          fi
+          if [ -z "${IONOS_SFTP_HOST:-}" ] || [ -z "${IONOS_SFTP_USER:-}" ] || [ -z "${IONOS_SFTP_PASSWORD:-}" ] || [ -z "${IONOS_REMOTE_DIR:-}" ]; then
+            echo "Fehler: Mindestens eines der 4 Secrets (IONOS_SFTP_HOST, IONOS_SFTP_USER, IONOS_SFTP_PASSWORD, IONOS_REMOTE_DIR) fehlt." >&2
+            exit 1
+          fi
           REMOTE_DIR="${IONOS_REMOTE_DIR%/}"
-          if [ -z "$REMOTE_DIR" ]; then
-            echo "Error: IONOS_REMOTE_DIR secret must not be empty (use e.g. /praxis-neu)." >&2
+          if [ -z "$REMOTE_DIR" ] || [ "$REMOTE_DIR" = "/" ]; then
+            echo "Fehler: IONOS_REMOTE_DIR darf nicht leer oder '/' sein (bitte einen eigenen Zielordner wie z. B. /praxis-neu eintragen)." >&2
             exit 1
           fi
           lftp -e "
