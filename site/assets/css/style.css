@@ -1268,8 +1268,36 @@ section:has(+ #termin) {
   left: 12px;
   bottom: 12px;
   z-index: 2;
-  box-shadow: 0 6px 20px -6px rgba(74, 68, 80, 0.18);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 15px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(16px) saturate(150%);
+  -webkit-backdrop-filter: blur(16px) saturate(150%);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 0.85rem;
+  line-height: 1.25;
+  text-decoration: none;
+  box-shadow: 0 6px 20px -6px rgba(74, 68, 80, 0.16);
   white-space: nowrap;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
+}
+
+.contact-map-open:hover {
+  background: #ffffff;
+  border-color: var(--lilac-soft);
+  color: var(--lilac-deep);
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+
+.contact-map-open:focus-visible {
+  outline: 2px solid var(--lilac);
+  outline-offset: 2px;
 }
 
 .contact-map-attr {
@@ -1450,7 +1478,6 @@ section:has(+ #termin) {
 }
 
 .chapter-intro {
-  max-width: 72ch;
   margin: 0 0 26px;
   color: var(--body);
 }
@@ -1634,10 +1661,6 @@ details.topic-card[open] > summary::before {
   margin-bottom: 0;
 }
 
-.chapter-showcase:not(.has-media):not(:has(.acc-split)) {
-  max-width: 72ch;
-}
-
 .chapter-showcase > :first-child,
 .chapter-showcase-text > :first-child {
   margin-top: 0;
@@ -1683,10 +1706,6 @@ details.topic-card[open] > summary::before {
 
 .therapy-lead:last-child {
   margin-bottom: 0;
-}
-
-.therapy-lead:not(.has-media) > p {
-  max-width: 72ch;
 }
 
 .therapy-lead h3,

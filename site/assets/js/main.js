@@ -231,6 +231,7 @@
 
     const btnIn = card.querySelector('[data-map-zoom="in"]');
     const btnOut = card.querySelector('[data-map-zoom="out"]');
+    const btnOverview = card.querySelector("[data-map-overview]");
     const btnReset = card.querySelector("[data-map-reset]");
 
     fetch(svgUrl)
@@ -247,15 +248,15 @@
         svg.setAttribute("aria-hidden", "true");
         stage.replaceChildren(svg);
 
-        const full = parseVb(svg.getAttribute("data-full-vb"), { x: 0, y: 0, w: 1200, h: 900 });
+        const full = parseVb(svg.getAttribute("data-full-vb"), { x: 0, y: 0, w: 2400, h: 2200 });
         const rawDef = parseVb(
           svg.getAttribute("data-default-vb") || svg.getAttribute("viewBox"),
-          { x: 290, y: 217.5, w: 620, h: 465 }
+          { x: 1058, y: 993.5, w: 284, h: 213 }
         );
         const defCenterX = rawDef.x + rawDef.w / 2;
         const defCenterY = rawDef.y + rawDef.h / 2;
         const defArea = rawDef.w * rawDef.h;
-        const minW = 240;
+        const minW = 120;
 
         const pin = svg.querySelector("#map-pin");
         const pinX = Number(pin?.getAttribute("data-pin-x")) || full.x + full.w / 2;
@@ -281,6 +282,17 @@
           return { x: defCenterX - w / 2, y: defCenterY - h / 2, w, h };
         }
 
+        function getOverviewVb(aspect) {
+          const { maxW: hi } = getBounds(aspect);
+          const h = hi * aspect;
+          return {
+            x: full.x + (full.w - hi) / 2,
+            y: full.y + (full.h - h) / 2,
+            w: hi,
+            h,
+          };
+        }
+
         let vb = getDefaultVb(getAspect());
         let animId = 0;
 
@@ -298,8 +310,15 @@
           const aspect = getAspect();
           const { minW: lo, maxW: hi } = getBounds(aspect);
           const def = getDefaultVb(aspect);
+          const ov = getOverviewVb(aspect);
           if (btnIn) btnIn.disabled = vb.w <= lo + 1;
           if (btnOut) btnOut.disabled = vb.w >= hi - 1;
+          if (btnOverview) {
+            btnOverview.disabled =
+              Math.abs(vb.w - ov.w) < 3 &&
+              Math.abs(vb.x - ov.x) < 3 &&
+              Math.abs(vb.y - ov.y) < 3;
+          }
           if (btnReset) {
             const atDefault =
               Math.abs(vb.w - def.w) < 2 &&
@@ -315,9 +334,10 @@
             "viewBox",
             `${vb.x.toFixed(2)} ${vb.y.toFixed(2)} ${vb.w.toFixed(2)} ${vb.h.toFixed(2)}`
           );
+          const zoomTier = vb.w < 580 ? "detail" : vb.w < 1180 ? "mid" : "wide";
+          svg.setAttribute("data-zoom", zoomTier);
           if (pin) {
-            const def = getDefaultVb(getAspect());
-            const s = Math.pow(vb.w / def.w, 0.65);
+            const s = Math.pow(vb.w / rawDef.w, 0.85);
             pin.setAttribute(
               "transform",
               `translate(${pinX} ${pinY}) scale(${s.toFixed(3)}) translate(${-pinX} ${-pinY})`
@@ -342,7 +362,7 @@
           }
           const start = { ...vb };
           const t0 = performance.now();
-          const dur = 180;
+          const dur = 190;
           function step(now) {
             const p = Math.min(1, (now - t0) / dur);
             const e = 1 - Math.pow(1 - p, 3);
@@ -378,8 +398,9 @@
 
         render(vb);
 
-        btnIn?.addEventListener("click", () => zoomAround(0.68));
-        btnOut?.addEventListener("click", () => zoomAround(1 / 0.68));
+        btnIn?.addEventListener("click", () => zoomAround(0.58));
+        btnOut?.addEventListener("click", () => zoomAround(1 / 0.58));
+        btnOverview?.addEventListener("click", () => animateTo(getOverviewVb(getAspect())));
         btnReset?.addEventListener("click", () => animateTo(getDefaultVb(getAspect())));
 
         const pointers = new Map();
