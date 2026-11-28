@@ -9,7 +9,7 @@
   <link rel="shortcut icon" href="../site/favicon.ico" />
   <link rel="apple-touch-icon" href="../site/favicon.png" />
   <link rel="stylesheet" href="../site/assets/css/fonts.css" />
-  <link rel="stylesheet" href="../site/assets/css/style.css?v=6" />
+  <link rel="stylesheet" href="../site/assets/css/style.css?v=7" />
   <!-- SEO & Open Graph -->
   <link rel="canonical" href="https://www.praxis-lindenmayer.de/" />
   <meta property="og:type" content="website" />
@@ -339,13 +339,13 @@
     </section>
 
     <section class="section" aria-labelledby="marion-heading" data-reveal>
-      <div class="container about-editorial">
-        <div class="about-sticky">
-          <img src="../site/assets/img/JFL02811-scaled.webp" alt="Beratungs- und Praxisatmosphäre" loading="lazy" />
-        </div>
-        <div class="prose-col">
+      <div class="container about-editorial-text">
+        <div class="about-heading-col">
           <div class="eyebrow">Über meine Arbeitsweise</div>
           <h2 id="marion-heading">Marion Lindenmayer</h2>
+          <div class="about-heading-rule" aria-hidden="true"></div>
+        </div>
+        <div class="prose-col">
           <p>Jeder Mensch ist einzigartig – mit seiner eigenen Lebensgeschichte, seinen Erfahrungen und der Art, wie Körper, Seele und Umwelt miteinander wirken. Deshalb beginnt meine Arbeit nicht bei einer Diagnose, sondern bei Ihnen als Mensch.</p>
           <p>In meiner Praxis verbinde ich fundierte Diagnostik, moderne Labordiagnostik und naturheilkundliche Therapie mit einem ganzheitlichen Blick auf Ihre persönliche Situation. Ich nehme mir Zeit, Zusammenhänge zu erkennen, Ursachen zu verstehen und gemeinsam mit Ihnen ein individuelles Therapiekonzept zu entwickeln. Dabei begleite ich Kinder, Jugendliche und Erwachsene mit Einfühlungsvermögen, Wertschätzung und fachlicher Kompetenz.</p>
           <p>Ein besonderer Schwerpunkt meiner Arbeit ist die Begleitung <strong>neurodivergenter Menschen</strong> – insbesondere bei <strong>ADHS/ADS</strong> sowie im <strong>Autismus-Spektrum</strong> und bei <strong>Lern-Herausforderungen</strong> wie <strong>Legasthenie</strong> und <strong>Dyskalkulie</strong>.</p>
@@ -426,20 +426,14 @@
             data-map-title="Standort Naturheilpraxis Marion Lindenmayer, Rosenstraße 1, 91781 Weißenburg"
             data-map-link="https://www.google.com/maps/search/?api=1&amp;query=Naturheilpraxis+Marion+Lindenmayer,+Rosenstra%C3%9Fe+1,+91781+Wei%C3%9Fenburg"
           >
-            <div class="contact-map-placeholder">
-              <div class="contact-map-pin" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
-                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-                  <circle cx="12" cy="10" r="3" />
-                </svg>
-              </div>
-              <p class="contact-map-address"><strong>Rosenstraße 1</strong><br />91781 Weißenburg i. Bay.</p>
-              <p class="contact-map-note">Zum Schutz Ihrer Daten wird die interaktive Google-Maps-Karte erst nach Ihrem Klick geladen. Dabei werden Daten (u.&nbsp;a. Ihre IP-Adresse) an Google übermittelt (<a href="../site/datenschutzerklaerung/#google-maps">Datenschutz</a>).</p>
-              <div class="contact-map-actions">
-                <button type="button" class="btn" data-map-load>Google Maps laden</button>
-                <a class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Naturheilpraxis+Marion+Lindenmayer,+Rosenstra%C3%9Fe+1,+91781+Wei%C3%9Fenburg" target="_blank" rel="noopener noreferrer">In Google Maps öffnen ↗</a>
+            <div class="contact-map-visual">
+              <img class="contact-map-svg" src="../site/assets/img/anfahrt-weissenburg.svg" alt="Minimalistische Anfahrtskarte: Naturheilpraxis Marion Lindenmayer, Rosenstraße 1, 91781 Weißenburg i. Bay." loading="lazy" />
+              <div class="contact-map-dock">
+                <a class="btn btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Naturheilpraxis+Marion+Lindenmayer,+Rosenstra%C3%9Fe+1,+91781+Wei%C3%9Fenburg" target="_blank" rel="noopener noreferrer">In Google Maps öffnen ↗</a>
+                <button type="button" class="btn btn-quiet btn-sm" data-map-load>Interaktive Karte</button>
               </div>
             </div>
+            <div class="contact-map-foot">Interaktive Karte lädt erst nach Klick · <a href="../site/datenschutzerklaerung/#google-maps">Datenschutz</a></div>
           </div>
         </div>
       </div>
@@ -469,7 +463,7 @@
     <a class="ps-link" href="../site/">← Live-Stand</a>
   </aside>
 
-  <script src="../site/assets/js/main.js?v=6" defer></script>
+  <script src="../site/assets/js/main.js?v=7" defer></script>
   <script>
     (() => {
       const root = document.documentElement;

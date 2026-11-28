@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Minimalistische Anfahrtskarte für Rosenstraße 1, 91781 Weißenburg i. Bay.">
+  <rect width="640" height="480" fill="#faf9fc" />
+
+  <!-- Dezent angedeutete Grün-/Kirchplatzfläche (St. Andreaskirche, sicher im sichtbaren Ausschnitt) -->
+  <path d="M 88 26 L 178 14 L 194 72 L 148 106 L 94 88 Z" fill="#ebf1ec" stroke="#dce5de" stroke-width="1" />
+
+  <!-- Dezente Altstadt-Gebäudeflächen entlang der historischen Straßenblöcke -->
+  <g fill="#f0eef7" stroke="#e4e0ef" stroke-width="1" stroke-linejoin="round">
+    <!-- Blöcke westlich der Rosenstraße / Am Hof -->
+    <polygon points="82,118 146,102 182,150 118,182" />
+    <polygon points="154,18 214,6 254,60 198,94" />
+    <polygon points="196,104 246,74 282,124 232,158" />
+    <polygon points="48,202 132,196 164,240 82,252" />
+    <polygon points="122,268 184,268 164,330 96,326" />
+    <polygon points="22,302 82,306 72,374 16,368" />
+    <polygon points="154,376 232,334 334,378 320,450 184,444" />
+    <polygon points="24,414 134,394 148,464 28,466" />
+
+    <!-- Blöcke nordöstlich der Rosenstraße (Postgasse / Auf der Kapelle / Pflastergasse) -->
+    <polygon points="234,12 332,12 316,84 268,96" />
+    <polygon points="362,18 424,26 436,102 368,94" />
+    <polygon points="316,138 364,104 428,150 374,202" />
+    <polygon points="462,22 544,20 538,148 468,144" />
+    <polygon points="448,166 532,162 528,244 438,242" />
+    <polygon points="574,28 628,26 624,242 572,240" />
+
+    <!-- Südlich Rathausplatz / Luitpoldstraße / Marktplatz -->
+    <polygon points="424,312 526,334 514,424 412,412" />
+    <polygon points="548,338 626,352 622,442 540,432" />
+    <polygon points="242,402 350,414 344,468 232,464" />
+    <polygon points="396,422 496,432 490,472 392,468" />
+
+    <!-- Zentraler Keilblock Rosenstraße 1 zwischen Rosenstraße und Am Hof -->
+    <polygon points="264,186 382,254 372,286 242,232" fill="#eae6f6" stroke="#d9d2eb" stroke-width="1.2" />
+  </g>
+
+  <!-- Straßen-Konturen -->
+  <g fill="none" stroke="#d8d2e8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 164 -10 L 396 254 Q 408 268 428 274 L 656 322" stroke-width="18" />
+    <path d="M 272 114 L 194 236 L 374 304 Q 396 308 400 264" stroke-width="13" />
+    <path d="M 248 154 L 382 288" stroke-width="11" />
+    <path d="M 294 136 L 386 44 L 378 -10" stroke-width="11" />
+    <path d="M -10 262 L 194 236 L 128 354 L -10 386" stroke-width="13" />
+    <path d="M 398 282 L 368 490" stroke-width="14" />
+    <path d="M 438 -10 L 452 132 L 552 146" stroke-width="10" />
+    <path d="M 556 -10 L 548 296" stroke-width="12" />
+  </g>
+
+  <!-- Straßenflächen (hellweiß über Konturen) -->
+  <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 164 -10 L 396 254 Q 408 268 428 274 L 656 322" stroke-width="15" />
+    <path d="M 272 114 L 194 236 L 374 304 Q 396 308 400 264" stroke-width="10.5" />
+    <path d="M 248 154 L 382 288" stroke-width="8.5" />
+    <path d="M 294 136 L 386 44 L 378 -10" stroke-width="8.5" />
+    <path d="M -10 262 L 194 236 L 128 354 L -10 386" stroke-width="10.5" />
+    <path d="M 398 282 L 368 490" stroke-width="11.5" />
+    <path d="M 438 -10 L 452 132 L 552 146" stroke-width="7.5" />
+    <path d="M 556 -10 L 548 296" stroke-width="9.5" />
+  </g>
+
+  <!-- Minimalistische Straßennamen (komplett im Desktop- & Mobile-Safe-Frame) -->
+  <g fill="#7b7482" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="600" letter-spacing="0.02em">
+    <text x="152" y="64" font-size="10.5" fill="#6f7a72" text-anchor="middle">St. Andreaskirche</text>
+    <text transform="translate(230 70) rotate(48)" font-size="11.5" fill="#56505c" text-anchor="middle">Rosenstraße</text>
+    <text transform="translate(344 86) rotate(-45)" font-size="10.5" text-anchor="middle">Postgasse</text>
+    <text transform="translate(148 245) rotate(-7)" font-size="10.5" text-anchor="middle">Pfarrgasse</text>
+    <text transform="translate(274 268) rotate(22)" font-size="11" fill="#56505c" text-anchor="middle">Am Hof</text>
+    <text transform="translate(486 286) rotate(12)" font-size="11" text-anchor="middle">Luitpoldstraße</text>
+    <text transform="translate(390 326) rotate(-81)" font-size="10.5" text-anchor="middle">Marktplatz</text>
+    <text x="424" y="256" font-size="10" fill="#7b7482">Rathausplatz</text>
+  </g>
+
+  <!-- Standort-Markierung: Naturheilpraxis Marion Lindenmayer, Rosenstraße 1 -->
+  <g transform="translate(332 238)">
+    <circle cx="0" cy="0" r="34" fill="#938bc2" fill-opacity="0.14" />
+    <circle cx="0" cy="0" r="19" fill="#938bc2" fill-opacity="0.24" />
+    <path d="M 0 -24 C -10 -24 -17 -16.8 -17 -7.6 C -17 4.4 0 19 0 19 C 0 19 17 4.4 17 -7.6 C 17 -16.8 10 -24 0 -24 Z" fill="#726ca8" stroke="#ffffff" stroke-width="2.5" />
+    <circle cx="0" cy="-8" r="5" fill="#ffffff" />
+  </g>
+
+  <!-- Ruhiges weißes Praxis-Etikett neben dem Marker -->
+  <g transform="translate(350 184)">
+    <rect x="0" y="0" width="166" height="44" rx="12" fill="#ffffff" stroke="#e7e2ef" stroke-width="1.2" />
+    <text x="14" y="19" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#3f3945">Rosenstraße 1</text>
+    <text x="14" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" fill="#726ca8">Naturheilpraxis Lindenmayer</text>
+  </g>
+</svg>
