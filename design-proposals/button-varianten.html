@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Entscheidungshilfe: Button-Varianten – Naturheilpraxis Marion Lindenmayer</title>
+  <link rel="stylesheet" href="../site/assets/css/fonts.css" />
+  <link rel="stylesheet" href="../site/assets/css/style.css?v=5" />
+  <style>
+    .bv-main {
+      padding: clamp(28px, 4vw, 52px) 0 clamp(48px, 6vw, 76px);
+    }
+
+    .bv-top-bar {
+      margin-bottom: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .bv-header {
+      max-width: 72ch;
+      margin-bottom: clamp(26px, 4vw, 40px);
+    }
+
+    .bv-header h1 {
+      margin-top: 6px;
+      margin-bottom: 12px;
+    }
+
+    .bv-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+    }
+
+    @media (min-width: 960px) {
+      .bv-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+      }
+    }
+
+    .bv-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-card);
+      padding: clamp(22px, 3vw, 32px);
+      display: grid;
+      gap: 20px;
+    }
+
+    .bv-badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .bv-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .bv-badge-lilac {
+      background: var(--lilac-mist);
+      color: var(--lilac-deep);
+      border: 1px solid var(--lilac-soft);
+    }
+
+    .bv-badge-rose {
+      background: var(--rose-mist);
+      color: var(--rose-text);
+      border: 1px solid #e7ccd9;
+    }
+
+    .bv-card h2 {
+      font-size: clamp(1.22rem, 2.2vw, 1.48rem);
+      margin: 0;
+    }
+
+    .bv-desc {
+      margin: 0;
+      color: var(--body);
+      font-size: 0.96rem;
+    }
+
+    .bv-group {
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+    }
+
+    .bv-group-label {
+      margin: 0 0 12px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .bv-group .topic-nav {
+      margin-top: 0;
+    }
+
+    .bv-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+    }
+
+    .bv-back-rose,
+    .topic-pill-rose-outline {
+      background: var(--paper);
+      border: 1.5px solid #d5a4bc;
+      color: var(--rose-text);
+      font-weight: 600;
+    }
+
+    .bv-back-rose:hover,
+    .bv-back-rose:focus-visible,
+    .topic-pill-rose-outline:hover,
+    .topic-pill-rose-outline:focus-visible {
+      background: var(--rose-mist);
+      border-color: var(--rose-text);
+      color: var(--ink);
+    }
+
+    .bv-note {
+      margin-top: 28px;
+      padding: 18px 22px;
+      border-radius: 18px;
+      background: var(--lilac-mist);
+      border: 1px solid var(--line);
+      color: var(--body);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="bv-main">
+    <div class="container">
+      <div class="bv-top-bar">
+        <a class="topic-pill" href="../site/">← Zur Startseite der Praxis-Vorschau</a>
+      </div>
+
+      <header class="bv-header">
+        <div class="eyebrow">Design-Entscheidung · Unterseiten-Navigation</div>
+        <h1>Zwei Button-Varianten im direkten Vergleich</h1>
+        <p class="page-lead">
+          Hier können Sie beide Varianten direkt nebeneinander testen – inklusive Hover-Effekt beim Darüberfahren mit der Maus und echter Live-Vorschau auf den Unterseiten.
+        </p>
+      </header>
+
+      <div class="bv-grid">
+        <!-- Variante 1: Flieder-Soft -->
+        <section class="bv-card" aria-labelledby="v1-heading">
+          <div class="bv-badge-row">
+            <span class="bv-badge bv-badge-lilac">Variante 1 · Bisheriges Design</span>
+          </div>
+          <div>
+            <h2 id="v1-heading">Flieder-Soft (ruhig &amp; sanft getönt)</h2>
+            <p class="bv-desc">
+              Zarter Flieder-Hintergrund mit feinem Rahmen – fügt sich leise in die Praxisgestaltung ein, hebt sich angenehm vom weißen Seitenhintergrund ab und färbt sich beim Darüberfahren kräftig in Flieder-Tief.
+            </p>
+          </div>
+
+          <div class="bv-group">
+            <p class="bv-group-label">Beispiel: Naturheilpraxis (10 Bereiche)</p>
+            <nav class="topic-nav" aria-label="Variante 1 Naturheilpraxis">
+              <a class="topic-pill" href="../site/naturheilpraxis/#Frauenheilkunde">Frauenheilkunde</a>
+              <a class="topic-pill" href="../site/naturheilpraxis/#Kinderwunschtherapie">Kinderwunschtherapie</a>
+              <a class="topic-pill" href="../site/naturheilpraxis/#Hormongesundheit">Hormongesundheit</a>
+              <a class="topic-pill" href="../site/naturheilpraxis/#Kinder-Jugendheilkunde">Kinder- &amp; Jugendheilkunde</a>
+              <a class="topic-pill" href="../site/naturheilpraxis/#Labordiagnostik">Labordiagnostik</a>
+              <a class="topic-pill" href="../site/naturheilpraxis/#Infusion">Infusionstherapie</a>
+              <a class="topic-pill" href="../site/naturheilpraxis/#Akupunktur">Akupunktur</a>
+              <a class="topic-pill" href="../site/naturheilpraxis/#SienerTherapie">Siener-Therapie</a>
+              <a class="topic-pill" href="../site/naturheilpraxis/#SanumTherapie">Sanum-Therapie</a>
+              <a class="topic-pill" href="../site/naturheilpraxis/#Spengler">Spenglersan-Immuntherapie</a>
+            </nav>
+          </div>
+
+          <div class="bv-group">
+            <p class="bv-group-label">Beispiel: Kraftschmiede (8 Bereiche)</p>
+            <nav class="topic-nav" aria-label="Variante 1 Kraftschmiede">
+              <a class="topic-pill" href="../site/kraftschmiede/#Neurodivergenztraining">Neurodivergenztraining</a>
+              <a class="topic-pill" href="../site/kraftschmiede/#DiagnostikTestverfahren">Diagnostik &amp; Testverfahren</a>
+              <a class="topic-pill" href="../site/kraftschmiede/#Reflexintegration">Reflexintegration</a>
+              <a class="topic-pill" href="../site/kraftschmiede/#Audio-Visualtraining">Audio- &amp; Visualtraining</a>
+              <a class="topic-pill" href="../site/kraftschmiede/#Kinder-Jugendcoach">Kinder- &amp; Jugendcoach</a>
+              <a class="topic-pill" href="../site/kraftschmiede/#entwicklung">Entwicklungskinesiologie</a>
+              <a class="topic-pill" href="../site/kraftschmiede/#Lernunterstützung">Lernunterstützung</a>
+              <a class="topic-pill" href="../site/kraftschmiede/#stark">Kinder stark machen</a>
+            </nav>
+          </div>
+
+          <div class="bv-group">
+            <p class="bv-group-label">Beispiel: Zurück-Button in den Fragebögen</p>
+            <div>
+              <a class="topic-pill" href="../site/fragebogen/anamnese.html">← Alle Fragebögen</a>
+            </div>
+          </div>
+
+          <div class="bv-actions">
+            <a class="btn" href="../site/naturheilpraxis/">Naturheilpraxis live (Variante 1)</a>
+            <a class="btn-quiet" href="../site/kraftschmiede/">Kraftschmiede live</a>
+          </div>
+        </section>
+
+        <!-- Variante 2: Altrosa-Umrahmung -->
+        <section class="bv-card" aria-labelledby="v2-heading">
+          <div class="bv-badge-row">
+            <span class="bv-badge bv-badge-rose">Variante 2 · Zarte Altrosa-Umrahmung</span>
+          </div>
+          <div>
+            <h2 id="v2-heading">Altrosa-Umrahmung (leicht &amp; umrandet, nicht vollflächig)</h2>
+            <p class="bv-desc">
+              Weißer Grund mit feinem Altrosa-Rahmen und Altrosa-Schrift – greift den warmen Rosé-Ton aus dem Logo und den Akzenten auf, ohne schwer zu wirken. Beim Darüberfahren erscheint ein zarter Altrosa-Hauch.
+            </p>
+          </div>
+
+          <div class="bv-group">
+            <p class="bv-group-label">Beispiel: Naturheilpraxis (10 Bereiche)</p>
+            <nav class="topic-nav" aria-label="Variante 2 Naturheilpraxis">
+              <a class="topic-pill topic-pill-rose-outline" href="../site/naturheilpraxis/?btn=altrosa#Frauenheilkunde">Frauenheilkunde</a>
+              <a class="topic-pill topic-pill-rose-outline" href="../site/naturheilpraxis/?btn=altrosa#Kinderwunschtherapie">Kinderwunschtherapie</a>
+              <a class="topic-pill topic-pill-rose-outline" href="../site/naturheilpraxis/?btn=altrosa#Hormongesundheit">Hormongesundheit</a>
+              <a class="topic-pill topic-pill-rose-outline" href="../site/naturheilpraxis/?btn=altrosa#Kinder-Jugendheilkunde">Kinder- &amp; Jugendheilkunde</a>
+              <a class="topic-pill topic-pill-rose-outline" href="../site/naturheilpraxis/?btn=altrosa#Labordiagnostik">Labordiagnostik</a>
+              <a class="topic-pill topic-pill-rose-outline" href="../site/naturheilpraxis/?btn=altrosa#Infusion">Infusionstherapie</a>
+              <a class="topic-pill topic-pill-rose-outline" href="../site/naturheilpraxis/?btn=altrosa#Akupunktur">Akupunktur</a>
+              <a class="topic-pill topic-pill-rose-outline" href="../site/naturheilpraxis/?btn=altrosa#SienerTherapie">Siener-Therapie</a>
+              <a class="topic-pill topic-pill-rose-outline" href="../site/naturheilpraxis/?btn=altrosa#SanumTherapie">Sanum-Therapie</a>
+              <a class="topic-pill topic-pill-rose-outline" href="../site/naturheilpraxis/?btn=altrosa#Spengler">Spenglersan-Immuntherapie</a>
+            </nav>
+          </div>
+
+          <div class="bv-group">
+            <p class="bv-group-label">Beispiel: Kraftschmiede (8 Bereiche)</p>
+            <nav class="topic-nav" aria-label="Variante 2 Kraftschmiede">
+              <a class="topic-pill topic-pill-rose-outline" href="../site/kraftschmiede/?btn=altrosa#Neurodivergenztraining">Neurodivergenztraining</a>
+              <a class="topic-pill topic-pill-rose-outline" href="../site/kraftschmiede/?btn=altrosa#DiagnostikTestverfahren">Diagnostik &amp; Testverfahren</a>
+              <a class="topic-pill topic-pill-rose-outline" href="../site/kraftschmiede/?btn=altrosa#Reflexintegration">Reflexintegration</a>
+              <a class="topic-pill topic-pill-rose-outline" href="../site/kraftschmiede/?btn=altrosa#Audio-Visualtraining">Audio- &amp; Visualtraining</a>
+              <a class="topic-pill topic-pill-rose-outline" href="../site/kraftschmiede/?btn=altrosa#Kinder-Jugendcoach">Kinder- &amp; Jugendcoach</a>
+              <a class="topic-pill topic-pill-rose-outline" href="../site/kraftschmiede/?btn=altrosa#entwicklung">Entwicklungskinesiologie</a>
+              <a class="topic-pill topic-pill-rose-outline" href="../site/kraftschmiede/?btn=altrosa#Lernunterstützung">Lernunterstützung</a>
+              <a class="topic-pill topic-pill-rose-outline" href="../site/kraftschmiede/?btn=altrosa#stark">Kinder stark machen</a>
+            </nav>
+          </div>
+
+          <div class="bv-group">
+            <p class="bv-group-label">Beispiel: Zurück-Button in den Fragebögen</p>
+            <div>
+              <a class="topic-pill bv-back-rose" href="../site/fragebogen/anamnese.html?btn=altrosa">← Alle Fragebögen</a>
+            </div>
+          </div>
+
+          <div class="bv-actions">
+            <a class="btn" href="../site/naturheilpraxis/?btn=altrosa">Naturheilpraxis live (Variante 2)</a>
+            <a class="btn-quiet" href="../site/kraftschmiede/?btn=altrosa">Kraftschmiede live</a>
+          </div>
+        </section>
+      </div>
+
+      <p class="bv-note">
+        <strong>Tipp:</strong> Jeder Button in beiden Spalten führt direkt zum passenden Abschnitt der jeweiligen Unterseite. Variante 2 lässt sich auf jeder beliebigen Unterseite über den Zusatz <code>?btn=altrosa</code> in der Adresszeile sofort testen.
+      </p>
+    </div>
+  </main>
+</body>
+</html>

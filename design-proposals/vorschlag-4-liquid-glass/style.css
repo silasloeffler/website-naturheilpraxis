@@ -18,7 +18,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+html { scroll-behavior: smooth; scroll-padding-top: 100px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 html, body {
@@ -82,8 +82,8 @@ a:hover { color: var(--ink); }
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 9px 14px 9px 18px;
-  border-radius: 22px;
+  padding: 8px 8px 8px 18px;
+  border-radius: 999px;
   background: rgba(252, 251, 253, 0.72);
   backdrop-filter: blur(22px) saturate(160%);
   -webkit-backdrop-filter: blur(22px) saturate(160%);
@@ -107,9 +107,15 @@ a:hover { color: var(--ink); }
 }
 
 .glass-logo-img {
-  width: clamp(148px, 42vw, 206px);
+  width: clamp(142px, 40vw, 184px);
   max-width: 100%;
   height: auto;
+}
+
+@media (min-width: 1020px) {
+  .glass-logo-img {
+    width: 206px;
+  }
 }
 
 .nav-desktop { display: none; }
@@ -166,7 +172,8 @@ a:hover { color: var(--ink); }
   background: rgba(147, 139, 194, 0.12);
   border: 0;
   border-radius: 999px;
-  padding: 8px 14px;
+  min-height: 40px;
+  padding: 8px 16px;
   display: inline-flex;
   align-items: center;
   gap: 7px;
@@ -193,7 +200,7 @@ a:hover { color: var(--ink); }
 .mobile-menu-panel {
   pointer-events: auto;
   margin-top: 8px;
-  border-radius: 22px;
+  border-radius: 26px;
   background: rgba(252, 251, 253, 0.88);
   backdrop-filter: blur(22px) saturate(160%);
   -webkit-backdrop-filter: blur(22px) saturate(160%);
@@ -230,7 +237,7 @@ a:hover { color: var(--ink); }
   align-items: center;
   justify-content: space-between;
   padding: 11px 14px;
-  border-radius: 14px;
+  border-radius: 16px;
   text-decoration: none;
   font-weight: 700;
   font-size: 0.96rem;
@@ -241,6 +248,16 @@ a:hover { color: var(--ink); }
 .mobile-menu-list a[aria-current="page"] {
   background: rgba(147, 139, 194, 0.14);
   color: var(--lilac-deep);
+}
+.mobile-menu-list a.mobile-cta {
+  background: var(--lilac);
+  color: #fff;
+  font-weight: 700;
+}
+.mobile-menu-list a.mobile-cta:hover,
+.mobile-menu-list a.mobile-cta[aria-current="page"] {
+  background: var(--lilac-deep);
+  color: #fff;
 }
 
 /* Editorial Hero (Vorschlag 1 minimalism & clarity) */

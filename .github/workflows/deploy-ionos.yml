@@ -1,0 +1,47 @@
+name: Deploy Website to IONOS
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "site/**"
+      - ".github/workflows/deploy-ionos.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: ionos-deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install lftp
+        run: sudo apt-get update && sudo apt-get install -y lftp
+
+      - name: Sync site/ to IONOS via SFTP
+        env:
+          IONOS_SFTP_HOST: ${{ secrets.IONOS_SFTP_HOST }}
+          IONOS_SFTP_USER: ${{ secrets.IONOS_SFTP_USER }}
+          IONOS_SFTP_PASSWORD: ${{ secrets.IONOS_SFTP_PASSWORD }}
+          IONOS_REMOTE_DIR: ${{ secrets.IONOS_REMOTE_DIR }}
+        run: |
+          set -euo pipefail
+          REMOTE_DIR="${IONOS_REMOTE_DIR%/}"
+          if [ -z "$REMOTE_DIR" ]; then
+            echo "Error: IONOS_REMOTE_DIR secret must not be empty (use e.g. /praxis-neu)." >&2
+            exit 1
+          fi
+          lftp -e "
+            set sftp:auto-confirm yes
+            set net:max-retries 3
+            set net:timeout 20
+            open -u \"${IONOS_SFTP_USER}\",\"${IONOS_SFTP_PASSWORD}\" \"sftp://${IONOS_SFTP_HOST}\"
+            mkdir -p \"${REMOTE_DIR}\" || true
+            mirror --reverse --delete --verbose --no-perms site \"${REMOTE_DIR}\"
+            bye
+          "
