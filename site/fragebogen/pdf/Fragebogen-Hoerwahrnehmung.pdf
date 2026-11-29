@@ -9,18 +9,18 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 4 0 R >>
 endobj
 4 0 obj
-<< /Length 6063 >> stream
+<< /Length 5756 >> stream
 0.49 0.49 0.72 rg BT /F2 16 Tf 46.0 798.0 Td (Fragebogen zur H\366rwahrnehmung \(P\344daudiologie\)) Tj ET
-0.77 0.59 0.64 rg BT /F1 10 Tf 46.0 778.0 Td (Naturheilpraxis Marion Lindenmayer) Tj ET
-0.54 0.51 0.56 rg BT /F1 9 Tf 46.0 764.0 Td (Zur auditiven Verarbeitung und Wahrnehmung. Bitte einsch\344tzen, wie gut die F\344higkeiten gelingen und was Ihnen) Tj ET
-0.54 0.51 0.56 rg BT /F1 9 Tf 46.0 752.0 Td (im Alltag auff\344llt.) Tj ET
+0.81 0.61 0.71 rg BT /F1 10 Tf 46.0 778.0 Td (Naturheilpraxis Marion Lindenmayer) Tj ET
+0.54 0.51 0.56 rg BT /F1 9 Tf 46.0 764.0 Td (Zur auditiven Verarbeitung und Wahrnehmung. Bitte einsch\344tzen, wie gut die F\344higkeiten gelingen und was Ihnen im Alltag) Tj ET
+0.54 0.51 0.56 rg BT /F1 9 Tf 46.0 752.0 Td (auff\344llt.) Tj ET
 0.85 0.85 0.92 RG 0.8 w 46.0 735.0 m 549.0 735.0 l S
 0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 718.0 Td (Pers\366nliche Angaben) Tj ET
 0.85 0.85 0.92 RG 0.9 w 46.0 712.0 m 549.0 712.0 l S
 0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 700.0 Td (Vor- und Nachname des Kindes) Tj ET
-0.8 0.8 0.9 RG 0.6 w 209.0 698.0 m 549.0 698.0 l S
+0.8 0.8 0.9 RG 0.6 w 186.5 698.0 m 549.0 698.0 l S
 0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 680.0 Td (Geburtsdatum) Tj ET
-0.8 0.8 0.9 RG 0.6 w 125.0 678.0 m 549.0 678.0 l S
+0.8 0.8 0.9 RG 0.6 w 112.5 678.0 m 549.0 678.0 l S
 0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 660.0 Td (Wer f\374llt den Bogen aus?) Tj ET
 0.8 0.8 0.9 RG 0.7 w 46.0 641.3 12.0 12.0 re S
 0.46 0.46 0.68 rg BT /F1 8.5 Tf 64.0 644.3 Td (Mutter) Tj ET
@@ -33,236 +33,239 @@ endobj
 0.8 0.8 0.9 RG 0.7 w 221.0 626.3 12.0 12.0 re S
 0.46 0.46 0.68 rg BT /F1 8.5 Tf 239.0 629.3 Td (Gro\337eltern) Tj ET
 0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 608.3 Td (Kindergarten / Schule / Klasse) Tj ET
-0.8 0.8 0.9 RG 0.6 w 219.5 606.3 m 549.0 606.3 l S
+0.8 0.8 0.9 RG 0.6 w 180.5 606.3 m 549.0 606.3 l S
 0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 588.3 Td (E-Mail \(freiwillig\)) Tj ET
-0.8 0.8 0.9 RG 0.6 w 161.7 586.3 m 549.0 586.3 l S
+0.8 0.8 0.9 RG 0.6 w 122.5 586.3 m 549.0 586.3 l S
 0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 568.3 Td (Telefon) Tj ET
-0.8 0.8 0.9 RG 0.6 w 98.7 566.3 m 549.0 566.3 l S
+0.8 0.8 0.9 RG 0.6 w 83.0 566.3 m 549.0 566.3 l S
 0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 548.3 Td (Datum heute) Tj ET
-0.8 0.8 0.9 RG 0.6 w 119.7 546.3 m 549.0 546.3 l S
+0.8 0.8 0.9 RG 0.6 w 105.5 546.3 m 549.0 546.3 l S
 0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 520.3 Td (Anliegen) Tj ET
 0.85 0.85 0.92 RG 0.9 w 46.0 514.3 m 549.0 514.3 l S
 0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 502.3 Td (Was beobachten Sie? Worum geht es Ihnen?) Tj ET
-0.8 0.8 0.9 RG 0.6 w 46.0 472.6 m 549.0 472.6 l S
-0.8 0.8 0.9 RG 0.6 w 46.0 458.6 m 549.0 458.6 l S
-0.8 0.8 0.9 RG 0.6 w 46.0 444.6 m 549.0 444.6 l S
-0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 420.6 Td (Allgemeine Fragen) Tj ET
-0.85 0.85 0.92 RG 0.9 w 46.0 414.6 m 549.0 414.6 l S
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 467.8 402.6 Td (Ja) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 517.5 402.6 Td (Nein) Tj ET
-0.85 0.85 0.92 RG 0.8 w 46.0 396.6 m 549.0 396.6 l S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 384.6 Td (Wurde Ihr Kind fr\374her als zum errechneten Geburtstermin geboren?) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 381.6 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 381.6 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 363.6 Td (Wie war der Geburtsverlauf?) Tj ET
-0.8 0.8 0.9 RG 0.7 w 46.0 344.9 12.0 12.0 re S
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 64.0 347.9 Td (spontan, ohne Besonderheiten) Tj ET
-0.8 0.8 0.9 RG 0.7 w 221.0 344.9 12.0 12.0 re S
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 239.0 347.9 Td (Saugglocke) Tj ET
-0.8 0.8 0.9 RG 0.7 w 396.0 344.9 12.0 12.0 re S
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 414.0 347.9 Td (anderer Verlauf) Tj ET
-0.8 0.8 0.9 RG 0.7 w 46.0 329.9 12.0 12.0 re S
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 64.0 332.9 Td (Kaiserschnitt) Tj ET
-0.8 0.8 0.9 RG 0.7 w 221.0 329.9 12.0 12.0 re S
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 239.0 332.9 Td (Zange) Tj ET
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 311.9 Td (Besonderheiten rund um die Geburt) Tj ET
-0.8 0.8 0.9 RG 0.6 w 235.2 309.9 m 549.0 309.9 l S
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 467.8 291.9 Td (Ja) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 517.5 291.9 Td (Nein) Tj ET
-0.85 0.85 0.92 RG 0.8 w 46.0 285.9 m 549.0 285.9 l S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 273.9 Td (Ist oder war Ihr Kind verz\366gert in der Sprachentwicklung?) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 270.9 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 270.9 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 258.9 Td (Befindet sich Ihr Kind in einer Sprachtherapie oder einer sonstigen Therapie?) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 255.9 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 255.9 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 237.9 Td (Falls ja: welche Therapie und seit wann?) Tj ET
-0.8 0.8 0.9 RG 0.6 w 272.0 235.9 m 549.0 235.9 l S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 217.9 Td (Wurden bei Ihrem Kind Diagnosen gestellt \(Lese-Rechtschreib-Schw\344che,) Tj ET
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 206.9 Td (Dyskalkulie, Teilleistungsschw\344chen, Aufmerksamkeitsdefizitsyndrom, Sprach- oder) Tj ET
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 195.9 Td (Sprechst\366rungen o. \304.\)?) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 214.9 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 214.9 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 175.9 Td (Falls ja: welche Diagnosen und wann gestellt?) Tj ET
-0.8 0.8 0.9 RG 0.6 w 298.2 173.9 m 549.0 173.9 l S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 155.9 Td (Hat Ihr Kind Allergien oder Unvertr\344glichkeiten?) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 152.9 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 152.9 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 134.9 Td (Falls ja: welche?) Tj ET
-0.8 0.8 0.9 RG 0.6 w 151.2 132.9 m 549.0 132.9 l S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 114.9 Td (Hat Ihr Kind Probleme im Kindergarten oder in der Schule?) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 111.9 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 111.9 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 99.9 Td (Hat Ihr Kind Schlafprobleme?) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 96.9 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 96.9 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 84.9 Td (Leidet Ihr Kind unter Kopfschmerzen?) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 81.9 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 81.9 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 69.9 Td (Ist Ihr Kind eher unruhig?) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 66.9 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 66.9 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.6 w 46.0 476.3 m 549.0 476.3 l S
+0.8 0.8 0.9 RG 0.6 w 46.0 462.3 m 549.0 462.3 l S
+0.8 0.8 0.9 RG 0.6 w 46.0 448.3 m 549.0 448.3 l S
+0.8 0.8 0.9 RG 0.6 w 46.0 434.3 m 549.0 434.3 l S
+0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 412.3 Td (Allgemeine Fragen) Tj ET
+0.85 0.85 0.92 RG 0.9 w 46.0 406.3 m 549.0 406.3 l S
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 467.5 394.3 Td (Ja) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 517.3 394.3 Td (Nein) Tj ET
+0.85 0.85 0.92 RG 0.8 w 46.0 388.3 m 549.0 388.3 l S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 376.3 Td (Wurde Ihr Kind fr\374her als zum errechneten Geburtstermin geboren?) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 373.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 373.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 350.3 Td (Wie war der Geburtsverlauf?) Tj ET
+0.8 0.8 0.9 RG 0.7 w 46.0 331.6 12.0 12.0 re S
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 64.0 334.6 Td (spontan, ohne Besonderheiten) Tj ET
+0.8 0.8 0.9 RG 0.7 w 221.0 331.6 12.0 12.0 re S
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 239.0 334.6 Td (Saugglocke) Tj ET
+0.8 0.8 0.9 RG 0.7 w 396.0 331.6 12.0 12.0 re S
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 414.0 334.6 Td (anderer Verlauf) Tj ET
+0.8 0.8 0.9 RG 0.7 w 46.0 316.6 12.0 12.0 re S
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 64.0 319.6 Td (Kaiserschnitt) Tj ET
+0.8 0.8 0.9 RG 0.7 w 221.0 316.6 12.0 12.0 re S
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 239.0 319.6 Td (Zange) Tj ET
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 298.6 Td (Besonderheiten rund um die Geburt) Tj ET
+0.8 0.8 0.9 RG 0.6 w 205.0 296.6 m 549.0 296.6 l S
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 467.5 278.6 Td (Ja) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 517.3 278.6 Td (Nein) Tj ET
+0.85 0.85 0.92 RG 0.8 w 46.0 272.6 m 549.0 272.6 l S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 260.6 Td (Ist oder war Ihr Kind verz\366gert in der Sprachentwicklung?) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 257.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 257.6 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 240.6 Td (Befindet sich Ihr Kind in einer Sprachtherapie oder einer sonstigen Therapie?) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 237.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 237.6 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 62.0 220.6 Td (Falls ja: welche Therapie und seit wann?) Tj ET
+0.8 0.8 0.9 RG 0.6 w 229.6 218.6 m 549.0 218.6 l S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 200.6 Td (Wurden bei Ihrem Kind Diagnosen gestellt \(Lese-Rechtschreib-Schw\344che, Dyskalkulie,) Tj ET
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 189.6 Td (Teilleistungsschw\344chen, Aufmerksamkeitsdefizitsyndrom, Sprach- oder Sprechst\366rungen) Tj ET
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 178.6 Td (o. \304.\)?) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 197.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 197.6 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 62.0 158.6 Td (Falls ja: welche Diagnosen und wann gestellt?) Tj ET
+0.8 0.8 0.9 RG 0.6 w 251.6 156.6 m 549.0 156.6 l S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 138.6 Td (Hat Ihr Kind Allergien oder Unvertr\344glichkeiten?) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 135.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 135.6 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 62.0 118.6 Td (Falls ja: welche?) Tj ET
+0.8 0.8 0.9 RG 0.6 w 133.5 116.6 m 549.0 116.6 l S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 98.6 Td (Hat Ihr Kind Probleme im Kindergarten oder in der Schule?) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 95.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 95.6 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 83.6 Td (Hat Ihr Kind Schlafprobleme?) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 80.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 80.6 13.0 13.0 re S
 endstream
 endobj
 5 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 8229 >> stream
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 467.8 798.0 Td (Ja) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 517.5 798.0 Td (Nein) Tj ET
+<< /Length 8640 >> stream
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 467.5 798.0 Td (Ja) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 517.3 798.0 Td (Nein) Tj ET
 0.85 0.85 0.92 RG 0.8 w 46.0 792.0 m 549.0 792.0 l S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 780.0 Td (Ist Ihr Kind h\344ufig vertr\344umt oder abwesend?) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 780.0 Td (Leidet Ihr Kind unter Kopfschmerzen?) Tj ET
 0.8 0.8 0.9 RG 0.7 w 465.5 777.0 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 519.5 777.0 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 765.0 Td (Ist die Konzentrationsf\344higkeit aus Ihrer Sicht altersgerecht?) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 765.0 Td (Ist Ihr Kind eher unruhig?) Tj ET
 0.8 0.8 0.9 RG 0.7 w 465.5 762.0 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 519.5 762.0 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 750.0 Td (Ist Ihr Kind langsam beim Antworten auf gesprochene Fragen?) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 750.0 Td (Ist Ihr Kind h\344ufig vertr\344umt oder abwesend?) Tj ET
 0.8 0.8 0.9 RG 0.7 w 465.5 747.0 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 519.5 747.0 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 735.0 Td (Missversteht Ihr Kind h\344ufig W\366rter?) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 735.0 Td (Ist die Konzentrationsf\344higkeit aus Ihrer Sicht altersgerecht?) Tj ET
 0.8 0.8 0.9 RG 0.7 w 465.5 732.0 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 519.5 732.0 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 720.0 Td (Ist die Intonation Ihres Kindes flach oder monoton?) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 720.0 Td (Ist Ihr Kind langsam beim Antworten auf gesprochene Fragen?) Tj ET
 0.8 0.8 0.9 RG 0.7 w 465.5 717.0 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 519.5 717.0 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 705.0 Td (Kann Ihr Kind die Melodie eines Liedes gut nachsummen oder nachsingen?) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 705.0 Td (Missversteht Ihr Kind h\344ufig W\366rter?) Tj ET
 0.8 0.8 0.9 RG 0.7 w 465.5 702.0 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 519.5 702.0 13.0 13.0 re S
-0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 676.0 Td (H\366rvorgeschichte) Tj ET
-0.85 0.85 0.92 RG 0.9 w 46.0 670.0 m 549.0 670.0 l S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 658.0 Td (Ohrenentz\374ndungen in der Vorgeschichte?) Tj ET
-0.8 0.8 0.9 RG 0.7 w 46.0 639.3 12.0 12.0 re S
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 64.0 642.3 Td (nie oder selten) Tj ET
-0.8 0.8 0.9 RG 0.7 w 221.0 639.3 12.0 12.0 re S
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 239.0 642.3 Td (mehrmals) Tj ET
-0.8 0.8 0.9 RG 0.7 w 396.0 639.3 12.0 12.0 re S
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 414.0 642.3 Td (sehr h\344ufig) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 467.8 621.3 Td (Ja) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 517.5 621.3 Td (Nein) Tj ET
-0.85 0.85 0.92 RG 0.8 w 46.0 615.3 m 549.0 615.3 l S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 603.3 Td (Paukenerguss oder Paukenr\366hrchen?) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 600.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 600.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 588.3 Td (Wurde bereits ein H\366rtest gemacht?) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 585.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 585.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 567.3 Td (Falls ja: wann, wo und mit welchem Ergebnis?) Tj ET
-0.8 0.8 0.9 RG 0.6 w 46.0 537.6 m 549.0 537.6 l S
-0.8 0.8 0.9 RG 0.6 w 46.0 523.6 m 549.0 523.6 l S
-0.8 0.8 0.9 RG 0.6 w 46.0 509.6 m 549.0 509.6 l S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 493.6 Td (Wird ein H\366rger\344t getragen?) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 490.6 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 490.6 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 472.6 Td (Fr\374here H\366rauff\344lligkeiten oder Besonderheiten der Sprachentwicklung?) Tj ET
-0.8 0.8 0.9 RG 0.6 w 46.0 442.9 m 549.0 442.9 l S
-0.8 0.8 0.9 RG 0.6 w 46.0 428.9 m 549.0 428.9 l S
-0.8 0.8 0.9 RG 0.6 w 46.0 414.9 m 549.0 414.9 l S
-0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 390.9 Td (Sprachverstehen im Gespr\344ch) Tj ET
-0.85 0.85 0.92 RG 0.9 w 46.0 384.9 m 549.0 384.9 l S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 372.9 Td (Das Kind versteht in Gespr\344chen zu zweit \205) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 255.9 349.2 Td (ohne Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 325.5 358.2 Td (leichte) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 325.5 349.2 Td (Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 382.4 358.2 Td (deutliche) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 382.4 349.2 Td (Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 443.5 358.2 Td (gro\337e) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 443.5 349.2 Td (Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 498.3 349.2 Td (wei\337 nicht) Tj ET
-0.85 0.85 0.92 RG 0.8 w 46.0 344.2 m 549.0 344.2 l S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 331.2 Td (\205 m\374ndliche Aufforderungen beim ersten Mal) Tj ET
-0.8 0.8 0.9 RG 0.7 w 277.0 328.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 336.0 328.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 395.0 328.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 454.0 328.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 513.0 328.2 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 316.2 Td (\205 wenn es den Sprecher nicht sieht \(z. B.) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 305.2 Td (wenn es von hinten angesprochen wird\)) Tj ET
-0.8 0.8 0.9 RG 0.7 w 277.0 313.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 336.0 313.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 395.0 313.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 454.0 313.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 513.0 313.2 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 291.2 Td (\205 wenn schnell gesprochen wird) Tj ET
-0.8 0.8 0.9 RG 0.7 w 277.0 288.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 336.0 288.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 395.0 288.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 454.0 288.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 513.0 288.2 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 276.2 Td (\205 wenn undeutlich \(nuschelig\) gesprochen) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 265.2 Td (wird) Tj ET
-0.8 0.8 0.9 RG 0.7 w 277.0 273.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 336.0 273.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 395.0 273.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 454.0 273.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 513.0 273.2 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 251.2 Td (\205 wenn leise gesprochen wird) Tj ET
-0.8 0.8 0.9 RG 0.7 w 277.0 248.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 336.0 248.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 395.0 248.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 454.0 248.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 513.0 248.2 13.0 13.0 re S
-0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 222.2 Td (Selektionsf\344higkeit / H\366ren im St\366rschall) Tj ET
-0.85 0.85 0.92 RG 0.9 w 46.0 216.2 m 549.0 216.2 l S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 204.2 Td (Das Kind kann \205) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 255.9 180.5 Td (ohne Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 325.5 189.5 Td (leichte) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 325.5 180.5 Td (Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 382.4 189.5 Td (deutliche) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 382.4 180.5 Td (Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 443.5 189.5 Td (gro\337e) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 443.5 180.5 Td (Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 498.3 180.5 Td (wei\337 nicht) Tj ET
-0.85 0.85 0.92 RG 0.8 w 46.0 175.5 m 549.0 175.5 l S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 162.5 Td (\205 ein Gespr\344ch verstehen, wenn zwei Personen) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 151.5 Td (sprechen) Tj ET
-0.8 0.8 0.9 RG 0.7 w 277.0 159.5 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 336.0 159.5 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 395.0 159.5 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 454.0 159.5 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 513.0 159.5 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 137.5 Td (\205 ein Gespr\344ch verstehen, wenn mehrere) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 126.5 Td (Personen sprechen) Tj ET
-0.8 0.8 0.9 RG 0.7 w 277.0 134.5 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 336.0 134.5 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 395.0 134.5 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 454.0 134.5 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 513.0 134.5 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 112.5 Td (\205 Gesprochenes bei Hintergrundger\344uschen) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 101.5 Td (verstehen \(z. B. Stra\337enl\344rm\)) Tj ET
-0.8 0.8 0.9 RG 0.7 w 277.0 109.5 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 336.0 109.5 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 395.0 109.5 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 454.0 109.5 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 513.0 109.5 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 87.5 Td (\205 in einer Gruppe dem Gespr\344ch folgen) Tj ET
-0.8 0.8 0.9 RG 0.7 w 277.0 84.5 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 336.0 84.5 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 395.0 84.5 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 454.0 84.5 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 513.0 84.5 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 690.0 Td (Ist die Intonation Ihres Kindes flach oder monoton?) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 687.0 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 687.0 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 675.0 Td (Kann Ihr Kind die Melodie eines Liedes gut nachsummen oder nachsingen?) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 672.0 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 672.0 13.0 13.0 re S
+0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 646.0 Td (H\366rvorgeschichte) Tj ET
+0.85 0.85 0.92 RG 0.9 w 46.0 640.0 m 549.0 640.0 l S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 628.0 Td (Ohrenentz\374ndungen in der Vorgeschichte?) Tj ET
+0.8 0.8 0.9 RG 0.7 w 46.0 609.3 12.0 12.0 re S
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 64.0 612.3 Td (nie oder selten) Tj ET
+0.8 0.8 0.9 RG 0.7 w 221.0 609.3 12.0 12.0 re S
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 239.0 612.3 Td (mehrmals) Tj ET
+0.8 0.8 0.9 RG 0.7 w 396.0 609.3 12.0 12.0 re S
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 414.0 612.3 Td (sehr h\344ufig) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 467.5 591.3 Td (Ja) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 517.3 591.3 Td (Nein) Tj ET
+0.85 0.85 0.92 RG 0.8 w 46.0 585.3 m 549.0 585.3 l S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 573.3 Td (Paukenerguss oder Paukenr\366hrchen?) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 570.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 570.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 553.3 Td (Wurde bereits ein H\366rtest gemacht?) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 550.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 550.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 533.3 Td (Falls ja: wann, wo und mit welchem Ergebnis?) Tj ET
+0.8 0.8 0.9 RG 0.6 w 46.0 507.3 m 549.0 507.3 l S
+0.8 0.8 0.9 RG 0.6 w 46.0 493.3 m 549.0 493.3 l S
+0.8 0.8 0.9 RG 0.6 w 46.0 479.3 m 549.0 479.3 l S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 465.3 Td (Wird ein H\366rger\344t getragen?) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 462.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 462.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 439.3 Td (Fr\374here H\366rauff\344lligkeiten oder Besonderheiten der Sprachentwicklung?) Tj ET
+0.8 0.8 0.9 RG 0.6 w 46.0 413.3 m 549.0 413.3 l S
+0.8 0.8 0.9 RG 0.6 w 46.0 399.3 m 549.0 399.3 l S
+0.8 0.8 0.9 RG 0.6 w 46.0 385.3 m 549.0 385.3 l S
+0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 363.3 Td (Sprachverstehen im Gespr\344ch) Tj ET
+0.85 0.85 0.92 RG 0.9 w 46.0 357.3 m 549.0 357.3 l S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 345.3 Td (Das Kind versteht in Gespr\344chen zu zweit \205) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 265.3 330.6 Td (ohne) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 265.3 321.6 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 324.3 330.6 Td (leichte) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 324.3 321.6 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 383.3 330.6 Td (deutliche) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 383.3 321.6 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 442.3 330.6 Td (gro\337e) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 442.3 321.6 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 500.4 321.6 Td (wei\337 nicht) Tj ET
+0.85 0.85 0.92 RG 0.8 w 46.0 316.6 m 549.0 316.6 l S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 303.6 Td (\205 m\374ndliche Aufforderungen beim ersten Mal) Tj ET
+0.8 0.8 0.9 RG 0.7 w 277.0 300.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 336.0 300.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 395.0 300.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 454.0 300.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 513.0 300.6 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 288.6 Td (\205 wenn es den Sprecher nicht sieht \(z. B. wenn) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 277.6 Td (es von hinten angesprochen wird\)) Tj ET
+0.8 0.8 0.9 RG 0.7 w 277.0 285.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 336.0 285.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 395.0 285.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 454.0 285.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 513.0 285.6 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 263.6 Td (\205 wenn schnell gesprochen wird) Tj ET
+0.8 0.8 0.9 RG 0.7 w 277.0 260.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 336.0 260.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 395.0 260.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 454.0 260.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 513.0 260.6 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 248.6 Td (\205 wenn undeutlich \(nuschelig\) gesprochen wird) Tj ET
+0.8 0.8 0.9 RG 0.7 w 277.0 245.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 336.0 245.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 395.0 245.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 454.0 245.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 513.0 245.6 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 233.6 Td (\205 wenn leise gesprochen wird) Tj ET
+0.8 0.8 0.9 RG 0.7 w 277.0 230.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 336.0 230.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 395.0 230.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 454.0 230.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 513.0 230.6 13.0 13.0 re S
+0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 204.6 Td (Selektionsf\344higkeit / H\366ren im St\366rschall) Tj ET
+0.85 0.85 0.92 RG 0.9 w 46.0 198.6 m 549.0 198.6 l S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 186.6 Td (Das Kind kann \205) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 265.3 171.9 Td (ohne) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 265.3 162.9 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 324.3 171.9 Td (leichte) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 324.3 162.9 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 383.3 171.9 Td (deutliche) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 383.3 162.9 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 442.3 171.9 Td (gro\337e) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 442.3 162.9 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 500.4 162.9 Td (wei\337 nicht) Tj ET
+0.85 0.85 0.92 RG 0.8 w 46.0 157.9 m 549.0 157.9 l S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 144.9 Td (\205 ein Gespr\344ch verstehen, wenn zwei Personen) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 133.9 Td (sprechen) Tj ET
+0.8 0.8 0.9 RG 0.7 w 277.0 141.9 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 336.0 141.9 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 395.0 141.9 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 454.0 141.9 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 513.0 141.9 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 119.9 Td (\205 ein Gespr\344ch verstehen, wenn mehrere) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 108.9 Td (Personen sprechen) Tj ET
+0.8 0.8 0.9 RG 0.7 w 277.0 116.9 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 336.0 116.9 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 395.0 116.9 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 454.0 116.9 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 513.0 116.9 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 94.9 Td (\205 Gesprochenes bei Hintergrundger\344uschen) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 83.9 Td (verstehen \(z. B. Stra\337enl\344rm\)) Tj ET
+0.8 0.8 0.9 RG 0.7 w 277.0 91.9 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 336.0 91.9 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 395.0 91.9 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 454.0 91.9 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 513.0 91.9 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 69.9 Td (\205 in einer Gruppe dem Gespr\344ch folgen) Tj ET
+0.8 0.8 0.9 RG 0.7 w 277.0 66.9 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 336.0 66.9 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 395.0 66.9 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 454.0 66.9 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 513.0 66.9 13.0 13.0 re S
 endstream
 endobj
 7 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 10535 >> stream
+<< /Length 10696 >> stream
 0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 796.0 Td (Richtungsh\366ren) Tj ET
 0.85 0.85 0.92 RG 0.9 w 46.0 790.0 m 549.0 790.0 l S
 0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 778.0 Td (Das Kind kann \205) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 255.9 754.3 Td (ohne Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 325.5 763.3 Td (leichte) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 325.5 754.3 Td (Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 382.4 763.3 Td (deutliche) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 382.4 754.3 Td (Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 443.5 763.3 Td (gro\337e) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 443.5 754.3 Td (Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 498.3 754.3 Td (wei\337 nicht) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 265.3 763.3 Td (ohne) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 265.3 754.3 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 324.3 763.3 Td (leichte) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 324.3 754.3 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 383.3 763.3 Td (deutliche) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 383.3 754.3 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 442.3 763.3 Td (gro\337e) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 442.3 754.3 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 500.4 754.3 Td (wei\337 nicht) Tj ET
 0.85 0.85 0.92 RG 0.8 w 46.0 749.3 m 549.0 749.3 l S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 736.3 Td (\205 erkennen, aus welcher Richtung es) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 725.3 Td (namentlich gerufen wird) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 736.3 Td (\205 erkennen, aus welcher Richtung es namentlich) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 725.3 Td (gerufen wird) Tj ET
 0.8 0.8 0.9 RG 0.7 w 277.0 733.3 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 336.0 733.3 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 395.0 733.3 13.0 13.0 re S
@@ -298,14 +301,15 @@ endobj
 0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 607.3 Td (Auditives Ged\344chtnis & Sprache) Tj ET
 0.85 0.85 0.92 RG 0.9 w 46.0 601.3 m 549.0 601.3 l S
 0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 589.3 Td (Das Kind kann \205) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 255.9 565.6 Td (ohne Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 325.5 574.6 Td (leichte) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 325.5 565.6 Td (Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 382.4 574.6 Td (deutliche) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 382.4 565.6 Td (Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 443.5 574.6 Td (gro\337e) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 443.5 565.6 Td (Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 498.3 565.6 Td (wei\337 nicht) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 265.3 574.6 Td (ohne) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 265.3 565.6 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 324.3 574.6 Td (leichte) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 324.3 565.6 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 383.3 574.6 Td (deutliche) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 383.3 565.6 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 442.3 574.6 Td (gro\337e) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 442.3 565.6 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 500.4 565.6 Td (wei\337 nicht) Tj ET
 0.85 0.85 0.92 RG 0.8 w 46.0 560.6 m 549.0 560.6 l S
 0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 547.6 Td (\205 sich Liedtexte und Reime merken) Tj ET
 0.8 0.8 0.9 RG 0.7 w 277.0 544.6 13.0 13.0 re S
@@ -353,14 +357,15 @@ endobj
 0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 418.6 Td (Laute unterscheiden) Tj ET
 0.85 0.85 0.92 RG 0.9 w 46.0 412.6 m 549.0 412.6 l S
 0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 400.6 Td (Das Kind kann \205) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 255.9 376.9 Td (ohne Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 325.5 385.9 Td (leichte) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 325.5 376.9 Td (Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 382.4 385.9 Td (deutliche) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 382.4 376.9 Td (Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 443.5 385.9 Td (gro\337e) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 443.5 376.9 Td (Probleme) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 498.3 376.9 Td (wei\337 nicht) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 265.3 385.9 Td (ohne) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 265.3 376.9 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 324.3 385.9 Td (leichte) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 324.3 376.9 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 383.3 385.9 Td (deutliche) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 383.3 376.9 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 442.3 385.9 Td (gro\337e) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 442.3 376.9 Td (Probleme) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 500.4 376.9 Td (wei\337 nicht) Tj ET
 0.85 0.85 0.92 RG 0.8 w 46.0 371.9 m 549.0 371.9 l S
 0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 358.9 Td (\205 unbekannte W\366rter nachsprechen) Tj ET
 0.8 0.8 0.9 RG 0.7 w 277.0 355.9 13.0 13.0 re S
@@ -388,269 +393,267 @@ endobj
 0.8 0.8 0.9 RG 0.7 w 395.0 300.9 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 454.0 300.9 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 513.0 300.9 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 278.9 Td (\205 unterschiedliche Ger\344usche) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 267.9 Td (auseinanderhalten \(z. B. Staubsauger oder) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 256.9 Td (K\374chenmaschine\)) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 278.9 Td (\205 unterschiedliche Ger\344usche auseinanderhalten) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 267.9 Td (\(z. B. Staubsauger oder K\374chenmaschine\)) Tj ET
 0.8 0.8 0.9 RG 0.7 w 277.0 275.9 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 336.0 275.9 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 395.0 275.9 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 454.0 275.9 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 513.0 275.9 13.0 13.0 re S
-0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 228.9 Td (Ger\344uschempfinden) Tj ET
-0.85 0.85 0.92 RG 0.9 w 46.0 222.9 m 549.0 222.9 l S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 210.9 Td (Dem Kind sind \205) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 273.9 196.2 Td (angenehm) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 339.1 196.2 Td (gleichg\374ltig) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 417.1 196.2 Td (unangenehm) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 480.3 196.2 Td (sehr unangenehm) Tj ET
-0.85 0.85 0.92 RG 0.8 w 46.0 191.2 m 549.0 191.2 l S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 178.2 Td (laute Ger\344usche) Tj ET
-0.8 0.8 0.9 RG 0.7 w 284.4 175.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 358.1 175.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 431.9 175.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 505.6 175.2 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 163.2 Td (starker L\344rm \(Kindergarten, Schule, Feste\)) Tj ET
-0.8 0.8 0.9 RG 0.7 w 284.4 160.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 358.1 160.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 431.9 160.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 505.6 160.2 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 148.2 Td (schrille Ger\344usche) Tj ET
-0.8 0.8 0.9 RG 0.7 w 284.4 145.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 358.1 145.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 431.9 145.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 505.6 145.2 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 133.2 Td (bestimmte Alltagsger\344usche) Tj ET
-0.8 0.8 0.9 RG 0.7 w 284.4 130.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 358.1 130.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 431.9 130.2 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 505.6 130.2 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 112.2 Td (Ggf. welche Alltagsger\344usche sind das?) Tj ET
-0.8 0.8 0.9 RG 0.6 w 46.0 82.5 m 549.0 82.5 l S
-0.8 0.8 0.9 RG 0.6 w 46.0 68.5 m 549.0 68.5 l S
+0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 239.9 Td (Ger\344uschempfinden) Tj ET
+0.85 0.85 0.92 RG 0.9 w 46.0 233.9 m 549.0 233.9 l S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 221.9 Td (Dem Kind sind \205) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 270.8 207.2 Td (angenehm) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 343.4 207.2 Td (gleichg\374ltig) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 413.6 207.2 Td (unangenehm) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 477.9 207.2 Td (sehr unangenehm) Tj ET
+0.85 0.85 0.92 RG 0.8 w 46.0 202.2 m 549.0 202.2 l S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 189.2 Td (laute Ger\344usche) Tj ET
+0.8 0.8 0.9 RG 0.7 w 284.4 186.2 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 358.1 186.2 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 431.9 186.2 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 505.6 186.2 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 174.2 Td (starker L\344rm \(Kindergarten, Schule, Feste\)) Tj ET
+0.8 0.8 0.9 RG 0.7 w 284.4 171.2 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 358.1 171.2 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 431.9 171.2 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 505.6 171.2 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 159.2 Td (schrille Ger\344usche) Tj ET
+0.8 0.8 0.9 RG 0.7 w 284.4 156.2 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 358.1 156.2 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 431.9 156.2 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 505.6 156.2 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 144.2 Td (bestimmte Alltagsger\344usche) Tj ET
+0.8 0.8 0.9 RG 0.7 w 284.4 141.2 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 358.1 141.2 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 431.9 141.2 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 505.6 141.2 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 123.2 Td (Ggf. welche Alltagsger\344usche sind das?) Tj ET
+0.8 0.8 0.9 RG 0.6 w 46.0 97.2 m 549.0 97.2 l S
+0.8 0.8 0.9 RG 0.6 w 46.0 83.2 m 549.0 83.2 l S
+0.8 0.8 0.9 RG 0.6 w 46.0 69.2 m 549.0 69.2 l S
 endstream
 endobj
 9 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 10 0 R >>
 endobj
 10 0 obj
-<< /Length 7854 >> stream
-0.8 0.8 0.9 RG 0.6 w 46.0 784.0 m 549.0 784.0 l S
-0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 760.0 Td (Verhalten & Alltag) Tj ET
-0.85 0.85 0.92 RG 0.9 w 46.0 754.0 m 549.0 754.0 l S
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 467.8 742.0 Td (Ja) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 517.5 742.0 Td (Nein) Tj ET
-0.85 0.85 0.92 RG 0.8 w 46.0 736.0 m 549.0 736.0 l S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 724.0 Td (Fragt h\344ufig nach \(\204Was?\223, \204Wie bitte?\223\)) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 721.0 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 721.0 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 709.0 Td (Reagiert verz\366gert oder inkonsequent auf Ansprache) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 706.0 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 706.0 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 694.0 Td (L\344sst sich durch Ger\344usche leicht ablenken) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 691.0 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 691.0 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 679.0 Td (Hat Schwierigkeiten, Anweisungen zu folgen) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 676.0 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 676.0 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 664.0 Td (Verwechselt \344hnlich klingende W\366rter) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 661.0 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 661.0 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 649.0 Td (Spricht sehr laut oder sehr leise) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 646.0 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 646.0 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 634.0 Td (Wirkt in lauter Umgebung \374berfordert oder zieht sich zur\374ck) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 631.0 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 631.0 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 613.0 Td (Das Kind \205) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 284.5 598.3 Td (nie) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 339.1 598.3 Td (gelegentlich) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 425.6 598.3 Td (h\344ufig) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 501.5 598.3 Td (immer) Tj ET
-0.85 0.85 0.92 RG 0.8 w 46.0 593.3 m 549.0 593.3 l S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 580.3 Td (\205 ist schnell aufbrausend oder wird schnell) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 569.3 Td (w\374tend) Tj ET
-0.8 0.8 0.9 RG 0.7 w 284.4 577.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 358.1 577.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 431.9 577.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 505.6 577.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 555.3 Td (\205 verh\344lt sich gegen\374ber Erwachsenen trotzig) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 544.3 Td (bzw. herausfordernd, verweigert Bitten oder) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 533.3 Td (bricht Regeln) Tj ET
+<< /Length 8358 >> stream
+0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 796.0 Td (Verhalten & Alltag) Tj ET
+0.85 0.85 0.92 RG 0.9 w 46.0 790.0 m 549.0 790.0 l S
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 467.5 778.0 Td (Ja) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 517.3 778.0 Td (Nein) Tj ET
+0.85 0.85 0.92 RG 0.8 w 46.0 772.0 m 549.0 772.0 l S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 760.0 Td (Fragt h\344ufig nach \(\204Was?\223, \204Wie bitte?\223\)) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 757.0 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 757.0 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 745.0 Td (Reagiert verz\366gert oder inkonsequent auf Ansprache) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 742.0 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 742.0 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 730.0 Td (L\344sst sich durch Ger\344usche leicht ablenken) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 727.0 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 727.0 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 715.0 Td (Hat Schwierigkeiten, Anweisungen zu folgen) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 712.0 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 712.0 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 700.0 Td (Verwechselt \344hnlich klingende W\366rter) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 697.0 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 697.0 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 685.0 Td (Spricht sehr laut oder sehr leise) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 682.0 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 682.0 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 670.0 Td (Wirkt in lauter Umgebung \374berfordert oder zieht sich zur\374ck) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 667.0 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 667.0 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 649.0 Td (Das Kind \205) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 285.2 634.3 Td (nie) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 341.9 634.3 Td (gelegentlich) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 426.8 634.3 Td (h\344ufig) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 500.3 634.3 Td (immer) Tj ET
+0.85 0.85 0.92 RG 0.8 w 46.0 629.3 m 549.0 629.3 l S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 616.3 Td (\205 ist schnell aufbrausend oder wird schnell) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 605.3 Td (w\374tend) Tj ET
+0.8 0.8 0.9 RG 0.7 w 284.4 613.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 358.1 613.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 431.9 613.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 505.6 613.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 591.3 Td (\205 verh\344lt sich gegen\374ber Erwachsenen trotzig) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 580.3 Td (bzw. herausfordernd, verweigert Bitten oder bricht) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 569.3 Td (Regeln) Tj ET
+0.8 0.8 0.9 RG 0.7 w 284.4 588.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 358.1 588.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 431.9 588.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 505.6 588.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 555.3 Td (\205 reagiert deutlich mit Stress auf Ver\344nderungen) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 544.3 Td (des Alltags oder der Umgebung) Tj ET
 0.8 0.8 0.9 RG 0.7 w 284.4 552.3 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 358.1 552.3 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 431.9 552.3 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 505.6 552.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 519.3 Td (\205 reagiert deutlich mit Stress auf) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 508.3 Td (Ver\344nderungen des Alltags oder der Umgebung) Tj ET
-0.8 0.8 0.9 RG 0.7 w 284.4 516.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 358.1 516.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 431.9 516.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 505.6 516.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 494.3 Td (\205 hat wenig Interesse an Fantasiespielen,) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 483.3 Td (z. B. Rollenspielen, oder an Geschichten) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 472.3 Td (\374ber Fantasieereignisse) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 530.3 Td (\205 hat wenig Interesse an Fantasiespielen, z. B.) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 519.3 Td (Rollenspielen, oder an Geschichten \374ber) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 508.3 Td (Fantasieereignisse) Tj ET
+0.8 0.8 0.9 RG 0.7 w 284.4 527.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 358.1 527.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 431.9 527.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 505.6 527.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 494.3 Td (\205 hat Schwierigkeiten, Freundschaften mit) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 483.3 Td (Gleichaltrigen zu schlie\337en) Tj ET
 0.8 0.8 0.9 RG 0.7 w 284.4 491.3 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 358.1 491.3 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 431.9 491.3 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 505.6 491.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 458.3 Td (\205 hat Schwierigkeiten, Freundschaften mit) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 447.3 Td (Gleichaltrigen zu schlie\337en) Tj ET
-0.8 0.8 0.9 RG 0.7 w 284.4 455.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 358.1 455.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 431.9 455.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 505.6 455.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 433.3 Td (\205 geht ungern in die Schule) Tj ET
-0.8 0.8 0.9 RG 0.7 w 284.4 430.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 358.1 430.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 431.9 430.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 505.6 430.3 13.0 13.0 re S
-0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 404.3 Td (Schule & Unterricht) Tj ET
-0.85 0.85 0.92 RG 0.9 w 46.0 398.3 m 549.0 398.3 l S
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 467.8 386.3 Td (Ja) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 517.5 386.3 Td (Nein) Tj ET
-0.85 0.85 0.92 RG 0.8 w 46.0 380.3 m 549.0 380.3 l S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 368.3 Td (Versteht schlecht, wenn es in der Klasse laut ist) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 365.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 365.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 353.3 Td (\334berh\366rt oder missversteht Arbeitsanweisungen) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 350.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 350.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 338.3 Td (Kommt bei Diktaten schlecht mit) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 335.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 335.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 323.3 Td (Fragt in der Schule h\344ufig bei Mitsch\374lern nach) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 320.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 320.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 308.3 Td (Wirkt im Unterricht unaufmerksam oder abwesend) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 305.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 305.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 293.3 Td (Sitzt weit vorne oder braucht Blickkontakt, um zu verstehen) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 290.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 290.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 278.3 Td (Kann m\374ndlichem Unterricht \374ber l\344ngere Zeit schlecht folgen) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 275.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 275.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 263.3 Td (Ist m\374ndlich deutlich besser als schriftlich \(oder umgekehrt\)) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 260.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 260.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 248.3 Td (Erm\374det gegen Ende des Schultags stark) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 245.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 245.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 233.3 Td (Wurde in der Schule ein Nachteilsausgleich oder F\366rderbedarf besprochen?) Tj ET
-0.8 0.8 0.9 RG 0.7 w 465.5 230.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 519.5 230.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 212.3 Td (R\374ckmeldungen der Schule oder Lehrkr\344fte?) Tj ET
-0.8 0.8 0.9 RG 0.6 w 46.0 182.6 m 549.0 182.6 l S
-0.8 0.8 0.9 RG 0.6 w 46.0 168.6 m 549.0 168.6 l S
-0.8 0.8 0.9 RG 0.6 w 46.0 154.6 m 549.0 154.6 l S
-0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 130.6 Td (Koordination & Sprache) Tj ET
-0.85 0.85 0.92 RG 0.9 w 46.0 124.6 m 549.0 124.6 l S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 112.6 Td (Das Kind \205) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 284.5 97.9 Td (nie) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 339.1 97.9 Td (gelegentlich) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 425.6 97.9 Td (h\344ufig) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 501.5 97.9 Td (immer) Tj ET
-0.85 0.85 0.92 RG 0.8 w 46.0 92.9 m 549.0 92.9 l S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 79.9 Td (\205 hat Schwierigkeiten beim Anziehen, z. B.) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 68.9 Td (etwas zukn\366pfen, Schleifen binden) Tj ET
-0.8 0.8 0.9 RG 0.7 w 284.4 76.9 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 358.1 76.9 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 431.9 76.9 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 505.6 76.9 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 469.3 Td (\205 geht ungern in die Schule) Tj ET
+0.8 0.8 0.9 RG 0.7 w 284.4 466.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 358.1 466.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 431.9 466.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 505.6 466.3 13.0 13.0 re S
+0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 440.3 Td (Schule & Unterricht) Tj ET
+0.85 0.85 0.92 RG 0.9 w 46.0 434.3 m 549.0 434.3 l S
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 467.5 422.3 Td (Ja) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 517.3 422.3 Td (Nein) Tj ET
+0.85 0.85 0.92 RG 0.8 w 46.0 416.3 m 549.0 416.3 l S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 404.3 Td (Versteht schlecht, wenn es in der Klasse laut ist) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 401.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 401.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 389.3 Td (\334berh\366rt oder missversteht Arbeitsanweisungen) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 386.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 386.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 374.3 Td (Kommt bei Diktaten schlecht mit) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 371.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 371.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 359.3 Td (Fragt in der Schule h\344ufig bei Mitsch\374lern nach) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 356.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 356.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 344.3 Td (Wirkt im Unterricht unaufmerksam oder abwesend) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 341.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 341.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 329.3 Td (Sitzt weit vorne oder braucht Blickkontakt, um zu verstehen) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 326.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 326.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 314.3 Td (Kann m\374ndlichem Unterricht \374ber l\344ngere Zeit schlecht folgen) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 311.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 311.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 299.3 Td (Ist m\374ndlich deutlich besser als schriftlich \(oder umgekehrt\)) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 296.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 296.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 284.3 Td (Erm\374det gegen Ende des Schultags stark) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 281.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 281.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 269.3 Td (Wurde in der Schule ein Nachteilsausgleich oder F\366rderbedarf besprochen?) Tj ET
+0.8 0.8 0.9 RG 0.7 w 465.5 266.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 519.5 266.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 243.3 Td (R\374ckmeldungen der Schule oder Lehrkr\344fte?) Tj ET
+0.8 0.8 0.9 RG 0.6 w 46.0 217.3 m 549.0 217.3 l S
+0.8 0.8 0.9 RG 0.6 w 46.0 203.3 m 549.0 203.3 l S
+0.8 0.8 0.9 RG 0.6 w 46.0 189.3 m 549.0 189.3 l S
+0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 167.3 Td (Koordination & Sprache) Tj ET
+0.85 0.85 0.92 RG 0.9 w 46.0 161.3 m 549.0 161.3 l S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 149.3 Td (Das Kind \205) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 285.2 134.6 Td (nie) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 341.9 134.6 Td (gelegentlich) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 426.8 134.6 Td (h\344ufig) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 500.3 134.6 Td (immer) Tj ET
+0.85 0.85 0.92 RG 0.8 w 46.0 129.6 m 549.0 129.6 l S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 116.6 Td (\205 hat Schwierigkeiten beim Anziehen, z. B.) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 105.6 Td (etwas zukn\366pfen, Schleifen binden) Tj ET
+0.8 0.8 0.9 RG 0.7 w 284.4 113.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 358.1 113.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 431.9 113.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 505.6 113.6 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 91.6 Td (\205 hat Schwierigkeiten bei Ballspielen) Tj ET
+0.8 0.8 0.9 RG 0.7 w 284.4 88.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 358.1 88.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 431.9 88.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 505.6 88.6 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 76.6 Td (\205 ist Bettn\344sser) Tj ET
+0.8 0.8 0.9 RG 0.7 w 284.4 73.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 358.1 73.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 431.9 73.6 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 505.6 73.6 13.0 13.0 re S
 endstream
 endobj
 11 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 13 0 R /F2 14 0 R >> >> /Contents 12 0 R >>
 endobj
 12 0 obj
-<< /Length 5276 >> stream
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 284.5 798.0 Td (nie) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 339.1 798.0 Td (gelegentlich) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 425.6 798.0 Td (h\344ufig) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 501.5 798.0 Td (immer) Tj ET
+<< /Length 4672 >> stream
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 285.2 798.0 Td (nie) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 341.9 798.0 Td (gelegentlich) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 426.8 798.0 Td (h\344ufig) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 500.3 798.0 Td (immer) Tj ET
 0.85 0.85 0.92 RG 0.8 w 46.0 793.0 m 549.0 793.0 l S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 780.0 Td (\205 hat Schwierigkeiten bei Ballspielen) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 780.0 Td (\205 hat Schwierigkeiten mit dem Schreiben) Tj ET
 0.8 0.8 0.9 RG 0.7 w 284.4 777.0 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 358.1 777.0 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 431.9 777.0 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 505.6 777.0 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 765.0 Td (\205 ist Bettn\344sser) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 765.0 Td (\205 hat Leseprobleme) Tj ET
 0.8 0.8 0.9 RG 0.7 w 284.4 762.0 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 358.1 762.0 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 431.9 762.0 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 505.6 762.0 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 750.0 Td (\205 hat Schwierigkeiten mit dem Schreiben) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 750.0 Td (\205 hat Rechtschreibprobleme) Tj ET
 0.8 0.8 0.9 RG 0.7 w 284.4 747.0 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 358.1 747.0 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 431.9 747.0 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 505.6 747.0 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 735.0 Td (\205 hat Leseprobleme) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 735.0 Td (\205 hat M\374he, beim Sprechen bzw. Zuh\366ren den) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 724.0 Td (Blickkontakt zum Gespr\344chspartner zu halten) Tj ET
 0.8 0.8 0.9 RG 0.7 w 284.4 732.0 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 358.1 732.0 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 431.9 732.0 13.0 13.0 re S
 0.8 0.8 0.9 RG 0.7 w 505.6 732.0 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 720.0 Td (\205 hat Rechtschreibprobleme) Tj ET
-0.8 0.8 0.9 RG 0.7 w 284.4 717.0 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 358.1 717.0 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 431.9 717.0 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 505.6 717.0 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 705.0 Td (\205 hat M\374he, beim Sprechen bzw. Zuh\366ren den) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 694.0 Td (Blickkontakt zum Gespr\344chspartner zu halten) Tj ET
-0.8 0.8 0.9 RG 0.7 w 284.4 702.0 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 358.1 702.0 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 431.9 702.0 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 505.6 702.0 13.0 13.0 re S
-0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 666.0 Td (Aufmerksamkeit) Tj ET
-0.85 0.85 0.92 RG 0.9 w 46.0 660.0 m 549.0 660.0 l S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 648.0 Td (Das Kind \205) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 284.5 633.3 Td (nie) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 339.1 633.3 Td (gelegentlich) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 425.6 633.3 Td (h\344ufig) Tj ET
-0.46 0.46 0.68 rg BT /F1 8.5 Tf 501.5 633.3 Td (immer) Tj ET
-0.85 0.85 0.92 RG 0.8 w 46.0 628.3 m 549.0 628.3 l S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 615.3 Td (\205 kann in Gruppensituationen oder bei) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 604.3 Td (Spielen kaum abwarten, bis es dran ist) Tj ET
-0.8 0.8 0.9 RG 0.7 w 284.4 612.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 358.1 612.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 431.9 612.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 505.6 612.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 590.3 Td (\205 platzt mit der Antwort heraus, bevor die) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 579.3 Td (Frage beendet wurde) Tj ET
-0.8 0.8 0.9 RG 0.7 w 284.4 587.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 358.1 587.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 431.9 587.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 505.6 587.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 565.3 Td (\205 wechselt von einer unvollendeten T\344tigkeit) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 554.3 Td (oder Handlung zur n\344chsten) Tj ET
-0.8 0.8 0.9 RG 0.7 w 284.4 562.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 358.1 562.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 431.9 562.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 505.6 562.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 540.3 Td (\205 hat M\374he, leise und ruhig zu spielen) Tj ET
-0.8 0.8 0.9 RG 0.7 w 284.4 537.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 358.1 537.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 431.9 537.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 505.6 537.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 525.3 Td (\205 unterbricht oder st\366rt andere Kinder, es) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 514.3 Td (bricht beispielsweise in Spiele anderer) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 503.3 Td (Kinder ein) Tj ET
-0.8 0.8 0.9 RG 0.7 w 284.4 522.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 358.1 522.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 431.9 522.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 505.6 522.3 13.0 13.0 re S
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 489.3 Td (\205 verliert Dinge, die es f\374r Aufgaben oder) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 478.3 Td (Aktivit\344ten in der Schule oder zu Hause) Tj ET
-0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 467.3 Td (braucht \(Spielzeug, Stifte, B\374cher usw.\)) Tj ET
-0.8 0.8 0.9 RG 0.7 w 284.4 486.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 358.1 486.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 431.9 486.3 13.0 13.0 re S
-0.8 0.8 0.9 RG 0.7 w 505.6 486.3 13.0 13.0 re S
-0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 439.3 Td (Sonstiges) Tj ET
-0.85 0.85 0.92 RG 0.9 w 46.0 433.3 m 549.0 433.3 l S
-0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 421.3 Td (Gibt es noch etwas, das ich wissen sollte?) Tj ET
-0.8 0.8 0.9 RG 0.6 w 46.0 391.6 m 549.0 391.6 l S
-0.8 0.8 0.9 RG 0.6 w 46.0 377.6 m 549.0 377.6 l S
-0.8 0.8 0.9 RG 0.6 w 46.0 363.6 m 549.0 363.6 l S
+0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 696.0 Td (Aufmerksamkeit) Tj ET
+0.85 0.85 0.92 RG 0.9 w 46.0 690.0 m 549.0 690.0 l S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 678.0 Td (Das Kind \205) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 285.2 663.3 Td (nie) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 341.9 663.3 Td (gelegentlich) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 426.8 663.3 Td (h\344ufig) Tj ET
+0.46 0.46 0.68 rg BT /F1 8.5 Tf 500.3 663.3 Td (immer) Tj ET
+0.85 0.85 0.92 RG 0.8 w 46.0 658.3 m 549.0 658.3 l S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 645.3 Td (\205 kann in Gruppensituationen oder bei Spielen) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 634.3 Td (kaum abwarten, bis es dran ist) Tj ET
+0.8 0.8 0.9 RG 0.7 w 284.4 642.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 358.1 642.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 431.9 642.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 505.6 642.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 620.3 Td (\205 platzt mit der Antwort heraus, bevor die Frage) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 609.3 Td (beendet wurde) Tj ET
+0.8 0.8 0.9 RG 0.7 w 284.4 617.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 358.1 617.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 431.9 617.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 505.6 617.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 595.3 Td (\205 wechselt von einer unvollendeten T\344tigkeit) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 584.3 Td (oder Handlung zur n\344chsten) Tj ET
+0.8 0.8 0.9 RG 0.7 w 284.4 592.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 358.1 592.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 431.9 592.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 505.6 592.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 570.3 Td (\205 hat M\374he, leise und ruhig zu spielen) Tj ET
+0.8 0.8 0.9 RG 0.7 w 284.4 567.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 358.1 567.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 431.9 567.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 505.6 567.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 555.3 Td (\205 unterbricht oder st\366rt andere Kinder, es bricht) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 544.3 Td (beispielsweise in Spiele anderer Kinder ein) Tj ET
+0.8 0.8 0.9 RG 0.7 w 284.4 552.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 358.1 552.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 431.9 552.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 505.6 552.3 13.0 13.0 re S
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 530.3 Td (\205 verliert Dinge, die es f\374r Aufgaben oder) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 519.3 Td (Aktivit\344ten in der Schule oder zu Hause braucht) Tj ET
+0.27 0.25 0.29 rg BT /F1 9 Tf 46.0 508.3 Td (\(Spielzeug, Stifte, B\374cher usw.\)) Tj ET
+0.8 0.8 0.9 RG 0.7 w 284.4 527.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 358.1 527.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 431.9 527.3 13.0 13.0 re S
+0.8 0.8 0.9 RG 0.7 w 505.6 527.3 13.0 13.0 re S
+0.49 0.49 0.72 rg BT /F2 11.5 Tf 46.0 480.3 Td (Sonstiges) Tj ET
+0.85 0.85 0.92 RG 0.9 w 46.0 474.3 m 549.0 474.3 l S
+0.27 0.25 0.29 rg BT /F2 9 Tf 46.0 462.3 Td (Gibt es noch etwas, das ich wissen sollte?) Tj ET
+0.8 0.8 0.9 RG 0.6 w 46.0 436.3 m 549.0 436.3 l S
+0.8 0.8 0.9 RG 0.6 w 46.0 422.3 m 549.0 422.3 l S
+0.8 0.8 0.9 RG 0.6 w 46.0 408.3 m 549.0 408.3 l S
 endstream
 endobj
 13 0 obj
@@ -666,18 +669,18 @@ xref
 0000000058 00000 n 
 0000000140 00000 n 
 0000000278 00000 n 
-0000006392 00000 n 
-0000006530 00000 n 
-0000014810 00000 n 
-0000014948 00000 n 
-0000025535 00000 n 
-0000025674 00000 n 
-0000033580 00000 n 
-0000033720 00000 n 
-0000039048 00000 n 
-0000039146 00000 n 
+0000006085 00000 n 
+0000006223 00000 n 
+0000014914 00000 n 
+0000015052 00000 n 
+0000025800 00000 n 
+0000025939 00000 n 
+0000034349 00000 n 
+0000034489 00000 n 
+0000039213 00000 n 
+0000039311 00000 n 
 trailer
 << /Size 15 /Root 1 0 R >>
 startxref
-39249
+39414
 %%EOF
