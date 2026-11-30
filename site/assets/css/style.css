@@ -2231,13 +2231,13 @@ details.topic-card-nested > summary:hover {
 /* Floating Back-to-Top Button with Scroll-Progress Ring */
 .back-to-top {
   position: fixed;
-  right: 18px;
-  bottom: max(18px, env(safe-area-inset-bottom));
+  right: max(20px, env(safe-area-inset-right), calc((100% - var(--max-w)) / 2));
+  bottom: max(20px, env(safe-area-inset-bottom));
   z-index: 75;
-  width: 48px;
-  height: 48px;
+  width: 42px;
+  height: 42px;
   padding: 0;
-  border: 1px solid var(--line);
+  border: 0;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.72);
   backdrop-filter: blur(22px) saturate(160%);
@@ -2263,7 +2263,10 @@ details.topic-card-nested > summary:hover {
 .back-to-top:hover {
   background: rgba(255, 255, 255, 0.88);
   color: var(--ink);
-  border-color: var(--lilac-soft);
+}
+
+.back-to-top:hover .back-to-top-track {
+  stroke: rgba(147, 139, 194, 0.34);
 }
 
 .back-to-top-ring {
@@ -2277,22 +2280,22 @@ details.topic-card-nested > summary:hover {
 
 .back-to-top-track {
   fill: none;
-  stroke: rgba(147, 139, 194, 0.2);
+  stroke: rgba(147, 139, 194, 0.24);
   stroke-width: 2.2;
 }
 
 .back-to-top-fill {
   fill: none;
   stroke: var(--lilac-deep);
-  stroke-width: 2.4;
+  stroke-width: 2.2;
   stroke-linecap: round;
-  stroke-dasharray: 131.95;
-  stroke-dashoffset: 131.95;
+  stroke-dasharray: 124.41;
+  stroke-dashoffset: 124.41;
 }
 
 .back-to-top-arrow {
-  width: 18px;
-  height: 18px;
+  width: 17px;
+  height: 17px;
   position: relative;
   z-index: 1;
 }
@@ -2311,13 +2314,107 @@ details.topic-card-nested > summary:hover {
   }
 }
 
+/* Seasonal Winter Snowfall (Dec 1 – Dec 31) */
+body.winter-snow-active main,
+body.winter-snow-active .site-footer {
+  position: relative;
+  z-index: 1;
+}
+
+.winter-snow-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 1;
+}
+
+.winter-snow-canvas.is-paused {
+  opacity: 0;
+}
+
+.winter-snow-toggle {
+  position: fixed;
+  left: max(20px, env(safe-area-inset-left), calc((100% - var(--max-w)) / 2));
+  bottom: max(20px, env(safe-area-inset-bottom));
+  z-index: 75;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
+  box-shadow: 0 4px 20px rgba(74, 68, 80, 0.06);
+  color: var(--lilac-deep);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.winter-snow-toggle:hover {
+  background: rgba(255, 255, 255, 0.88);
+  color: var(--ink);
+  border-color: var(--lilac-soft);
+}
+
+.winter-snow-toggle svg {
+  width: 19px;
+  height: 19px;
+}
+
+.winter-snow-toggle .snow-slash {
+  opacity: 0;
+  stroke: var(--rose-text);
+}
+
+.winter-snow-toggle.is-paused {
+  color: var(--muted);
+  opacity: 0.82;
+}
+
+.winter-snow-toggle.is-paused .snow-slash {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .winter-snow-canvas {
+    transition: opacity 0.45s ease;
+  }
+
+  .winter-snow-toggle {
+    transition: opacity 0.2s ease, background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, transform 0.16s ease;
+  }
+
+  .winter-snow-toggle:hover {
+    transform: translateY(-2px);
+  }
+
+  .winter-snow-toggle:active {
+    transform: scale(0.95);
+  }
+
+  .winter-snow-toggle svg {
+    transition: transform 0.35s ease;
+  }
+
+  .winter-snow-toggle:not(.is-paused):hover svg {
+    transform: rotate(30deg);
+  }
+}
+
 @media print {
   .glass-header-wrap,
   .mobile-menu-panel,
   .skip-link,
   .topic-nav,
   .page-cta,
-  .back-to-top {
+  .back-to-top,
+  .winter-snow-canvas,
+  .winter-snow-toggle {
     display: none !important;
   }
 }
